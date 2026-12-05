@@ -1,5 +1,7 @@
 # PDELib R58 发布证书
 
+简体中文 · [English](PDELib-R58-Certificate.en.md) · [English PDF](PDELib-R58-Certificate.en.pdf) · [中文 PDF](PDELib-R58-Certificate.pdf)
+
 **研究来源、引用要求与第三方致谢**
 
 编制日期：2026年12月5日。公开范围：项目自写源码、证书与引用说明。
