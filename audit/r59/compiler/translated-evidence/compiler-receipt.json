@@ -1,0 +1,26 @@
+[
+  {
+    "module": "PDELibNextR59.Bubble.TranslatedDisk",
+    "source": "next-work/additions/PDELibNextR59/Bubble/TranslatedDisk.lean",
+    "sha256_source": "7d03ca6a28833a0e241aa718239b5c9871704ef907110a77d292ad4ff5406a2e",
+    "sha256_olean": "17086a487a3abdea21ca96406ab50437a43cdfcd40f28d9e4aa24642af19b42c",
+    "named_public": 21,
+    "strict_native_compiler_exit": 0,
+    "flags": [
+      "-DautoImplicit=false",
+      "-DwarningAsError=true"
+    ]
+  },
+  {
+    "module": "reviewR59.Bubble.TranslatedDisk",
+    "source": "next-work/checks/Bubble/TranslatedDisk.lean",
+    "sha256_source": "29abc4bacc806248c0512743d5305e2e34a1fb96e6fafc97e26313f7e9a8b6d4",
+    "sha256_olean": "d6b031f2faa4715489131057e1c2af0d50a860da30717cf43d358cd3b4501481",
+    "named_public": 3,
+    "strict_native_compiler_exit": 0,
+    "flags": [
+      "-DautoImplicit=false",
+      "-DwarningAsError=true"
+    ]
+  }
+]

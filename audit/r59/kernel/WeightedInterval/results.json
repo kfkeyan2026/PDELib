@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Benchmark.WeightedInterval"
+  ],
+  "objects": {
+    "PDELibNextR59.Benchmark.WeightedInterval": {
+      "path": "PDELibNextR59/Benchmark/WeightedInterval.olean",
+      "sha256": "e9796a8bd5d246b94e1d643cc2c03396c08b3aba2a4248e08f2623c81993dd68"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/WeightedInterval/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "5a06f0381a3cfd6ab7498bc50d8403c09e61f61c118e76c7cfb1c0f3a3775fb6"
+  },
+  "declaration_count": 39,
+  "counts_by_owner": {
+    "PDELibNextR59.Benchmark.WeightedInterval": 39
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Benchmark.WeightedInterval": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Benchmark.WeightedInterval"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Benchmark.WeightedInterval.kernel.log",
+      "sha256": "a2ae3b534289ceaf2c00fce04c595e0aaaf2c0f4fd5ebf5b7e2c9b83741ca7b5"
+    }
+  }
+}

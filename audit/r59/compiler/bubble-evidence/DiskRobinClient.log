@@ -1,0 +1,3 @@
+'PDELibNextR59.Checks.DiskRobin.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.DiskRobin.pole_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.DiskRobin.offcentre_values' depends on axioms: [propext, Classical.choice, Quot.sound]

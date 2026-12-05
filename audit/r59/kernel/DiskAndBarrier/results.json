@@ -1,0 +1,92 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Coupled.LoadMultiplicity",
+    "PDELibNextR59.Coupled.DiskBranch",
+    "PDELibNextR59.Coupled.TransverseBarrier",
+    "PDELibNextR59.Measure.DiskMass"
+  ],
+  "objects": {
+    "PDELibNextR59.Coupled.LoadMultiplicity": {
+      "path": "PDELibNextR59/Coupled/LoadMultiplicity.olean",
+      "sha256": "99b7af543347d8d6c55349e066a4aa9608c2bf72149ba4e0570bd74899dd8e2d"
+    },
+    "PDELibNextR59.Coupled.DiskBranch": {
+      "path": "PDELibNextR59/Coupled/DiskBranch.olean",
+      "sha256": "4e6311be614ea6b4298fde27ac24f5d6d699e9d8617c8f69466ebafc2f40ba0a"
+    },
+    "PDELibNextR59.Coupled.TransverseBarrier": {
+      "path": "PDELibNextR59/Coupled/TransverseBarrier.olean",
+      "sha256": "a3503fc083ca7f36bcbe73e824c6a17495c107fc19eae57bc51c6912d672e740"
+    },
+    "PDELibNextR59.Measure.DiskMass": {
+      "path": "PDELibNextR59/Measure/DiskMass.olean",
+      "sha256": "9166dab120a0b82e327e3571d4e477dff36a6505f58afb1dea820ffca40f6968"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/DiskAndBarrier/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "d0bc122a5b19a2265a06add467fab7a84dce3260edd1a2f7f989aef4ca6d32ce"
+  },
+  "declaration_count": 58,
+  "counts_by_owner": {
+    "PDELibNextR59.Coupled.LoadMultiplicity": 4,
+    "PDELibNextR59.Coupled.DiskBranch": 24,
+    "PDELibNextR59.Coupled.TransverseBarrier": 3,
+    "PDELibNextR59.Measure.DiskMass": 27
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Coupled.LoadMultiplicity": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Coupled.LoadMultiplicity"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Coupled.LoadMultiplicity.kernel.log",
+      "sha256": "99f83839a2fe71fa7b81cec7507e7f39efa55b2627fdadafdd11c6a0c0f90ecd"
+    },
+    "PDELibNextR59.Coupled.DiskBranch": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Coupled.DiskBranch"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Coupled.DiskBranch.kernel.log",
+      "sha256": "310b2b65d9726e4e48e39371b146262cfafa0886464dd8d4f2e061705a40ff91"
+    },
+    "PDELibNextR59.Coupled.TransverseBarrier": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Coupled.TransverseBarrier"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Coupled.TransverseBarrier.kernel.log",
+      "sha256": "7beb361d30292280f23814913dee092d778d65f421e09323d089846d48cd41c4"
+    },
+    "PDELibNextR59.Measure.DiskMass": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Measure.DiskMass"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Measure.DiskMass.kernel.log",
+      "sha256": "501b5fb14cf55e89f75cd7f4edf26883d08ba1ee34e14dc31c0a5613ef404a19"
+    }
+  }
+}

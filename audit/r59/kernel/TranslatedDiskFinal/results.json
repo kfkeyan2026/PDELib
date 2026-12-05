@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Bubble.TranslatedDisk"
+  ],
+  "objects": {
+    "PDELibNextR59.Bubble.TranslatedDisk": {
+      "path": "PDELibNextR59/Bubble/TranslatedDisk.olean",
+      "sha256": "17086a487a3abdea21ca96406ab50437a43cdfcd40f28d9e4aa24642af19b42c"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/TranslatedDiskFinal/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "ba03e50e6d7569f559d48cc7bb1bc77337cfc8c1322a969ed7ba74ef538e3baa"
+  },
+  "declaration_count": 55,
+  "counts_by_owner": {
+    "PDELibNextR59.Bubble.TranslatedDisk": 55
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Bubble.TranslatedDisk": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Bubble.TranslatedDisk"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Bubble.TranslatedDisk.kernel.log",
+      "sha256": "a6dc0e49fefc59fc0368a5471c6aa6d19c97abff8d63723a99b535aae284e30b"
+    }
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "complete": true,
+  "toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "native_kernel": "leanchecker -v MODULE",
+  "axiom_method": "independent recursive type and body traversal of each compiler-owned constant",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "verified_modules": 45,
+  "owner_declarations": 725,
+  "distinct_names_across_clients": 724,
+  "declarations_by_role": {
+    "R59 implementation": 482,
+    "recovered 2 December": 125,
+    "application": 114,
+    "independent application": 4
+  },
+  "source_map_sha256": "30d78bddb2a3d67061d7ab6c7d8375e9fe522104cc835571cffe81c0220c685a",
+  "source_map_modules": 48,
+  "source_map_difference": [],
+  "zero_declaration_entries": [
+    "PDELibNextR59",
+    "reviewR59.Benchmark.WeightedAxioms",
+    "reviewR59.Bubble.RobinAxioms"
+  ],
+  "kernel_verified_total_modules": 48,
+  "zero_entry_receipt": "EmptyModulesFinal/empty-modules.json",
+  "missing": [],
+  "unmapped": [],
+  "modules": {
+    "AtomicPowerSource": {
+      "receipt": "Dec02-atomic",
+      "count": 19,
+      "objects": {
+        "AtomicPowerSource.olean": "3149a7821ec1f1b7b4a4c414cd7f28647678e523dcf91db741322b7ba329dce2"
+      },
+      "source": "legacy/Atomic/AtomicPowerSource.lean",
+      "source_sha256": "a795b41caaa9f77afd48da73d32838ee700b2f55cf754f984b19d714a93bd778",
+      "role": "recovered 2 December"
+    },
+    "AtomicTwoSite": {
+      "receipt": "CoupledClientsAtomicModel",
+      "count": 14,
+      "objects": {
+        "AtomicTwoSite.olean": "0bd79507b9000c8dfb471513236e882bbe72137b6f4d0344f35dd964fd8c2fd9"
+      },
+      "source": "legacy/Atomic/AtomicTwoSite.lean",
+      "source_sha256": "c83bf2687e1e16b76494d11877a811866189591f02e5e5ef1d62c296f28c9d10",
+      "role": "application"
+    },
+    "Benchmark.SpatialResolventClient": {
+      "receipt": "BenchmarkClients",
+      "count": 12,
+      "objects": {
+        "SpatialResolventClient.olean": "ac3df635ad63634e4474ecf470c19e5aa08c546c6c7f5a931b88c73dac23d507"
+      },
+      "source": "checks/Benchmark/SpatialResolventClient.lean",
+      "source_sha256": "795157af79ec785ae1fd9f60ae5a013ae8e4e5aef0e560a1b53b214398bac490",
+      "role": "application"
+    },
+    "CenteredGreenDisk": {
+      "receipt": "Dec02-flux-foundation",
+      "count": 18,
+      "objects": {
+        "CenteredGreenDisk.olean": "ed247f774e0c24a3791ef5e8f110f675ca54599a93d40a2b6f5bb843939684e5",
+        "CenteredGreenDisk.olean.private": "28a59b73e385f737c431570c1c4b2a2e507a9f094f7eb50c25de57439a36e54f",
+        "CenteredGreenDisk.olean.server": "de8c6f7324a3a234850842928df490666907981e816671d6dae9daf75554d490"
+      },
+      "source": "additions/legacyFlux/CenteredGreenDisk.lean",
+      "source_sha256": "d34da4ab91a63730b252604777089e5e9d6eb3a6da1ec24a09d342c6c65db3fd",
+      "role": "recovered 2 December"
+    },
+    "DiskEnergyFlux": {
+      "receipt": "PlanarCore",
+      "count": 29,
+      "objects": {
+        "DiskEnergyFlux.olean": "254d6552568622e1b090dd25bb7a4901df2b5ffecca8e8991c006413948bc615"
+      },
+      "source": "additions/legacyFlux/DiskEnergyFlux.lean",
+      "source_sha256": "2426a47c3035f656cee649e7f79548b8b8f3c2e8f6c4c95947c38c5f3ffe609e",
+      "role": "recovered 2 December"
+    },
+    "FluxClients": {
+      "receipt": "PlanarCore",
+      "count": 21,
+      "objects": {
+        "FluxClients.olean": "471ec87c10a16e3fb574870f928e67c5c075ae291f0de129e957df4ca2c90e99"
+      },
+      "source": "additions/legacyFlux/FluxClients.lean",
+      "source_sha256": "d028b7d55e2d529dfb426a47dd78f231ad4aa08c595606dcc0e83c4fe7b6046c",
+      "role": "application"
+    },
+    "HarmonicEnergyWeights": {
+      "receipt": "Dec02-flux-foundation",
+      "count": 19,
+      "objects": {
+        "HarmonicEnergyWeights.olean": "034032c67ff9209b8f61ec00863974ba6612bbdf23c6e48e2f814bd8cfa2e547"
+      },
+      "source": "additions/legacyFlux/HarmonicEnergyWeights.lean",
+      "source_sha256": "5df4fad43796b2fb2b150a5d499aebb573145a48376cd2b663362b920ae4e6ea",
+      "role": "recovered 2 December"
+    },
+    "LogPoleClients": {
+      "receipt": "PlanarCore",
+      "count": 19,
+      "objects": {
+        "LogPoleClients.olean": "134a5ebab06a0003f95b083e980386fcf60d8e40ddd6ecbe4303b3eee8bd24ea"
+      },
+      "source": "checks/Planar/LogPoleClients.lean",
+      "source_sha256": "f31f7a8335ebdb6ca851a73b84643d76bc68f4e6045452a6bd955b0b34692af5",
+      "role": "application"
+    },
+    "PDELibNextR59.Benchmark.CubicDilation": {
+      "receipt": "CubicDilation",
+      "count": 36,
+      "objects": {
+        "CubicDilation.olean": "a61870590a4b04680c3be81a6f892859f876c9ce160ab39ce453e7b2136c114c",
+        "CubicDilation.olean.private": "c76efd6d98a39a96dc79588df7b2b337eacee7116239f563ea6ba0f299cc8bc2",
+        "CubicDilation.olean.server": "f8737178304182b6c494eb07b2a3c1d635256b8ba7a39111d7ebb259ce299603"
+      },
+      "source": "additions/PDELibNextR59/Benchmark/CubicDilation.lean",
+      "source_sha256": "fb53f10e1caadd89aefc01bc9dd1c012828b600c050638371febdfc89b7ca101",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Benchmark.CubicEnergyTests": {
+      "receipt": "CubicEnergyTests",
+      "count": 2,
+      "objects": {
+        "CubicEnergyTests.olean": "6edb4239d619c7fcf435bda420d6dcf787c1a9b7407b131b32f216388109c593",
+        "CubicEnergyTests.olean.private": "c15128f52b544671103a71a755d5580177acc8b897d1f7a0f8dba75169e86666",
+        "CubicEnergyTests.olean.server": "83284454ad3dc4c09c5d5f52265ec6f2e0a1f88e63d81ea0c7434ff8f961f343"
+      },
+      "source": "additions/PDELibNextR59/Benchmark/CubicEnergyTests.lean",
+      "source_sha256": "8521a38357534f1c44530a4fd7ea80b75ca30590ca898058a1f5f1c99d1aa125",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Benchmark.CubicZeroTraceDilation": {
+      "receipt": "CubicZeroTrace",
+      "count": 11,
+      "objects": {
+        "CubicZeroTraceDilation.olean": "1e3725f1a3506dccefe0964f05b863a1c2551af815da403e358315d43ef3eedc",
+        "CubicZeroTraceDilation.olean.private": "f45471f98e90cb013e03c047961ead1f52d453a7a73c9afac25c28b9b3727872",
+        "CubicZeroTraceDilation.olean.server": "dca587dae0470e3caa37a945a79d5756820810ce63fc60ec903630a1053311e0"
+      },
+      "source": "additions/PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean",
+      "source_sha256": "7d0724e742fc2e68d7944c3f21cd0965ef0070795aa06a1c9c4b8f1ece7f2979",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Benchmark.SpatialResolvent": {
+      "receipt": "SpatialResolvent",
+      "count": 23,
+      "objects": {
+        "SpatialResolvent.olean": "c12cb1845146bf36b752fb79d50af5be7ed4bf9defc47fc9ee149134427c1534"
+      },
+      "source": "additions/PDELibNextR59/Benchmark/SpatialResolvent.lean",
+      "source_sha256": "0576bf18dc711519650144ed2decc1d51aa288b8d9dbc8ef4333b820d7a273f6",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Benchmark.WeightedInterval": {
+      "receipt": "WeightedInterval",
+      "count": 39,
+      "objects": {
+        "WeightedInterval.olean": "e9796a8bd5d246b94e1d643cc2c03396c08b3aba2a4248e08f2623c81993dd68",
+        "WeightedInterval.olean.private": "266ddb4e2a00ffdec02bca1d15d0b05e5f6945beffd5595e849ec324cc4b3449",
+        "WeightedInterval.olean.server": "98cd91743c7f1c89014b1ce8f21d942b818e26bb6f3df29f246914c8367f5c56"
+      },
+      "source": "additions/PDELibNextR59/Benchmark/WeightedInterval.lean",
+      "source_sha256": "e25ccbee5ed61e6e0a12ebcd7bb72369dc3fd19c740d02666223d67b9ebd3b79",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Bubble.DiskRobinSelection": {
+      "receipt": "BubbleCore",
+      "count": 20,
+      "objects": {
+        "DiskRobinSelection.olean": "dab7781df172a23f3e64b3997e27f05be09a3991e748f9b532bbcda7ce8960a1"
+      },
+      "source": "additions/PDELibNextR59/Bubble/DiskRobinSelection.lean",
+      "source_sha256": "feedc1461f08471cce9a3857832287b9271a44fa1446966a84a65895f8ad6212",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Bubble.PhysicalRobinRows": {
+      "receipt": "PhysicalRowsClients",
+      "count": 26,
+      "objects": {
+        "PhysicalRobinRows.olean": "a2d941bd88ca21f53a33776d2b933e38d53dcc3acb3303df4d10ff8a34d4d54c"
+      },
+      "source": "additions/PDELibNextR59/Bubble/PhysicalRobinRows.lean",
+      "source_sha256": "8f3d531df47689a916d52977b8787965975f8d87e940dbb4d8345e7a3431f4d5",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Bubble.RobinReciprocity": {
+      "receipt": "BubbleCore",
+      "count": 14,
+      "objects": {
+        "RobinReciprocity.olean": "95b2d35254c370a9c2556cf2cff1d449fe638e5f436eb9db3c1cb3b9a32b3793"
+      },
+      "source": "additions/PDELibNextR59/Bubble/RobinReciprocity.lean",
+      "source_sha256": "e16120e345af13e49b04195d2b7d1b04aaaa2e4eaae2cc72a3b13b03358440a4",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Bubble.TranslatedDisk": {
+      "receipt": "TranslatedDiskFinal",
+      "count": 55,
+      "objects": {
+        "TranslatedDisk.olean": "17086a487a3abdea21ca96406ab50437a43cdfcd40f28d9e4aa24642af19b42c"
+      },
+      "source": "additions/PDELibNextR59/Bubble/TranslatedDisk.lean",
+      "source_sha256": "7d03ca6a28833a0e241aa718239b5c9871704ef907110a77d292ad4ff5406a2e",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Coupled.DiskBranch": {
+      "receipt": "DiskAndBarrier",
+      "count": 24,
+      "objects": {
+        "DiskBranch.olean": "4e6311be614ea6b4298fde27ac24f5d6d699e9d8617c8f69466ebafc2f40ba0a"
+      },
+      "source": "additions/PDELibNextR59/Coupled/DiskBranch.lean",
+      "source_sha256": "d9dafcf325e9bffde11f81375cbeba090e664f23f4f71e16b57bf8582be27dff",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Coupled.LoadMultiplicity": {
+      "receipt": "DiskAndBarrier",
+      "count": 4,
+      "objects": {
+        "LoadMultiplicity.olean": "99b7af543347d8d6c55349e066a4aa9608c2bf72149ba4e0570bd74899dd8e2d"
+      },
+      "source": "additions/PDELibNextR59/Coupled/LoadMultiplicity.lean",
+      "source_sha256": "165b24eca2789ce5a9bf112d039700b849f5e3b97a6ed2d6254ce295d15cbbe9",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Coupled.Synchronization": {
+      "receipt": "Synchronization",
+      "count": 9,
+      "objects": {
+        "Synchronization.olean": "2b57133bcd4453310125af29e1cb541168ef775c8d9bea1bfff0676a0e4d06af"
+      },
+      "source": "additions/PDELibNextR59/Coupled/Synchronization.lean",
+      "source_sha256": "fb3eb44c776b3639cec98deea1565c5a1fba8384dee1679f543ba40e9944edde",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Coupled.TransverseBarrier": {
+      "receipt": "DiskAndBarrier",
+      "count": 3,
+      "objects": {
+        "TransverseBarrier.olean": "a3503fc083ca7f36bcbe73e824c6a17495c107fc19eae57bc51c6912d672e740"
+      },
+      "source": "additions/PDELibNextR59/Coupled/TransverseBarrier.lean",
+      "source_sha256": "91de1cd7b165e907e26a58f9bab383ec3624d856c46ff183ae15d7ee1057920e",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Measure.CoupledMass": {
+      "receipt": "CoupledMass",
+      "count": 3,
+      "objects": {
+        "CoupledMass.olean": "f5c5a1da330161976d96662c15845218cecb197c914f0ea452728f6523a4ded7"
+      },
+      "source": "additions/PDELibNextR59/Measure/CoupledMass.lean",
+      "source_sha256": "4cc3d11b369dcbe32eefa5ad03e277f8b97fa762d56568b330c2fa9b45a9e6e3",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Measure.DiskMass": {
+      "receipt": "DiskAndBarrier",
+      "count": 27,
+      "objects": {
+        "DiskMass.olean": "9166dab120a0b82e327e3571d4e477dff36a6505f58afb1dea820ffca40f6968"
+      },
+      "source": "additions/PDELibNextR59/Measure/DiskMass.lean",
+      "source_sha256": "d50e4d64dc3edf971cacd99a57ae9916f57cb52cbf7d0653b7b4a932b60e8bd2",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Measure.SelectedMeasure": {
+      "receipt": "SelectedMeasure",
+      "count": 16,
+      "objects": {
+        "SelectedMeasure.olean": "56feadf61d21e0a050974f74a5047af204ea1e7724105bf8910bf39a68cbbdca"
+      },
+      "source": "additions/PDELibNextR59/Measure/SelectedMeasure.lean",
+      "source_sha256": "ee8a153fef31e108570ca145c430d594fbf1e3d86255056875504f4cbed1ea6c",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Planar.BoundaryTrace": {
+      "receipt": "GreenTrace",
+      "count": 6,
+      "objects": {
+        "BoundaryTrace.olean": "33b00614f4228888d869f25ef5c746eef89d60a8d46db3ca789c77146c31b5c9"
+      },
+      "source": "additions/PDELibNextR59/Planar/BoundaryTrace.lean",
+      "source_sha256": "345f713648f7d0ad128e7f3aa30853b0ac5847c681bbda16cb3dbe7d322893b5",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Planar.CartesianJet": {
+      "receipt": "CartesianJet",
+      "count": 13,
+      "objects": {
+        "CartesianJet.olean": "5e20820653d6963836da3ea763613319fffb1d6c049b9fda1a7011b5629a34d4"
+      },
+      "source": "additions/PDELibNextR59/Planar/CartesianJet.lean",
+      "source_sha256": "18325eff52523d21def64a13afac7c22ca8749a54b08215aba3da1f12ef891e8",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Planar.GreenMass": {
+      "receipt": "GreenTrace",
+      "count": 10,
+      "objects": {
+        "GreenMass.olean": "858876c9d819714d713a3598216d0c90fed79658c7fb057999a1541367ec06c7"
+      },
+      "source": "additions/PDELibNextR59/Planar/GreenMass.lean",
+      "source_sha256": "c05340b1c09e8fa8670b378d087c4f93cf488c514edb8fe59f00ccbdac19f29a",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Planar.LogPoleFlux": {
+      "receipt": "LogPole-and-SpectralClients",
+      "count": 47,
+      "objects": {
+        "LogPoleFlux.olean": "b71c783371e22af31386d0b1deab21ec831ee2f557709a245dd4386b1066f625"
+      },
+      "source": "additions/PDELibNextR59/Planar/LogPoleFlux.lean",
+      "source_sha256": "e23f774de9cdafa84be7a8d9fdb167a10416a341a23732be6b57062b0e711c50",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Planar.PohozaevMass": {
+      "receipt": "PlanarCore",
+      "count": 4,
+      "objects": {
+        "PohozaevMass.olean": "513c8c803021bbc42a2384ba97f5c9028caab9c1c77f70c8b6387b67002a4c20"
+      },
+      "source": "additions/PDELibNextR59/Planar/PohozaevMass.lean",
+      "source_sha256": "4bec1a3982c3a7e35db86818f3a865ac149bff0b7cc7831598dcde278b8482b1",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Planar.RobinDerivative": {
+      "receipt": "TranslationFinal",
+      "count": 4,
+      "objects": {
+        "RobinDerivative.olean": "4efd986fd14a278fb86d08115699f33db105e6ea512f83a8810249fb8146a700"
+      },
+      "source": "additions/PDELibNextR59/Planar/RobinDerivative.lean",
+      "source_sha256": "21022f173beb0f8a186f89707f5e6863b45ac4c163b9b7f218f3723190abf246",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Planar.TranslationFlux": {
+      "receipt": "TranslationFlux",
+      "count": 52,
+      "objects": {
+        "TranslationFlux.olean": "d1de9c0a2e3f9762ad1017392cf45efb248fd1d7fb423d73955961218e4c7970"
+      },
+      "source": "additions/PDELibNextR59/Planar/TranslationFlux.lean",
+      "source_sha256": "c8167797ea053287d1eed6e577f0dd7bd0669547c285c78595f528821c4c90af",
+      "role": "R59 implementation"
+    },
+    "PDELibNextR59.Planar.TranslationPDE": {
+      "receipt": "TranslationFinal",
+      "count": 34,
+      "objects": {
+        "TranslationPDE.olean": "fa53bcc1ec3b091a726daaefbceb88652c8a20ae86a263d6b59913be362e429f"
+      },
+      "source": "additions/PDELibNextR59/Planar/TranslationPDE.lean",
+      "source_sha256": "1b4c88330039607546968ef1e2fb31f813ccdf424cb2a82e58bd83492aa3e044",
+      "role": "R59 implementation"
+    },
+    "PlanarPowerStress": {
+      "receipt": "Dec02-flux-foundation",
+      "count": 25,
+      "objects": {
+        "PlanarPowerStress.olean": "6e43ca2c99b36d710f67a54d06cc09f300669eb1ac6d4daed2d74ffceeeffdaf"
+      },
+      "source": "additions/legacyFlux/PlanarPowerStress.lean",
+      "source_sha256": "bbe47bece5377540a1a5296d5d8b3ca602c3cd8548fda33ff8db83322cf264ff",
+      "role": "recovered 2 December"
+    },
+    "Prop28SourceLocalization": {
+      "receipt": "Dec02-atomic",
+      "count": 15,
+      "objects": {
+        "Prop28SourceLocalization.olean": "a897b692145b4d27a311b3399f04e71d4144e27993e387d6778caf482c17e64d"
+      },
+      "source": "legacy/Atomic/Prop28SourceLocalization.lean",
+      "source_sha256": "62068064d863a0c12a0191cdb792356a90ee9f9394f4e3983b45a1da63e74501",
+      "role": "recovered 2 December"
+    },
+    "R59Checks.MeasureExample": {
+      "receipt": "MeasureExample",
+      "count": 9,
+      "objects": {
+        "MeasureExample.olean": "cf2a85fdba0c2f6ef18ac6ec73b8e9ed7e0f3cdabfa3c6d95c7f7dfb483d24fc"
+      },
+      "source": "checks/Measure/Example.lean",
+      "source_sha256": "c1d460caab22ad502c7bac99de233c4a2dd94dc0c9f6b66d87f487eebd60a109",
+      "role": "application"
+    },
+    "R59Independent.SharpExamples": {
+      "receipt": "IndependentCases",
+      "count": 4,
+      "objects": {
+        "SharpExamples.olean": "75233aef239ad3366655349e82ae6e9f05ce8167ab28b18127354ad831cec390"
+      },
+      "source": "audit/R59Independent/SharpExamples.lean",
+      "source_sha256": "4b58b15e08969eebdec71fe8ac9237736df62ba969f7b11c1bb985605b205040",
+      "role": "independent application"
+    },
+    "TranslationClients": {
+      "receipt": "TranslationClientsFinal",
+      "count": 13,
+      "objects": {
+        "TranslationClients.olean": "e4c3ea960605736537033b40d3a9adea980482a74710888a2ab2b6317d8bcd8d"
+      },
+      "source": "checks/Planar/TranslationClients.lean",
+      "source_sha256": "ac008ed393037a5fac666fe780a77b33c4407caf0a217396fb7cf81b38d667e2",
+      "role": "application"
+    },
+    "VerifyAtomicPowerSource": {
+      "receipt": "Dec02-atomic",
+      "count": 3,
+      "objects": {
+        "VerifyAtomicPowerSource.olean": "048b3cf13ea8d564d20403c6c0ad3348c41b17b194d3aed8e1dd4f335c418b21"
+      },
+      "source": "legacy/Atomic/VerifyAtomicPowerSource.lean",
+      "source_sha256": "872010818a90fee26ffd77e274c6a60e56bdd14c6f28121abfe08f7d3c71ff98",
+      "role": "application"
+    },
+    "reviewR59.Benchmark.CubicDilation": {
+      "receipt": "BenchmarkClients",
+      "count": 1,
+      "objects": {
+        "CubicDilation.olean": "c0f174360a836d12b5f08da298e7114e6d591f41a7e61482a61da3e5d2047b2f"
+      },
+      "source": "checks/Benchmark/CubicDilation.lean",
+      "source_sha256": "476d6b16fa0cf2e9a7cc6c39c29d731abb6bfe060600271777a7e81664330699",
+      "role": "application"
+    },
+    "reviewR59.Benchmark.CubicZeroTraceDilation": {
+      "receipt": "EnergyClient",
+      "count": 1,
+      "objects": {
+        "CubicZeroTraceDilation.olean": "ff07bfa53489ebbf0507f4d5e597542e77fd007e4db5de6883638fa84a614f9e"
+      },
+      "source": "checks/Benchmark/CubicZeroTraceDilation.lean",
+      "source_sha256": "7db676c823cd5d20fbe74cdd7ea6511e74f1ce2d6ed96e7b79120ed0ef1811cd",
+      "role": "application"
+    },
+    "reviewR59.Benchmark.WeightedInterval": {
+      "receipt": "LogPole-and-SpectralClients",
+      "count": 5,
+      "objects": {
+        "WeightedInterval.olean": "7a63817f89ed72b0331bea2be78d4ddceede31252ba01d48b0cdcdb90deb45a9"
+      },
+      "source": "checks/Benchmark/WeightedInterval.lean",
+      "source_sha256": "3ff119a380841e2ac724a7df2dc92ad2bab7dd61cea9d1d1d2a8d7665feef1aa",
+      "role": "application"
+    },
+    "reviewR59.Bubble.DiskRobinClient": {
+      "receipt": "PhysicalRowsClients",
+      "count": 5,
+      "objects": {
+        "DiskRobinClient.olean": "186205dd8ad1fe91591f0e59ca9fd4d13bbb7d06b4aa73f4a0c8a4a415708e7c"
+      },
+      "source": "checks/Bubble/DiskRobinClient.lean",
+      "source_sha256": "5c7eed11496682e26a3692b4f16a2ec504e94fac1c5e42a05f1666d20f8426c8",
+      "role": "application"
+    },
+    "reviewR59.Bubble.TranslatedDisk": {
+      "receipt": "TranslatedDiskClient",
+      "count": 3,
+      "objects": {
+        "TranslatedDisk.olean": "d6b031f2faa4715489131057e1c2af0d50a860da30717cf43d358cd3b4501481"
+      },
+      "source": "checks/Bubble/TranslatedDisk.lean",
+      "source_sha256": "29abc4bacc806248c0512743d5305e2e34a1fb96e6fafc97e26313f7e9a8b6d4",
+      "role": "application"
+    },
+    "reviewR59.Coupled.Example": {
+      "receipt": "CoupledClientsAtomicModel",
+      "count": 4,
+      "objects": {
+        "Example.olean": "50b2bd9a713e96ccc3042e0fbfb5a598864c83cbf5db141f04ba6c32664d51d7"
+      },
+      "source": "checks/Coupled/Example.lean",
+      "source_sha256": "dbe31fd1c3e211fe236ee491ce5c911a03e1ffab39bdb064b6bae8bf8e8202a1",
+      "role": "application"
+    },
+    "reviewR59.Coupled.Transverse": {
+      "receipt": "PhysicalRowsClients",
+      "count": 4,
+      "objects": {
+        "Transverse.olean": "8404f4c1ef992464c01c6f5799c7d89ec0fd4fd784daeab98ba926e63f7bfd30"
+      },
+      "source": "checks/Coupled/Transverse.lean",
+      "source_sha256": "2820f7c988e664aecf0b16675b8536635ae99f86f10fe75b5469371a6838b2f4",
+      "role": "application"
+    }
+  }
+}

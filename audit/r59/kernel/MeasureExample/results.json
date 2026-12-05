@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "R59Checks.MeasureExample"
+  ],
+  "objects": {
+    "R59Checks.MeasureExample": {
+      "path": "R59Checks/MeasureExample.olean",
+      "sha256": "cf2a85fdba0c2f6ef18ac6ec73b8e9ed7e0f3cdabfa3c6d95c7f7dfb483d24fc"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/MeasureExample/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "ae516d278d9a26216e6849ae260f5fffd70286d1cd5f9b037a77c6a54849e974"
+  },
+  "declaration_count": 9,
+  "counts_by_owner": {
+    "R59Checks.MeasureExample": 9
+  },
+  "kernel_checks": {
+    "R59Checks.MeasureExample": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "R59Checks.MeasureExample"
+      ],
+      "exit": 0,
+      "log": "R59Checks.MeasureExample.kernel.log",
+      "sha256": "9d9037c59ece8bbb683c5d29497a63bd6036666c90b310ae178c481504164423"
+    }
+  }
+}

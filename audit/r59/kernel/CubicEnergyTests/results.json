@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Benchmark.CubicEnergyTests"
+  ],
+  "objects": {
+    "PDELibNextR59.Benchmark.CubicEnergyTests": {
+      "path": "PDELibNextR59/Benchmark/CubicEnergyTests.olean",
+      "sha256": "6edb4239d619c7fcf435bda420d6dcf787c1a9b7407b131b32f216388109c593"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/CubicEnergyTests/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "92e6bfc799a6b26d8fa6b007c5bac2629445aaca98b535d32d7c0d9974eae016"
+  },
+  "declaration_count": 2,
+  "counts_by_owner": {
+    "PDELibNextR59.Benchmark.CubicEnergyTests": 2
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Benchmark.CubicEnergyTests": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Benchmark.CubicEnergyTests"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Benchmark.CubicEnergyTests.kernel.log",
+      "sha256": "47093882c65de07ddd84121323e04acb30ff67b769c430bda111857ffd523101"
+    }
+  }
+}

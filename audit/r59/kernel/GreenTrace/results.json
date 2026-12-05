@@ -1,0 +1,60 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Planar.BoundaryTrace",
+    "PDELibNextR59.Planar.GreenMass"
+  ],
+  "objects": {
+    "PDELibNextR59.Planar.BoundaryTrace": {
+      "path": "PDELibNextR59/Planar/BoundaryTrace.olean",
+      "sha256": "33b00614f4228888d869f25ef5c746eef89d60a8d46db3ca789c77146c31b5c9"
+    },
+    "PDELibNextR59.Planar.GreenMass": {
+      "path": "PDELibNextR59/Planar/GreenMass.olean",
+      "sha256": "858876c9d819714d713a3598216d0c90fed79658c7fb057999a1541367ec06c7"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/GreenTrace/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "fa626116c45fe3282415dd17a96112737c9d3a7e920833bbff689dcbf0c9bc35"
+  },
+  "declaration_count": 16,
+  "counts_by_owner": {
+    "PDELibNextR59.Planar.BoundaryTrace": 6,
+    "PDELibNextR59.Planar.GreenMass": 10
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Planar.BoundaryTrace": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Planar.BoundaryTrace"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Planar.BoundaryTrace.kernel.log",
+      "sha256": "5c29dab2d4f4eba0f7cb8aac3dc6a67535206a66c2a0bcc1a461e062772860cf"
+    },
+    "PDELibNextR59.Planar.GreenMass": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Planar.GreenMass"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Planar.GreenMass.kernel.log",
+      "sha256": "ba6a2423afebd6ae7a16178e8c859f33da51a33a2959e96a5dd44b75bd02864a"
+    }
+  }
+}

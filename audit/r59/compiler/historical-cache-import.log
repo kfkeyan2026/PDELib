@@ -1,0 +1,35 @@
+Verified 4526 files against cache-manifest.tsv.
+Added 4518, already matching 0, differing local files preserved 0.
+ 
+Verified 4526 files against cache-manifest.tsv.
+Added 0, already matching 4518, differing local files preserved 0.
+ 
+PDELibNextR58.DiskSelected.exists_same_family_disk_branch {M : ℝ} (hM : 0 < M) :
+  ∃ C₀ K δ₀ C Q R,
+    0 < C₀ ∧
+      0 < K ∧
+        0 < δ₀ ∧
+          0 < C ∧
+            0 ≤ Q ∧
+              0 ≤ R ∧
+                ∃ s,
+                  PDELibNextR46.SelectedFamily.HasFamily PDELibNextR58.DiskProjection.domain (1 / 2) M K δ₀ s ∧
+                    ContinuousOn s
+                        (PDELibNextR46.SelectedFamily.AdmissibleSet PDELibNextR58.DiskProjection.domain (1 / 2) M δ₀) ∧
+                      (∀
+                          p ∈
+                            PDELibNextR46.SelectedFamily.AdmissibleSet PDELibNextR58.DiskProjection.domain (1 / 2) M δ₀,
+                          ∀ (x : PDELibNextR45.NonlinearBlock.State PDELibNextR58.DiskProjection.domain),
+                            PDELibNextR45.PhysicalBranch.IsState PDELibNextR58.DiskProjection.domain p x →
+                              ‖x.1‖ ≤ K * (↑↑p.1).1 → x = s p) ∧
+                        PDELibNextR54.ReducedRemainder.HasFirstResponse PDELibNextR58.DiskProjection.domain (1 / 2) M δ₀
+                            C₀ s ∧
+                          PDELibNextR56.MovingSelected.HasMovingCentreLeading PDELibNextR58.DiskProjection.domain
+                              (1 / 2) M δ₀ s ∧
+                            PDELibNextR57.SelectedResponse.HasPDEApproximations PDELibNextR58.DiskProjection.domain
+                                (1 / 2) M δ₀ C Q R s ∧
+                              PDELibNextR58.DiskSelected.HasDiskCalibration M δ₀ s
+'PDELibNextR58.DiskSelected.exists_same_family_disk_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+  
+LEAN_EXIT 0
+All project objects for the import resolved exclusively from the restored cache; package dependencies used installed pinned caches.

@@ -1,0 +1,12 @@
+{
+  "AuditorCustomAxiom": {
+    "fixture_source": "axiom forbidden : False\ntheorem victim : False := forbidden\n",
+    "direct_audit_exit": 1,
+    "detected": "New product axiom forbidden"
+  },
+  "AuditorHole": {
+    "fixture_source": "theorem victim : False := by sorry\n",
+    "direct_audit_exit": 1,
+    "detected": "Unexpected axioms [sorryAx] (root victim)"
+  }
+}

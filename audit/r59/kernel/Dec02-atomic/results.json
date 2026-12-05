@@ -1,0 +1,76 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "AtomicPowerSource",
+    "Prop28SourceLocalization",
+    "VerifyAtomicPowerSource"
+  ],
+  "objects": {
+    "AtomicPowerSource": {
+      "path": "AtomicPowerSource.olean",
+      "sha256": "3149a7821ec1f1b7b4a4c414cd7f28647678e523dcf91db741322b7ba329dce2"
+    },
+    "Prop28SourceLocalization": {
+      "path": "Prop28SourceLocalization.olean",
+      "sha256": "a897b692145b4d27a311b3399f04e71d4144e27993e387d6778caf482c17e64d"
+    },
+    "VerifyAtomicPowerSource": {
+      "path": "VerifyAtomicPowerSource.olean",
+      "sha256": "048b3cf13ea8d564d20403c6c0ad3348c41b17b194d3aed8e1dd4f335c418b21"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/Dec02-atomic/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "dd507404e0e7a5596a2f715d1d3e425f4d8cf566863f22006e6deff36ed00045"
+  },
+  "declaration_count": 37,
+  "counts_by_owner": {
+    "AtomicPowerSource": 19,
+    "Prop28SourceLocalization": 15,
+    "VerifyAtomicPowerSource": 3
+  },
+  "kernel_checks": {
+    "AtomicPowerSource": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "AtomicPowerSource"
+      ],
+      "exit": 0,
+      "log": "AtomicPowerSource.kernel.log",
+      "sha256": "50dbfdbb866ee2ac31ed90df0a15b1503eea42a912dd865c04f5c455b228077a"
+    },
+    "Prop28SourceLocalization": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "Prop28SourceLocalization"
+      ],
+      "exit": 0,
+      "log": "Prop28SourceLocalization.kernel.log",
+      "sha256": "5b21864d3cb0134f946b177a640b6f081c798fa9d05303cabaefdffafa8f2d63"
+    },
+    "VerifyAtomicPowerSource": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "VerifyAtomicPowerSource"
+      ],
+      "exit": 0,
+      "log": "VerifyAtomicPowerSource.kernel.log",
+      "sha256": "97e8b16478e1d97c5d479c9e3c51140fe0c4aa73a4f517eb0a67bdb8576c5d15"
+    }
+  }
+}

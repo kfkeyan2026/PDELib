@@ -1,25 +1,42 @@
-# Building and checking PDELib production sources
+# Building and checking PDELib R59
 
 English · [简体中文](BUILD.md) · [Project overview](README.en.md)
 
-Run these commands from the repository root. The first requires Python 3. It checks the production Lean files against their public SHA-256 manifest and follows the local imports of the R58 entry point. The second requires Git and elan. It checks the Lean version and the checked-out Mathlib revision, then builds the default target. [Public source manifest](inventory/sources.tsv) · [Build script](scripts/verify-r58.sh)
+Run these commands from the repository root. The first requires Python 3 and checks public Lean file hashes, source-root mappings and local imports. The second requires Git, elan and the pinned dependencies; it checks the actual Lean and Mathlib versions and builds the public default entry point.
 
 ```sh
 python3 tools/verify_source.py
-bash scripts/verify-r58.sh
+bash scripts/verify-r59.sh
 ```
 
-The default target is built with `lake build +PDELibNextR58:olean`. The project pins Lean `4.36.0-rc2` and Mathlib commit `1d2d28f3e26701df896ceae6d5f96e5fb8be4519`. A first build needs access to these dependencies. Lake can reuse a matching local cache. [Toolchain](lean-toolchain) · [Dependency lockfile](lake-manifest.json)
+The public entry module is `PDELibNextR59.Public`, and the default Lake library target is `PDELibR59Public`. It can also be built directly with `lake build +PDELibNextR59.Public:olean`. Lean is pinned to `4.36.0-rc2` and Mathlib to `1d2d28f3e26701df896ceae6d5f96e5fb8be4519`. A first installation must obtain the locked dependencies; `lake exe cache get` can fetch a matching Mathlib cache. [Toolchain](lean-toolchain) · [Dependency lock](lake-manifest.json) · [Build script](scripts/verify-r59.sh)
 
-## Inspect a PDE theorem
+## Public and complete historical entry points
 
-After the default target builds, enter the following in a temporary Lean file in VS Code. The first query shows the full statement for the selected disk branch. The second reports the axioms used by the theorem that this branch solves the original weak equation.
+The public entry retains `PDELibNextR58` and imports 26 R59 mathematical modules (20 new implementations and six restored modules), whose local source closure contains 503 modules. It contains actual disk source masses, translated and rescaled disk solutions, synchronized coupled concentration, transverse estimates, the atomic-source and flux components for Proposition 2.8, and the weighted interval principal-eigenvalue family.
+
+The complete historical entry `PDELibNextR59` is also preserved. It additionally imports the cubic weak-solution dilation and spatial-potential expansion, which depend on the omitted historical module `PDELib.FunctionSpaces.WeakDerivative.Basic`. Publishing a proof file does not supply all of its dependencies. There are 141 affected modules: 133 historical and eight from this increment. See the [affected-module list](inventory/optional-modules.txt) and [R59 module status](inventory/r59-module-status.tsv) before selecting a target. The original R58 entry and `scripts/verify-r58.sh` remain available.
+
+Lake registers `research/atomic` and `research/flux` as separate source roots, retaining the original module names such as `AtomicPowerSource` and `DiskEnergyFlux`. Clients and axiom checks have separate targets. Their imports need no manual rewriting. [R59 source map](audit/r59/source-map.tsv) · [Public source hashes](inventory/sources.tsv)
+
+## Inspect an actual PDE statement
+
+After the public entry builds, use a temporary Lean file:
 
 ```lean
-import PDELibNextR58
+import PDELibNextR59.Public
 
-#check PDELibNextR58.DiskSelected.exists_same_family_disk_branch
-#print axioms PDELibNextR58.DiskSelected.branchField_weak
+#check PDELibNextR59.Coupled.DiskBranch.exists_concentrating_pair
+#print axioms PDELibNextR59.Coupled.DiskBranch.exists_concentrating_pair
+#check PDELibNextR59.TranslatedDisk.measure_limit
 ```
 
-All 468 local modules of the default entry point are present. The historical archive records compilation and kernel checks for its four new mathematical modules and entry point. Axiom checks on 88 implementation declarations and 19 independent client roots returned subsets of `propext`, `Classical.choice` and `Quot.sound`. This edition has undergone source, comment and import checks. A clean build of the public configuration remains unverified. A further 133 historical modules have direct or transitive imports of omitted files. [Affected historical modules](inventory/optional-modules.txt) · [Upstream references](inventory/upstream-references.tsv) · [English publication certificate](docs/PDELib-Publication-Certificate.en.pdf)
+The pair in `exists_concentrating_pair` is synchronized and concentrates at the same centre in the exponential system. The concentration point in `measure_limit` is the geometric centre of the selected disk. The quantifiers and hypotheses in the declarations determine their applicability.
+
+## Scope of the verification records
+
+The private R59 archive has strict compilation recognition and kernel-replay records for 48 source modules, 45 of which own declarations. Its module-by-module census contains 725 compiler-owned constants and 724 distinct names, with axioms restricted to subsets of `propext`, `Classical.choice` and `Quot.sound`. These are counts of definitions, instances, generated declarations and clients as well as theorems. Independent review includes rejection tests for an invented axiom and a `sorry`, and named mathematical clients. [Independent review in Chinese](audit/r59/independent.zh-CN.md) · [Declaration results](audit/r59/all-declarations.jsonl) · [Kernel logs](audit/r59/kernel/) · [Verification summary](audit/r59/independent-summary.json)
+
+The public entry and an ordinary client compiled successfully with Lean 4.36.0-rc2 and `--trust=0 -DautoImplicit=false -DwarningAsError=true`. The isolated check restored objects only for the 502 existing project modules in the 503-module public source closure and used the pinned upstream cache. Lake's source queries for the 48 archived modules and the new public entry matched the source map. The client's axiom query for `RobinReciprocity.actual_rows_tendsto` returned only the three standard axioms. [Compilation receipt](audit/public-r59/public-entry-smoke.json)
+
+This check did not recompile historical proofs or perform an uncached rebuild of all public sources. Historical archive records also include dependencies omitted from the public distribution; they do not establish that every public target builds by default. Consult the [machine record](inventory/r59-public-check.json) for the checks actually performed. Mathematical work still required is listed in [GAPS.tsv](docsR59/GAPS.tsv).

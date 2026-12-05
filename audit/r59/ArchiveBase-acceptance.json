@@ -1,0 +1,467 @@
+{
+  "accepted": true,
+  "source_map_sha256": "30d78bddb2a3d67061d7ab6c7d8375e9fe522104cc835571cffe81c0220c685a",
+  "check": "per-module native kernel replay from imports",
+  "kernel_binary_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "archive_sha256": {
+    "PDELibNext-R58-verified-build-cache.zip": "2f432bfddbb3dda0dae6c58ebd870490a003fd644e507c77c30846f8de6566c6",
+    "PDELibNext-R59-increment-and-products.zip": "22d053c4620fecd806355875d833e4e6da570955e8e0a87b8eaf8dff5638a0a8"
+  },
+  "official_R58_files_authenticated_before_and_after": 4498,
+  "R59_increment_files_authenticated_before_and_after": 68,
+  "source_modules": 48,
+  "modules_passed": 48,
+  "working_directory": "/workspace/scratch/34a6ab3ba0ca/next-work/release-work/from-final-archives",
+  "lean_search_paths": [
+    "/workspace/scratch/34a6ab3ba0ca/next-work/release-work/sealed-r59",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/release-work/from-final-archives/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/Cli/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/batteries/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/Qq/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/aesop/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/plausible/.lake/build/lib/lean",
+    "/workspace/scratch/34a6ab3ba0ca/next-work/lean-project/.lake/packages/mathlib/.lake/build/lib/lean"
+  ],
+  "external_dependencies": "Pinned package caches only; development project's own object directory excluded.",
+  "archive_objects_overlap": 0,
+  "modules": {
+    "AtomicPowerSource": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "restored",
+      "object_sha256": "3149a7821ec1f1b7b4a4c414cd7f28647678e523dcf91db741322b7ba329dce2",
+      "elapsed_seconds": 2.82,
+      "log": "AtomicPowerSource.kernel.log",
+      "log_sha256": "50dbfdbb866ee2ac31ed90df0a15b1503eea42a912dd865c04f5c455b228077a"
+    },
+    "AtomicTwoSite": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "0bd79507b9000c8dfb471513236e882bbe72137b6f4d0344f35dd964fd8c2fd9",
+      "elapsed_seconds": 2.92,
+      "log": "AtomicTwoSite.kernel.log",
+      "log_sha256": "7420e2c932810b50f4089d5a8613c50808d02a28d46c3906a8be032dd9f7cf40"
+    },
+    "Benchmark.SpatialResolventClient": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "ac3df635ad63634e4474ecf470c19e5aa08c546c6c7f5a931b88c73dac23d507",
+      "elapsed_seconds": 3.21,
+      "log": "Benchmark.SpatialResolventClient.kernel.log",
+      "log_sha256": "ce5a2d9463ed60f126023f4587834d43c15db0b98b962a4d989483b0c3ea2c38"
+    },
+    "CenteredGreenDisk": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "restored",
+      "object_sha256": "ed247f774e0c24a3791ef5e8f110f675ca54599a93d40a2b6f5bb843939684e5",
+      "elapsed_seconds": 3.02,
+      "log": "CenteredGreenDisk.kernel.log",
+      "log_sha256": "4c78de4887a1f8ce21c6d3e115da7144331a47c36006b9c661d9bf3320985f96"
+    },
+    "DiskEnergyFlux": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "restored",
+      "object_sha256": "254d6552568622e1b090dd25bb7a4901df2b5ffecca8e8991c006413948bc615",
+      "elapsed_seconds": 3.24,
+      "log": "DiskEnergyFlux.kernel.log",
+      "log_sha256": "7d23826fac236983bd9cb6f40308f4cf89ad6693edf46b8415599fa147f9b385"
+    },
+    "FluxClients": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "471ec87c10a16e3fb574870f928e67c5c075ae291f0de129e957df4ca2c90e99",
+      "elapsed_seconds": 3.2,
+      "log": "FluxClients.kernel.log",
+      "log_sha256": "6e4d97c7d5d25be8e1334da862f0dbb66d6e6ce33af26e757740eba8b3582149"
+    },
+    "HarmonicEnergyWeights": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "restored",
+      "object_sha256": "034032c67ff9209b8f61ec00863974ba6612bbdf23c6e48e2f814bd8cfa2e547",
+      "elapsed_seconds": 3.04,
+      "log": "HarmonicEnergyWeights.kernel.log",
+      "log_sha256": "34389bfceaaf64da1b386ba437873958a497cc8c290baa16c5de8a94ef79fd9e"
+    },
+    "LogPoleClients": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "134a5ebab06a0003f95b083e980386fcf60d8e40ddd6ecbe4303b3eee8bd24ea",
+      "elapsed_seconds": 2.95,
+      "log": "LogPoleClients.kernel.log",
+      "log_sha256": "1382c8bde4bee19832827115c00a5fa3a795fc0b12b695d3dc89c56120780887"
+    },
+    "PDELibNextR59": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "umbrella",
+      "object_sha256": "10c771f890cfe2d4ae0de17952d957edd11bbc867d631e2d4ce5a9f5b372b294",
+      "elapsed_seconds": 4.29,
+      "log": "PDELibNextR59.kernel.log",
+      "log_sha256": "8fab5c3098b5ca503ca152649b27b689cce9d6a15b47496a4c0427b3f784c562"
+    },
+    "PDELibNextR59.Benchmark.CubicDilation": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "a61870590a4b04680c3be81a6f892859f876c9ce160ab39ce453e7b2136c114c",
+      "elapsed_seconds": 3.92,
+      "log": "PDELibNextR59.Benchmark.CubicDilation.kernel.log",
+      "log_sha256": "b96f707ee035bea2ffb600e6a7d17c0b7910da3123c9a0d691e949448b2382a5"
+    },
+    "PDELibNextR59.Benchmark.CubicEnergyTests": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "6edb4239d619c7fcf435bda420d6dcf787c1a9b7407b131b32f216388109c593",
+      "elapsed_seconds": 3.78,
+      "log": "PDELibNextR59.Benchmark.CubicEnergyTests.kernel.log",
+      "log_sha256": "47093882c65de07ddd84121323e04acb30ff67b769c430bda111857ffd523101"
+    },
+    "PDELibNextR59.Benchmark.CubicZeroTraceDilation": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "1e3725f1a3506dccefe0964f05b863a1c2551af815da403e358315d43ef3eedc",
+      "elapsed_seconds": 4.1,
+      "log": "PDELibNextR59.Benchmark.CubicZeroTraceDilation.kernel.log",
+      "log_sha256": "44c7666901ad602419ad9b677acd3798f26a8a9bb09debab9cafa5e4611ad0a1"
+    },
+    "PDELibNextR59.Benchmark.SpatialResolvent": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "c12cb1845146bf36b752fb79d50af5be7ed4bf9defc47fc9ee149134427c1534",
+      "elapsed_seconds": 3.66,
+      "log": "PDELibNextR59.Benchmark.SpatialResolvent.kernel.log",
+      "log_sha256": "4bb4c11d84baf80dc65416e1d53819feba488ae1cf711181467f69f01ccd37f4"
+    },
+    "PDELibNextR59.Benchmark.WeightedInterval": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "e9796a8bd5d246b94e1d643cc2c03396c08b3aba2a4248e08f2623c81993dd68",
+      "elapsed_seconds": 3.57,
+      "log": "PDELibNextR59.Benchmark.WeightedInterval.kernel.log",
+      "log_sha256": "a2ae3b534289ceaf2c00fce04c595e0aaaf2c0f4fd5ebf5b7e2c9b83741ca7b5"
+    },
+    "PDELibNextR59.Bubble.DiskRobinSelection": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "dab7781df172a23f3e64b3997e27f05be09a3991e748f9b532bbcda7ce8960a1",
+      "elapsed_seconds": 3.19,
+      "log": "PDELibNextR59.Bubble.DiskRobinSelection.kernel.log",
+      "log_sha256": "1f7afb44c2940a765002ab27f0167e2ddb853f2e64ba5af639fdfd16d078d829"
+    },
+    "PDELibNextR59.Bubble.PhysicalRobinRows": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "a2d941bd88ca21f53a33776d2b933e38d53dcc3acb3303df4d10ff8a34d4d54c",
+      "elapsed_seconds": 3.39,
+      "log": "PDELibNextR59.Bubble.PhysicalRobinRows.kernel.log",
+      "log_sha256": "cbecf680fbf0b427773506b5900efe037e83d9cdd64c0c2babe162d95be26533"
+    },
+    "PDELibNextR59.Bubble.RobinReciprocity": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "95b2d35254c370a9c2556cf2cff1d449fe638e5f436eb9db3c1cb3b9a32b3793",
+      "elapsed_seconds": 3.52,
+      "log": "PDELibNextR59.Bubble.RobinReciprocity.kernel.log",
+      "log_sha256": "ec0330ef06a448cd0d4c2f7bf02ef332834f853dc275cee2d605ba5c286a8361"
+    },
+    "PDELibNextR59.Bubble.TranslatedDisk": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "17086a487a3abdea21ca96406ab50437a43cdfcd40f28d9e4aa24642af19b42c",
+      "elapsed_seconds": 3.58,
+      "log": "PDELibNextR59.Bubble.TranslatedDisk.kernel.log",
+      "log_sha256": "a6dc0e49fefc59fc0368a5471c6aa6d19c97abff8d63723a99b535aae284e30b"
+    },
+    "PDELibNextR59.Coupled.DiskBranch": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "4e6311be614ea6b4298fde27ac24f5d6d699e9d8617c8f69466ebafc2f40ba0a",
+      "elapsed_seconds": 3.25,
+      "log": "PDELibNextR59.Coupled.DiskBranch.kernel.log",
+      "log_sha256": "310b2b65d9726e4e48e39371b146262cfafa0886464dd8d4f2e061705a40ff91"
+    },
+    "PDELibNextR59.Coupled.LoadMultiplicity": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "99b7af543347d8d6c55349e066a4aa9608c2bf72149ba4e0570bd74899dd8e2d",
+      "elapsed_seconds": 3.26,
+      "log": "PDELibNextR59.Coupled.LoadMultiplicity.kernel.log",
+      "log_sha256": "99f83839a2fe71fa7b81cec7507e7f39efa55b2627fdadafdd11c6a0c0f90ecd"
+    },
+    "PDELibNextR59.Coupled.Synchronization": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "2b57133bcd4453310125af29e1cb541168ef775c8d9bea1bfff0676a0e4d06af",
+      "elapsed_seconds": 3.3,
+      "log": "PDELibNextR59.Coupled.Synchronization.kernel.log",
+      "log_sha256": "e5f77f9d32a6b9c47e5e366e1f32fe3204e588e5bbee0ed8026c5edaf5054a68"
+    },
+    "PDELibNextR59.Coupled.TransverseBarrier": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "a3503fc083ca7f36bcbe73e824c6a17495c107fc19eae57bc51c6912d672e740",
+      "elapsed_seconds": 3.27,
+      "log": "PDELibNextR59.Coupled.TransverseBarrier.kernel.log",
+      "log_sha256": "7beb361d30292280f23814913dee092d778d65f421e09323d089846d48cd41c4"
+    },
+    "PDELibNextR59.Measure.CoupledMass": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "f5c5a1da330161976d96662c15845218cecb197c914f0ea452728f6523a4ded7",
+      "elapsed_seconds": 3.06,
+      "log": "PDELibNextR59.Measure.CoupledMass.kernel.log",
+      "log_sha256": "73593ad492ef6f3ff90097909e94929b28cbbe1a616c2e630085cfb3d0d9c750"
+    },
+    "PDELibNextR59.Measure.DiskMass": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "9166dab120a0b82e327e3571d4e477dff36a6505f58afb1dea820ffca40f6968",
+      "elapsed_seconds": 3.19,
+      "log": "PDELibNextR59.Measure.DiskMass.kernel.log",
+      "log_sha256": "501b5fb14cf55e89f75cd7f4edf26883d08ba1ee34e14dc31c0a5613ef404a19"
+    },
+    "PDELibNextR59.Measure.SelectedMeasure": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "56feadf61d21e0a050974f74a5047af204ea1e7724105bf8910bf39a68cbbdca",
+      "elapsed_seconds": 3.34,
+      "log": "PDELibNextR59.Measure.SelectedMeasure.kernel.log",
+      "log_sha256": "88ff49b460ac26f52b01c0aca9c5e65c700640e85b1a1bcc544183bc05c98dd0"
+    },
+    "PDELibNextR59.Planar.BoundaryTrace": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "33b00614f4228888d869f25ef5c746eef89d60a8d46db3ca789c77146c31b5c9",
+      "elapsed_seconds": 2.99,
+      "log": "PDELibNextR59.Planar.BoundaryTrace.kernel.log",
+      "log_sha256": "5c29dab2d4f4eba0f7cb8aac3dc6a67535206a66c2a0bcc1a461e062772860cf"
+    },
+    "PDELibNextR59.Planar.CartesianJet": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "5e20820653d6963836da3ea763613319fffb1d6c049b9fda1a7011b5629a34d4",
+      "elapsed_seconds": 3.09,
+      "log": "PDELibNextR59.Planar.CartesianJet.kernel.log",
+      "log_sha256": "973766484f2f0cf740049b0d461f1168bcc3806fb20c2d8f9535075fb157873a"
+    },
+    "PDELibNextR59.Planar.GreenMass": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "858876c9d819714d713a3598216d0c90fed79658c7fb057999a1541367ec06c7",
+      "elapsed_seconds": 3.12,
+      "log": "PDELibNextR59.Planar.GreenMass.kernel.log",
+      "log_sha256": "ba6a2423afebd6ae7a16178e8c859f33da51a33a2959e96a5dd44b75bd02864a"
+    },
+    "PDELibNextR59.Planar.LogPoleFlux": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "b71c783371e22af31386d0b1deab21ec831ee2f557709a245dd4386b1066f625",
+      "elapsed_seconds": 2.88,
+      "log": "PDELibNextR59.Planar.LogPoleFlux.kernel.log",
+      "log_sha256": "3ee9e3ac65b3093c808136c691416e61fc0dd3eb13909e2fcb56f4a5b4548588"
+    },
+    "PDELibNextR59.Planar.PohozaevMass": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "513c8c803021bbc42a2384ba97f5c9028caab9c1c77f70c8b6387b67002a4c20",
+      "elapsed_seconds": 2.9,
+      "log": "PDELibNextR59.Planar.PohozaevMass.kernel.log",
+      "log_sha256": "3d213dd378eeb4f6842e84471a37bec5283f1d1e4c142aaf8d61a0cc796d6534"
+    },
+    "PDELibNextR59.Planar.RobinDerivative": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "4efd986fd14a278fb86d08115699f33db105e6ea512f83a8810249fb8146a700",
+      "elapsed_seconds": 2.95,
+      "log": "PDELibNextR59.Planar.RobinDerivative.kernel.log",
+      "log_sha256": "01f5bd1050c6fcc770dfef432914786035d4e4ad3d5a799cff83fd2492f07b64"
+    },
+    "PDELibNextR59.Planar.TranslationFlux": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "d1de9c0a2e3f9762ad1017392cf45efb248fd1d7fb423d73955961218e4c7970",
+      "elapsed_seconds": 3.09,
+      "log": "PDELibNextR59.Planar.TranslationFlux.kernel.log",
+      "log_sha256": "f2e982df1c97bb72b07c11ee474d9b97c559e997c4da7ddb9ab2710ad0ae2465"
+    },
+    "PDELibNextR59.Planar.TranslationPDE": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "production",
+      "object_sha256": "fa53bcc1ec3b091a726daaefbceb88652c8a20ae86a263d6b59913be362e429f",
+      "elapsed_seconds": 3.1,
+      "log": "PDELibNextR59.Planar.TranslationPDE.kernel.log",
+      "log_sha256": "1d5328dcf291f42375f3c7693e2e779ffbaf2afc4058fa70dc3435daf85161e0"
+    },
+    "PlanarPowerStress": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "restored",
+      "object_sha256": "6e43ca2c99b36d710f67a54d06cc09f300669eb1ac6d4daed2d74ffceeeffdaf",
+      "elapsed_seconds": 3.09,
+      "log": "PlanarPowerStress.kernel.log",
+      "log_sha256": "bad52dad6b4a8954dffc81bfd63bd969ae36b9a93a1653975620dc8cda0aab20"
+    },
+    "Prop28SourceLocalization": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "restored",
+      "object_sha256": "a897b692145b4d27a311b3399f04e71d4144e27993e387d6778caf482c17e64d",
+      "elapsed_seconds": 2.97,
+      "log": "Prop28SourceLocalization.kernel.log",
+      "log_sha256": "5b21864d3cb0134f946b177a640b6f081c798fa9d05303cabaefdffafa8f2d63"
+    },
+    "R59Checks.MeasureExample": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "cf2a85fdba0c2f6ef18ac6ec73b8e9ed7e0f3cdabfa3c6d95c7f7dfb483d24fc",
+      "elapsed_seconds": 3.03,
+      "log": "R59Checks.MeasureExample.kernel.log",
+      "log_sha256": "9d9037c59ece8bbb683c5d29497a63bd6036666c90b310ae178c481504164423"
+    },
+    "R59Independent.SharpExamples": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "independent-client",
+      "object_sha256": "75233aef239ad3366655349e82ae6e9f05ce8167ab28b18127354ad831cec390",
+      "elapsed_seconds": 2.98,
+      "log": "R59Independent.SharpExamples.kernel.log",
+      "log_sha256": "1ad2c49c0567237198a53e4438579a8ee6ea42cd820bf63f626c8db52a5d9107"
+    },
+    "TranslationClients": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "e4c3ea960605736537033b40d3a9adea980482a74710888a2ab2b6317d8bcd8d",
+      "elapsed_seconds": 2.92,
+      "log": "TranslationClients.kernel.log",
+      "log_sha256": "e6be2a63ef52aa2dafe18b5c5155fd25018bc816a4f8336ed2dd1176850b98c6"
+    },
+    "VerifyAtomicPowerSource": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "048b3cf13ea8d564d20403c6c0ad3348c41b17b194d3aed8e1dd4f335c418b21",
+      "elapsed_seconds": 2.84,
+      "log": "VerifyAtomicPowerSource.kernel.log",
+      "log_sha256": "97e8b16478e1d97c5d479c9e3c51140fe0c4aa73a4f517eb0a67bdb8576c5d15"
+    },
+    "reviewR59.Benchmark.CubicDilation": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "c0f174360a836d12b5f08da298e7114e6d591f41a7e61482a61da3e5d2047b2f",
+      "elapsed_seconds": 2.92,
+      "log": "reviewR59.Benchmark.CubicDilation.kernel.log",
+      "log_sha256": "dc3a0c81ade4280494179a15892be0eaad16ba389e15734074f3071ef408dad6"
+    },
+    "reviewR59.Benchmark.CubicZeroTraceDilation": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "ff07bfa53489ebbf0507f4d5e597542e77fd007e4db5de6883638fa84a614f9e",
+      "elapsed_seconds": 3.0,
+      "log": "reviewR59.Benchmark.CubicZeroTraceDilation.kernel.log",
+      "log_sha256": "719632c927de5759332bd0a09a8039c31ef9abe3ce9b3222d6542f158a3fa7c5"
+    },
+    "reviewR59.Benchmark.WeightedAxioms": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "axiom-check",
+      "object_sha256": "a344d42ed7b27b8223ac368c6b0418109875f48ac13e0fcc6ebd8e253e1007a3",
+      "elapsed_seconds": 2.76,
+      "log": "reviewR59.Benchmark.WeightedAxioms.kernel.log",
+      "log_sha256": "eff1edb14b9371c1467296852ec588bdb494896930f8744f02b215d5c1ab9c69"
+    },
+    "reviewR59.Benchmark.WeightedInterval": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "7a63817f89ed72b0331bea2be78d4ddceede31252ba01d48b0cdcdb90deb45a9",
+      "elapsed_seconds": 2.79,
+      "log": "reviewR59.Benchmark.WeightedInterval.kernel.log",
+      "log_sha256": "b397a21fb92f61fca32b5ea6708d935b276fba18c494e2b963428a65613ea87d"
+    },
+    "reviewR59.Bubble.DiskRobinClient": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "186205dd8ad1fe91591f0e59ca9fd4d13bbb7d06b4aa73f4a0c8a4a415708e7c",
+      "elapsed_seconds": 3.15,
+      "log": "reviewR59.Bubble.DiskRobinClient.kernel.log",
+      "log_sha256": "e309fdfeac49a5569625588848a61cbe41a5991ff8f9998c20a0bc660e93c37f"
+    },
+    "reviewR59.Bubble.RobinAxioms": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "axiom-check",
+      "object_sha256": "0b1a3fa34da554dd83ef836bee0c664188bb5abc894f0e057b7e67fd11312daa",
+      "elapsed_seconds": 3.08,
+      "log": "reviewR59.Bubble.RobinAxioms.kernel.log",
+      "log_sha256": "a39c4f8e1aa23467f9e0be8ddc5babafbb682d122f4516dd19bf0dd0077b65e9"
+    },
+    "reviewR59.Bubble.TranslatedDisk": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "d6b031f2faa4715489131057e1c2af0d50a860da30717cf43d358cd3b4501481",
+      "elapsed_seconds": 3.05,
+      "log": "reviewR59.Bubble.TranslatedDisk.kernel.log",
+      "log_sha256": "88702f2b6e5f8e48cec052ed639ebb613b3674b9603002e461ecdfe2e6c79ad7"
+    },
+    "reviewR59.Coupled.Example": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "50b2bd9a713e96ccc3042e0fbfb5a598864c83cbf5db141f04ba6c32664d51d7",
+      "elapsed_seconds": 2.84,
+      "log": "reviewR59.Coupled.Example.kernel.log",
+      "log_sha256": "f483922ef71d0693d61fe0276ad04f79f7b609852a23ce5489f241211b22eebf"
+    },
+    "reviewR59.Coupled.Transverse": {
+      "exit": 0,
+      "replay_confirmed": true,
+      "role": "client",
+      "object_sha256": "8404f4c1ef992464c01c6f5799c7d89ec0fd4fd784daeab98ba926e63f7bfd30",
+      "elapsed_seconds": 2.8,
+      "log": "reviewR59.Coupled.Transverse.kernel.log",
+      "log_sha256": "f32bf25672a70be905d1b591eb16cf11ac5f424826bd5de67c4bfc21e242b7bd"
+    }
+  }
+}

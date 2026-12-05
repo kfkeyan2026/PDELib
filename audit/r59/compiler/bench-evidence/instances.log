@@ -1,0 +1,6 @@
+'PDELibNextR59.Checks.WeightedInterval.physical_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.WeightedInterval.nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.WeightedInterval.negative_distortion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.isLeast_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.analytic_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.physical_ground_mode' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,16 @@
+{
+  "module": "PDELibNextR59.Benchmark.WeightedInterval",
+  "client": "reviewR59.Benchmark.WeightedInterval",
+  "Lean": "4.36.0-rc2",
+  "product_strict_exit": 0,
+  "client_strict_exit": 0,
+  "print_axioms_exit": 0,
+  "public_declarations": 15,
+  "client_examples": 3,
+  "sha256": {
+    "additions/PDELibNextR59/Benchmark/WeightedInterval.lean": "e25ccbee5ed61e6e0a12ebcd7bb72369dc3fd19c740d02666223d67b9ebd3b79",
+    "checks/Benchmark/WeightedInterval.lean": "3ff119a380841e2ac724a7df2dc92ad2bab7dd61cea9d1d1d2a8d7665feef1aa",
+    "lean-project/.lake/build/lib/lean/PDELibNextR59/Benchmark/WeightedInterval.olean": "e9796a8bd5d246b94e1d643cc2c03396c08b3aba2a4248e08f2623c81993dd68",
+    "lean-project/.lake/build/lib/lean/reviewR59/Benchmark/WeightedInterval.olean": "7a63817f89ed72b0331bea2be78d4ddceede31252ba01d48b0cdcdb90deb45a9"
+  }
+}

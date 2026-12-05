@@ -1,0 +1,47 @@
+{
+  "module": "PDELibNextR59.Benchmark.CubicDilation",
+  "lean": "4.36.0-rc2",
+  "strict_flags": [
+    "-DautoImplicit=false",
+    "-DwarningAsError=true"
+  ],
+  "product_exit": 0,
+  "client_exit": 0,
+  "axiom_exit": 0,
+  "public_checked": 10,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "source": {
+      "name": "CubicDilation.lean",
+      "sha256": "fb53f10e1caadd89aefc01bc9dd1c012828b600c050638371febdfc89b7ca101"
+    },
+    "client": {
+      "name": "CubicDilation.lean",
+      "sha256": "476d6b16fa0cf2e9a7cc6c39c29d731abb6bfe060600271777a7e81664330699"
+    },
+    "source_olean": {
+      "name": "CubicDilation.olean",
+      "sha256": "a61870590a4b04680c3be81a6f892859f876c9ce160ab39ce453e7b2136c114c"
+    },
+    "client_olean": {
+      "name": "CubicDilation.olean",
+      "sha256": "c0f174360a836d12b5f08da298e7114e6d591f41a7e61482a61da3e5d2047b2f"
+    },
+    "compiler_log": {
+      "name": "cubic-product.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "client_log": {
+      "name": "cubic-instances.log",
+      "sha256": "e83fee7efe07658f520fce32827f4aa6313ee72cd42e4838b8e5bb66be686756"
+    },
+    "axiom_log": {
+      "name": "cubic-axioms.log",
+      "sha256": "fb686ea55fafb8ab04c6a6fd39012c9e3d571aeb44bc10d5f709ae70b56a0a5e"
+    }
+  }
+}

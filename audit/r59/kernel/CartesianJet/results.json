@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Planar.CartesianJet"
+  ],
+  "objects": {
+    "PDELibNextR59.Planar.CartesianJet": {
+      "path": "PDELibNextR59/Planar/CartesianJet.olean",
+      "sha256": "5e20820653d6963836da3ea763613319fffb1d6c049b9fda1a7011b5629a34d4"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/CartesianJet/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "19d6351f0175d09301b4e121351704f1d603e0ad4a786cad389e463be7f98d92"
+  },
+  "declaration_count": 13,
+  "counts_by_owner": {
+    "PDELibNextR59.Planar.CartesianJet": 13
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Planar.CartesianJet": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Planar.CartesianJet"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Planar.CartesianJet.kernel.log",
+      "sha256": "973766484f2f0cf740049b0d461f1168bcc3806fb20c2d8f9535075fb157873a"
+    }
+  }
+}

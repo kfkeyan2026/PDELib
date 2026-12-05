@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Benchmark.SpatialResolvent"
+  ],
+  "objects": {
+    "PDELibNextR59.Benchmark.SpatialResolvent": {
+      "path": "PDELibNextR59/Benchmark/SpatialResolvent.olean",
+      "sha256": "c12cb1845146bf36b752fb79d50af5be7ed4bf9defc47fc9ee149134427c1534"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/SpatialResolvent/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "18d6e3e91b4f7538eeda8bbb0df817fb7b5fa0806be79ea7a2416b2ff3a212fe"
+  },
+  "declaration_count": 23,
+  "counts_by_owner": {
+    "PDELibNextR59.Benchmark.SpatialResolvent": 23
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Benchmark.SpatialResolvent": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Benchmark.SpatialResolvent"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Benchmark.SpatialResolvent.kernel.log",
+      "sha256": "4bb4c11d84baf80dc65416e1d53819feba488ae1cf711181467f69f01ccd37f4"
+    }
+  }
+}

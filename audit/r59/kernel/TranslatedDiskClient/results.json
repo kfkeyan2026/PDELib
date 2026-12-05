@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "reviewR59.Bubble.TranslatedDisk"
+  ],
+  "objects": {
+    "reviewR59.Bubble.TranslatedDisk": {
+      "path": "reviewR59/Bubble/TranslatedDisk.olean",
+      "sha256": "d6b031f2faa4715489131057e1c2af0d50a860da30717cf43d358cd3b4501481"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/TranslatedDiskClient/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "f425b668f39e1a9a741e7d0a0fd3d3ca2204fc4ac23dc009252ff62cdfdd90ca"
+  },
+  "declaration_count": 3,
+  "counts_by_owner": {
+    "reviewR59.Bubble.TranslatedDisk": 3
+  },
+  "kernel_checks": {
+    "reviewR59.Bubble.TranslatedDisk": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "reviewR59.Bubble.TranslatedDisk"
+      ],
+      "exit": 0,
+      "log": "reviewR59.Bubble.TranslatedDisk.kernel.log",
+      "sha256": "88702f2b6e5f8e48cec052ed639ebb613b3674b9603002e461ecdfe2e6c79ad7"
+    }
+  }
+}

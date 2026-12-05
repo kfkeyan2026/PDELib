@@ -1,0 +1,31 @@
+{
+  "pinned_lean_and_mathlib": "See tooling/compiler-receipt.json",
+  "flags": [
+    "-j2",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true"
+  ],
+  "modules": {
+    "DiskBranch": {
+      "source_sha256": "d9dafcf325e9bffde11f81375cbeba090e664f23f4f71e16b57bf8582be27dff",
+      "olean_sha256": "4e6311be614ea6b4298fde27ac24f5d6d699e9d8617c8f69466ebafc2f40ba0a",
+      "strict_lean_exit": 0
+    },
+    "LoadMultiplicity": {
+      "source_sha256": "165b24eca2789ce5a9bf112d039700b849f5e3b97a6ed2d6254ce295d15cbbe9",
+      "olean_sha256": "99b7af543347d8d6c55349e066a4aa9608c2bf72149ba4e0570bd74899dd8e2d",
+      "strict_lean_exit": 0
+    },
+    "Synchronization": {
+      "source_sha256": "fb3eb44c776b3639cec98deea1565c5a1fba8384dee1679f543ba40e9944edde",
+      "olean_sha256": "2b57133bcd4453310125af29e1cb541168ef775c8d9bea1bfff0676a0e4d06af",
+      "strict_lean_exit": 0
+    },
+    "TransverseBarrier": {
+      "source_sha256": "91de1cd7b165e907e26a58f9bab383ec3624d856c46ff183ae15d7ee1057920e",
+      "olean_sha256": "a3503fc083ca7f36bcbe73e824c6a17495c107fc19eae57bc51c6912d672e740",
+      "strict_lean_exit": 0
+    }
+  },
+  "independent_audit": "See accompanying declaration census and leanchecker records"
+}

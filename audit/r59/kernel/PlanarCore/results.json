@@ -1,0 +1,92 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "DiskEnergyFlux",
+    "FluxClients",
+    "LogPoleClients",
+    "PDELibNextR59.Planar.PohozaevMass"
+  ],
+  "objects": {
+    "DiskEnergyFlux": {
+      "path": "DiskEnergyFlux.olean",
+      "sha256": "254d6552568622e1b090dd25bb7a4901df2b5ffecca8e8991c006413948bc615"
+    },
+    "FluxClients": {
+      "path": "FluxClients.olean",
+      "sha256": "471ec87c10a16e3fb574870f928e67c5c075ae291f0de129e957df4ca2c90e99"
+    },
+    "LogPoleClients": {
+      "path": "LogPoleClients.olean",
+      "sha256": "134a5ebab06a0003f95b083e980386fcf60d8e40ddd6ecbe4303b3eee8bd24ea"
+    },
+    "PDELibNextR59.Planar.PohozaevMass": {
+      "path": "PDELibNextR59/Planar/PohozaevMass.olean",
+      "sha256": "513c8c803021bbc42a2384ba97f5c9028caab9c1c77f70c8b6387b67002a4c20"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/PlanarCore/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "e4f2450ddb7fbeee0a091ee54408e980bcda373f37325b39ee4232f8476a652e"
+  },
+  "declaration_count": 73,
+  "counts_by_owner": {
+    "DiskEnergyFlux": 29,
+    "FluxClients": 21,
+    "LogPoleClients": 19,
+    "PDELibNextR59.Planar.PohozaevMass": 4
+  },
+  "kernel_checks": {
+    "DiskEnergyFlux": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "DiskEnergyFlux"
+      ],
+      "exit": 0,
+      "log": "DiskEnergyFlux.kernel.log",
+      "sha256": "7d23826fac236983bd9cb6f40308f4cf89ad6693edf46b8415599fa147f9b385"
+    },
+    "FluxClients": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "FluxClients"
+      ],
+      "exit": 0,
+      "log": "FluxClients.kernel.log",
+      "sha256": "6e4d97c7d5d25be8e1334da862f0dbb66d6e6ce33af26e757740eba8b3582149"
+    },
+    "LogPoleClients": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "LogPoleClients"
+      ],
+      "exit": 0,
+      "log": "LogPoleClients.kernel.log",
+      "sha256": "1382c8bde4bee19832827115c00a5fa3a795fc0b12b695d3dc89c56120780887"
+    },
+    "PDELibNextR59.Planar.PohozaevMass": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Planar.PohozaevMass"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Planar.PohozaevMass.kernel.log",
+      "sha256": "3d213dd378eeb4f6842e84471a37bec5283f1d1e4c142aaf8d61a0cc796d6534"
+    }
+  }
+}

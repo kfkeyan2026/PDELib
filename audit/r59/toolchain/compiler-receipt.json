@@ -1,0 +1,26 @@
+{
+  "lean": "Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+  "lake": "Lake version 5.0.0-src+b35cb10 (Lean version 4.36.0-rc2)",
+  "package_commits": {
+    "plausible": "129d1ba9a16bc0660f46c79e9fb041ef5d5d80de",
+    "LeanSearchClient": "c61286b7b63cbfd563b28e11e81d0a18233a044a",
+    "importGraph": "e5d5639bedc7feecfbcb98e30b3bf26463d9f722",
+    "proofwidgets": "16259c0d07d61ee37d999d05b5cf96338b8daa11",
+    "aesop": "7d11bfa88558f8d3d90afdf6bd877ed70001498d",
+    "Qq": "b0256621cb88178e9ad932a53633077b3029e621",
+    "batteries": "4af7237d146261353907b06a01b6f3fc06cfa067",
+    "Cli": "c09cb1e4f1e6e1c231a1175a12b681b075054a1b",
+    "mathlib": "1d2d28f3e26701df896ceae6d5f96e5fb8be4519"
+  },
+  "toolchain_download": {
+    "release": "https://github.com/leanprover/lean4/releases/tag/v4.36.0-rc2",
+    "filename": "lean-4.36.0-rc2-linux.tar.zst",
+    "verified_sha256": "0a0a3208617e9eab92f1041efa83ad94d405e69d172fb654a62dbfa9fbc5313b",
+    "size_bytes": 608393640
+  },
+  "cache": {
+    "downloaded": 3899,
+    "decompressed": 3899,
+    "file": "mathlib-cache.log"
+  }
+}

@@ -1,0 +1,6 @@
+'PDELibNextR59.Coupled.TransverseBarrier.transverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.TransverseBarrier.synchronized_of_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PDELibNextR59.Checks.Transverse.squareRoot_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.Transverse.sharp_balanced_pair' depends on axioms: [propext, Classical.choice, Quot.sound]

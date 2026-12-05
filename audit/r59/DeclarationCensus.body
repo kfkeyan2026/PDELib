@@ -1,0 +1,82 @@
+/-! Independent incremental compiler ownership, complete types and direct axiom graph.
+The direct traversal bypasses imported axiom caches; credits R40R supplement. -/
+open Lean Elab Command in
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let allowed : Array Name := #[`propext, `Classical.choice, `Quot.sound]
+  let audit (root : Name) (owner scope : String) : CommandElabM Unit := do
+    let mut pending : Array Name := #[root]
+    let mut seen : NameSet := {}
+    let mut axioms : NameSet := {}
+    let mut quotients : NameSet := {}
+    let mut bodyCount : Nat := 0
+    let mut inductiveCount : Nat := 0
+    let mut recursorCount : Nat := 0
+    let mut opaqueCount : Nat := 0
+    while !pending.isEmpty do
+      let n := pending.back!
+      pending := pending.pop
+      if seen.contains n then continue
+      seen := seen.insert n
+      let some ci := env.checked.get.find? n | throwError "Missing checked constant {n} (root {root})"
+      pending := pending ++ ci.type.getUsedConstants
+      match ci with
+      | .axiomInfo _ => axioms := axioms.insert n
+      | .defnInfo v =>
+        pending := pending ++ v.value.getUsedConstants
+        bodyCount := bodyCount+1
+      | .thmInfo v =>
+        pending := pending ++ v.value.getUsedConstants
+        bodyCount := bodyCount+1
+      | .opaqueInfo v =>
+        pending := pending ++ v.value.getUsedConstants
+        bodyCount := bodyCount+1
+        opaqueCount := opaqueCount+1
+      | .inductInfo v =>
+        pending := pending ++ v.ctors.toArray ++ v.all.toArray
+        inductiveCount := inductiveCount+1
+      | .ctorInfo v => pending := pending.push v.induct
+      | .recInfo v =>
+        pending := pending ++ v.all.toArray
+        for rule in v.rules do
+          pending := pending.push rule.ctor ++ rule.rhs.getUsedConstants
+        recursorCount := recursorCount+1
+      | .quotInfo _ => quotients := quotients.insert n
+    let axs := axioms.toArray.qsort Name.lt
+    let unexpected := axs.filter fun n => !allowed.contains n
+    let some ciRoot := env.checked.get.find? root | throwError "Missing root {root}"
+    let typ ← liftTermElabM do
+      withOptions (fun opts => opts.setBool `pp.proofs true |>.setBool `pp.deepTerms true
+        |>.setBool `pp.fullNames true |>.set `pp.maxSteps (1000000:Nat)) do
+        return (← Meta.ppExpr ciRoot.type).pretty
+    let row := Json.mkObj [
+      ("scope",toJson scope), ("owner",toJson owner), ("name",toJson root.toString),
+      ("axioms",toJson (axs.map Name.toString)), ("type_pretty",toJson typ),
+      ("visited_constants",toJson seen.size), ("body_nodes",toJson bodyCount),
+      ("inductive_nodes",toJson inductiveCount), ("recursor_nodes",toJson recursorCount),
+      ("opaque_body_nodes",toJson opaqueCount),
+      ("kernel_quotient_primitives",toJson ((quotients.toArray.qsort Name.lt).map Name.toString))]
+    logInfo m!"DIRECT_AUDITED {row.compress}"
+    unless unexpected.isEmpty do throwError "Unexpected axioms {unexpected} (root {root})"
+  let mut count : Nat := 0
+  let mut modules : Array Name := #[]
+  let owners : Array Name := __OWNER_NAMES__
+  for owner in env.header.moduleNames, data in env.header.moduleData do
+    if !owners.contains owner then continue
+    modules := modules.push owner
+    for n in data.constNames do
+      let some i := env.getModuleIdxFor? n | throwError "Missing owner {n}"
+      if env.header.moduleNames[i.toNat]! != owner then continue
+      let some ci := env.checked.get.find? n | throwError "Missing checked constant {n}"
+      if ci.isUnsafe then throwError "Unsafe product {n}"
+      match ci with
+      | .axiomInfo _ => throwError "New product axiom {n}"
+      | .defnInfo d =>
+        if d.safety != .safe then throwError "Non-total product definition {n}"
+      | _ => pure ()
+      audit n owner.toString "product"
+      count := count+1
+  if count == 0 then throwError "No owned declarations imported"
+  logInfo m!"PRODUCT_COUNT {count}"
+  logInfo m!"MODULES {(toJson (modules.map Name.toString)).compress}"
+  unless modules.size == owners.size do throwError "Requested {owners.size} modules, saw {modules.size}"

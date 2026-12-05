@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "TranslationClients"
+  ],
+  "objects": {
+    "TranslationClients": {
+      "path": "TranslationClients.olean",
+      "sha256": "e4c3ea960605736537033b40d3a9adea980482a74710888a2ab2b6317d8bcd8d"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/TranslationClientsFinal/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "7be51b00b2e2d0250b4c68fb41156440a0a1a45ccd7b3eaf726891cf7774ff5a"
+  },
+  "declaration_count": 13,
+  "counts_by_owner": {
+    "TranslationClients": 13
+  },
+  "kernel_checks": {
+    "TranslationClients": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "TranslationClients"
+      ],
+      "exit": 0,
+      "log": "TranslationClients.kernel.log",
+      "sha256": "e6be2a63ef52aa2dafe18b5c5155fd25018bc816a4f8336ed2dd1176850b98c6"
+    }
+  }
+}

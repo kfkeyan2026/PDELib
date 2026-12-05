@@ -1,0 +1,60 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Bubble.RobinReciprocity",
+    "PDELibNextR59.Bubble.DiskRobinSelection"
+  ],
+  "objects": {
+    "PDELibNextR59.Bubble.RobinReciprocity": {
+      "path": "PDELibNextR59/Bubble/RobinReciprocity.olean",
+      "sha256": "95b2d35254c370a9c2556cf2cff1d449fe638e5f436eb9db3c1cb3b9a32b3793"
+    },
+    "PDELibNextR59.Bubble.DiskRobinSelection": {
+      "path": "PDELibNextR59/Bubble/DiskRobinSelection.olean",
+      "sha256": "dab7781df172a23f3e64b3997e27f05be09a3991e748f9b532bbcda7ce8960a1"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/BubbleCore/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "c041e37308fa179ed57c39d8eb1dcd27e796c3db261b7c281b867b757e8e939c"
+  },
+  "declaration_count": 34,
+  "counts_by_owner": {
+    "PDELibNextR59.Bubble.RobinReciprocity": 14,
+    "PDELibNextR59.Bubble.DiskRobinSelection": 20
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Bubble.RobinReciprocity": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Bubble.RobinReciprocity"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Bubble.RobinReciprocity.kernel.log",
+      "sha256": "ec0330ef06a448cd0d4c2f7bf02ef332834f853dc275cee2d605ba5c286a8361"
+    },
+    "PDELibNextR59.Bubble.DiskRobinSelection": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Bubble.DiskRobinSelection"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Bubble.DiskRobinSelection.kernel.log",
+      "sha256": "1f7afb44c2940a765002ab27f0167e2ddb853f2e64ba5af639fdfd16d078d829"
+    }
+  }
+}

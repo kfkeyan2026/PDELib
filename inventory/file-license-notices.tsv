@@ -203,3 +203,34 @@ PDELib/FunctionSpaces/WeakDerivative/Identity.lean	4	Apache-2.0	Apache-2.0: see 
 PDELib/Operators/Neumann.lean	4	Apache-2.0	Derived from openai/math, Apache-2.0. See licenses/openai-math-LICENSE.
 PDELibViscosity/External/DifferentialGeometry/Analysis/Calculus/SardRegularValue.lean	7	Apache-2.0	Released under Apache 2.0 license as described in the file LICENSE.
 PDELibViscosity/External/DifferentialGeometry/External/TauCeti/Analysis/Calculus/Sard/EqualDimension.lean	7	Apache-2.0	Released under Apache 2.0 license as described in the file LICENSE.
+PDELibNextR59/Benchmark/CubicEnergyTests.lean	11	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib research code, using the project's critical Sobolev embedding,
+PDELibNextR59/Benchmark/SpatialResolvent.lean	8	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib research code. This module uses the weak Dirichlet inverse of
+PDELibNextR59/Benchmark/WeightedInterval.lean	14	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib research extension. The constant-coefficient spectral theorem is
+PDELibNextR59/Bubble/RobinReciprocity.lean	13	Historical notice; see PUBLICATION.en.md and LICENSE	Original private research contribution to PDELib. Reuses the R25 Green
+PDELibNextR59/Bubble/DiskRobinSelection.lean	15	Historical notice; see PUBLICATION.en.md and LICENSE	Original private PDELib contribution using the project authors' disk Green
+PDELibNextR59/Bubble/PhysicalRobinRows.lean	8	Historical notice; see PUBLICATION.en.md and LICENSE	identity and its disk proof. Original private research contribution to PDELib;
+PDELibNextR59/Measure/DiskMass.lean	9	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib private research increment by OpenAI Codex. The one-dimensional
+PDELibNextR59/Measure/DiskMass.lean	12	Historical notice; see PUBLICATION.en.md and LICENSE	uses Sébastien Gouëzel's Mathlib peak-function theorem (Apache-2.0).
+PDELibNextR59/Bubble/TranslatedDisk.lean	10	Historical notice; see PUBLICATION.en.md and LICENSE	Original private research code by OpenAI Codex. We reuse the PDELib R7 physical
+PDELibNextR59/Coupled/Synchronization.lean	7	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib research contribution, prepared with OpenAI Codex. For private
+PDELibNextR59/Coupled/LoadMultiplicity.lean	6	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib research contribution, prepared with OpenAI Codex for private
+PDELibNextR59/Coupled/DiskBranch.lean	8	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib research contribution, prepared with OpenAI Codex. For private
+PDELibNextR59/Coupled/TransverseBarrier.lean	7	Historical notice; see PUBLICATION.en.md and LICENSE	Original private PDELib research proof, prepared with OpenAI Codex. The
+PDELibNextR59/Measure/SelectedMeasure.lean	9	Historical notice; see PUBLICATION.en.md and LICENSE	Original private research code by OpenAI Codex. The field and calibration come
+PDELibNextR59/Measure/CoupledMass.lean	5	Historical notice; see PUBLICATION.en.md and LICENSE	8π. Original PDELib private research formalization. It uses R58's calibrated
+PDELibNextR59/Planar/LogPoleFlux.lean	8	Historical notice; see PUBLICATION.en.md and LICENSE	Original private research supplement for Proposition 2.8 of Qing Guo and Yixing Pu,
+research/flux/PlanarPowerStress.lean	12	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib private research code by OpenAI Codex. The Cartesian divergence and
+research/flux/PlanarPowerStress.lean	15	Historical notice; see PUBLICATION.en.md and LICENSE	Apache-2.0). Hessian symmetry and real-power differentiation use mathlib.
+research/flux/HarmonicEnergyWeights.lean	9	Historical notice; see PUBLICATION.en.md and LICENSE	For private research use in PDELib. Original proof code based on the local
+PDELibNextR59/Planar/PohozaevMass.lean	4	Historical notice; see PUBLICATION.en.md and LICENSE	/-! Original private PDELib supplement to Proposition 2.8 of arXiv:2612.03324.
+PDELibNextR59/Planar/BoundaryTrace.lean	6	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib private research supplement following Proposition 2.8 of
+PDELibNextR59/Planar/GreenMass.lean	3	Historical notice; see PUBLICATION.en.md and LICENSE	/-! Original private PDELib research supplement to Proposition 2.8 of arXiv:2612.03324.
+PDELibNextR59/Planar/CartesianJet.lean	7	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib proof using Mathlib's derivative and real supremum. -/
+research/atomic/Prop28SourceLocalization.lean	9	Historical notice; see PUBLICATION.en.md and LICENSE	Private research draft, original proof code. Reuses Mathlib real powers and
+research/atomic/AtomicPowerSource.lean	8	Historical notice; see PUBLICATION.en.md and LICENSE	Private research. Original code for the source-measure step of Proposition 2.8.
+research/atomic/AtomicTwoSite.lean	6	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib research client for the atomic-source theorem. Continuous affine profiles
+Benchmark/SpatialResolventClient.lean	5	Historical notice; see PUBLICATION.en.md and LICENSE	Original PDELib client. The nonzero source is obtained from PDELib's compact bump. -/
+research/flux/FluxClients.lean	13	Historical notice; see PUBLICATION.en.md and LICENSE	Original private research code by OpenAI Codex. Thanks to the mathlib contributors
+R59Checks/MeasureExample.lean	3	Historical notice; see PUBLICATION.en.md and LICENSE	/-! PDELib private research examples on the physical disk. The nonconstant
+reviewR59/Coupled/Example.lean	3	Historical notice; see PUBLICATION.en.md and LICENSE	/- Original private PDELib research client. The two physical rows here have
+reviewR59/Coupled/Transverse.lean	3	Historical notice; see PUBLICATION.en.md and LICENSE	/- Independent uses of the nonlinear comparison API for PDELib private research. -/

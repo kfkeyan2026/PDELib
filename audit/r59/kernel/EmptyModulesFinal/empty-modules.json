@@ -1,0 +1,64 @@
+{
+  "accepted": true,
+  "counts_by_owner": {
+    "PDELibNextR59": 0,
+    "reviewR59.Benchmark.WeightedAxioms": 0,
+    "reviewR59.Bubble.RobinAxioms": 0
+  },
+  "objects": {
+    "PDELibNextR59": {
+      "path": "PDELibNextR59.olean",
+      "sha256": "10c771f890cfe2d4ae0de17952d957edd11bbc867d631e2d4ce5a9f5b372b294"
+    },
+    "reviewR59.Benchmark.WeightedAxioms": {
+      "path": "reviewR59/Benchmark/WeightedAxioms.olean",
+      "sha256": "a344d42ed7b27b8223ac368c6b0418109875f48ac13e0fcc6ebd8e253e1007a3"
+    },
+    "reviewR59.Bubble.RobinAxioms": {
+      "path": "reviewR59/Bubble/RobinAxioms.olean",
+      "sha256": "0b1a3fa34da554dd83ef836bee0c664188bb5abc894f0e057b7e67fd11312daa"
+    }
+  },
+  "kernel_checks": {
+    "PDELibNextR59": {
+      "args": [
+        "lean",
+        "/workspace/scratch/34a6ab3ba0ca/next-work/audit/EmptyModulesFinal/ExactUmbrellaKernel.lean"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.kernel.log",
+      "sha256": "8fab5c3098b5ca503ca152649b27b689cce9d6a15b47496a4c0427b3f784c562"
+    },
+    "reviewR59.Benchmark.WeightedAxioms": {
+      "args": [
+        "leanchecker",
+        "-v",
+        "reviewR59.Benchmark.WeightedAxioms"
+      ],
+      "exit": 0,
+      "log": "reviewR59.Benchmark.WeightedAxioms.kernel.log",
+      "sha256": "eff1edb14b9371c1467296852ec588bdb494896930f8744f02b215d5c1ab9c69"
+    },
+    "reviewR59.Bubble.RobinAxioms": {
+      "args": [
+        "leanchecker",
+        "-v",
+        "reviewR59.Bubble.RobinAxioms"
+      ],
+      "exit": 0,
+      "log": "reviewR59.Bubble.RobinAxioms.kernel.log",
+      "sha256": "a39c4f8e1aa23467f9e0be8ddc5babafbb682d122f4516dd19bf0dd0077b65e9"
+    }
+  },
+  "owner_log": {
+    "args": [
+      "lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/EmptyModulesFinal/ModuleOwners.lean"
+    ],
+    "exit": 0,
+    "log": "owners.log",
+    "sha256": "c610b12af129232d11c3832d29d008d0b871273b25cfbb7194f03464a28af7e2"
+  }
+}

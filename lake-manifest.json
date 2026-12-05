@@ -111,7 +111,7 @@
    "configFile": "lakefile.lean"
   }
  ],
- "name": "PDELibNextR58",
+ "name": "PDELibR59PublicRelease",
  "lakeDir": ".lake",
  "fixedToolchain": true
 }

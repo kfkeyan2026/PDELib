@@ -1,6 +1,6 @@
-name = "PDELibNextR58"
+name = "PDELibR59PublicRelease"
 version = "0.7.0"
-defaultTargets = ["PDELibNextR58"]
+defaultTargets = ["PDELibR59Public"]
 
 [leanOptions]
 autoImplicit = false
@@ -191,3 +191,41 @@ name = "PDELibNextR57"
 
 [[lean_lib]]
 name = "PDELibNextR58"
+
+[[lean_lib]]
+name = "R59AtomicSources"
+srcDir = "research/atomic"
+roots = ["AtomicPowerSource", "AtomicTwoSite", "Prop28SourceLocalization", "VerifyAtomicPowerSource"]
+
+[[lean_lib]]
+name = "R59FluxSources"
+srcDir = "research/flux"
+roots = ["CenteredGreenDisk", "DiskEnergyFlux", "FluxClients", "HarmonicEnergyWeights", "PlanarPowerStress"]
+
+[[lean_lib]]
+name = "R59LegacyClients"
+srcDir = "research/clients"
+roots = ["LogPoleClients", "TranslationClients"]
+
+[[lean_lib]]
+name = "reviewR59"
+roots = ["reviewR59.Benchmark.CubicDilation", "reviewR59.Benchmark.CubicZeroTraceDilation", "reviewR59.Benchmark.WeightedAxioms", "reviewR59.Benchmark.WeightedInterval", "reviewR59.Bubble.DiskRobinClient", "reviewR59.Bubble.RobinAxioms", "reviewR59.Bubble.TranslatedDisk", "reviewR59.Coupled.Example", "reviewR59.Coupled.Transverse"]
+
+[[lean_lib]]
+name = "R59Independent"
+roots = ["R59Independent.SharpExamples"]
+
+[[lean_lib]]
+name = "R59Checks"
+roots = ["R59Checks.MeasureExample"]
+
+[[lean_lib]]
+name = "Benchmark"
+roots = ["Benchmark.SpatialResolventClient"]
+
+[[lean_lib]]
+name = "PDELibNextR59"
+
+[[lean_lib]]
+name = "PDELibR59Public"
+roots = ["PDELibNextR59.Public"]

@@ -1,0 +1,15 @@
+{
+  "prior_source_map_sha256": "df45b5cb45f0cb9ff52bdc28ed1717074eb5710a2eedc52fcff78f9a865cce8f",
+  "final_source_map_sha256": "30d78bddb2a3d67061d7ab6c7d8375e9fe522104cc835571cffe81c0220c685a",
+  "rows": 48,
+  "changes": [
+    {
+      "file_line": 46,
+      "module": "reviewR59.Bubble.RobinAxioms",
+      "column": "role",
+      "prior_value": "client",
+      "final_value": "axiom-check"
+    }
+  ],
+  "verification": "Replacing only the role field on this row reproduces the previously signed SHA-256 byte-for-byte."
+}

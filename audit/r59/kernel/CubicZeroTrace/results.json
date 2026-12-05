@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Benchmark.CubicZeroTraceDilation"
+  ],
+  "objects": {
+    "PDELibNextR59.Benchmark.CubicZeroTraceDilation": {
+      "path": "PDELibNextR59/Benchmark/CubicZeroTraceDilation.olean",
+      "sha256": "1e3725f1a3506dccefe0964f05b863a1c2551af815da403e358315d43ef3eedc"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/CubicZeroTrace/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "360e58ce7f703ff59baebb3bdff20aa97704ecae84a72ec6fb5b7b5d29019846"
+  },
+  "declaration_count": 11,
+  "counts_by_owner": {
+    "PDELibNextR59.Benchmark.CubicZeroTraceDilation": 11
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Benchmark.CubicZeroTraceDilation": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Benchmark.CubicZeroTraceDilation"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Benchmark.CubicZeroTraceDilation.kernel.log",
+      "sha256": "44c7666901ad602419ad9b677acd3798f26a8a9bb09debab9cafa5e4611ad0a1"
+    }
+  }
+}

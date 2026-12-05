@@ -1,0 +1,47 @@
+{
+  "module": "PDELibNextR59.Benchmark.CubicZeroTraceDilation",
+  "lean": "4.36.0-rc2",
+  "strict_flags": [
+    "-DautoImplicit=false",
+    "-DwarningAsError=true"
+  ],
+  "product_exit": 0,
+  "client_exit": 0,
+  "axiom_exit": 0,
+  "public_checked": 3,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "source": {
+      "name": "CubicZeroTraceDilation.lean",
+      "sha256": "7d0724e742fc2e68d7944c3f21cd0965ef0070795aa06a1c9c4b8f1ece7f2979"
+    },
+    "client": {
+      "name": "CubicZeroTraceDilation.lean",
+      "sha256": "7db676c823cd5d20fbe74cdd7ea6511e74f1ce2d6ed96e7b79120ed0ef1811cd"
+    },
+    "source_olean": {
+      "name": "CubicZeroTraceDilation.olean",
+      "sha256": "1e3725f1a3506dccefe0964f05b863a1c2551af815da403e358315d43ef3eedc"
+    },
+    "client_olean": {
+      "name": "CubicZeroTraceDilation.olean",
+      "sha256": "ff07bfa53489ebbf0507f4d5e597542e77fd007e4db5de6883638fa84a614f9e"
+    },
+    "compiler_log": {
+      "name": "zerotrace-product.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "client_log": {
+      "name": "zerotrace-instances.log",
+      "sha256": "c1038e5dbac5c546b60a7e4de2a31e7f71c2f7e54bb157577f8f430edc6f6cb1"
+    },
+    "axiom_log": {
+      "name": "zerotrace-axioms.log",
+      "sha256": "c0369dc4dceec9f8797fa141285549acb4b7a054f0435f9eb6d5f8e314ea176c"
+    }
+  }
+}

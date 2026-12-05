@@ -1,0 +1,18 @@
+import PDELibNextR59.Bubble.PhysicalRobinRows
+#print axioms PDELibNextR59.RobinReciprocity.Reciprocal
+#print axioms PDELibNextR59.RobinReciprocity.lift_swap
+#print axioms PDELibNextR59.RobinReciprocity.center_eq_space
+#print axioms PDELibNextR59.RobinReciprocity.robin_fderiv_apply
+#print axioms PDELibNextR59.RobinReciprocity.robin_critical_iff
+#print axioms PDELibNextR59.RobinReciprocity.leadingVector_eq_robin
+#print axioms PDELibNextR59.RobinReciprocity.critical_of_zero_multipliers
+#print axioms PDELibNextR59.DiskRobinSelection.regularLift_eq_reflected
+#print axioms PDELibNextR59.DiskRobinSelection.physical_kernel_eq
+#print axioms PDELibNextR59.DiskRobinSelection.disk_reciprocal
+#print axioms PDELibNextR59.DiskRobinSelection.physical_robin_eq
+#print axioms PDELibNextR59.DiskRobinSelection.eq_zero_of_robin_critical
+#print axioms PDELibNextR59.DiskRobinSelection.zero_multiplier_path_limits_at_origin
+#print axioms PDELibNextR59.DiskRobinSelection.eventually_nonzero_at_offcentre
+
+#print axioms PDELibNextR59.RobinReciprocity.actual_rows_tendsto
+#print axioms PDELibNextR59.RobinReciprocity.critical_of_frequent_zero

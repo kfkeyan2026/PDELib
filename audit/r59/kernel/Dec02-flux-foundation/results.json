@@ -1,0 +1,76 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "CenteredGreenDisk",
+    "HarmonicEnergyWeights",
+    "PlanarPowerStress"
+  ],
+  "objects": {
+    "CenteredGreenDisk": {
+      "path": "CenteredGreenDisk.olean",
+      "sha256": "ed247f774e0c24a3791ef5e8f110f675ca54599a93d40a2b6f5bb843939684e5"
+    },
+    "HarmonicEnergyWeights": {
+      "path": "HarmonicEnergyWeights.olean",
+      "sha256": "034032c67ff9209b8f61ec00863974ba6612bbdf23c6e48e2f814bd8cfa2e547"
+    },
+    "PlanarPowerStress": {
+      "path": "PlanarPowerStress.olean",
+      "sha256": "6e43ca2c99b36d710f67a54d06cc09f300669eb1ac6d4daed2d74ffceeeffdaf"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/Dec02-flux-foundation/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "bcddbc372a4a565d8d0046ddb25946b155953db68b6f54035c4cfeecd17ee646"
+  },
+  "declaration_count": 62,
+  "counts_by_owner": {
+    "CenteredGreenDisk": 18,
+    "HarmonicEnergyWeights": 19,
+    "PlanarPowerStress": 25
+  },
+  "kernel_checks": {
+    "CenteredGreenDisk": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "CenteredGreenDisk"
+      ],
+      "exit": 0,
+      "log": "CenteredGreenDisk.kernel.log",
+      "sha256": "4c78de4887a1f8ce21c6d3e115da7144331a47c36006b9c661d9bf3320985f96"
+    },
+    "HarmonicEnergyWeights": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "HarmonicEnergyWeights"
+      ],
+      "exit": 0,
+      "log": "HarmonicEnergyWeights.kernel.log",
+      "sha256": "34389bfceaaf64da1b386ba437873958a497cc8c290baa16c5de8a94ef79fd9e"
+    },
+    "PlanarPowerStress": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PlanarPowerStress"
+      ],
+      "exit": 0,
+      "log": "PlanarPowerStress.kernel.log",
+      "sha256": "bad52dad6b4a8954dffc81bfd63bd969ae36b9a93a1653975620dc8cda0aab20"
+    }
+  }
+}

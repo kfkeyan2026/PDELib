@@ -1,3 +1,4 @@
+Benchmark.SpatialResolventClient
 PDELib
 PDELib.Elliptic.Boundary
 PDELib.Elliptic.Boundary.PublicH10
@@ -114,6 +115,11 @@ PDELibNextR4.Elliptic.SuperlevelCutoff
 PDELibNextR4.Elliptic.WeakPoissonInteriorLoad
 PDELibNextR4.Elliptic.WeakPoissonLoad
 PDELibNextR4.Variational.BrezisNirenbergExistence
+PDELibNextR59
+PDELibNextR59.Benchmark.CubicDilation
+PDELibNextR59.Benchmark.CubicEnergyTests
+PDELibNextR59.Benchmark.CubicZeroTraceDilation
+PDELibNextR59.Benchmark.SpatialResolvent
 PDELibNextR6
 PDELibNextR6.Boundary.AffineDirichlet
 PDELibNextR6.Boundary.AffineInstances
@@ -131,3 +137,5 @@ PDELibNextR6.Spectral.SpatialVariation
 PDELibViscosity
 PDELibViscosity.Comparison
 PDELibViscosity.Tests
+reviewR59.Benchmark.CubicDilation
+reviewR59.Benchmark.CubicZeroTraceDilation

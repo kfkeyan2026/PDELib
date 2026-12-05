@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Measure.CoupledMass"
+  ],
+  "objects": {
+    "PDELibNextR59.Measure.CoupledMass": {
+      "path": "PDELibNextR59/Measure/CoupledMass.olean",
+      "sha256": "f5c5a1da330161976d96662c15845218cecb197c914f0ea452728f6523a4ded7"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/CoupledMass/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "028e79c101c91af6b178e20681054e1ecc67c16f5c2982d0dc10277d682e5843"
+  },
+  "declaration_count": 3,
+  "counts_by_owner": {
+    "PDELibNextR59.Measure.CoupledMass": 3
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Measure.CoupledMass": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Measure.CoupledMass"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Measure.CoupledMass.kernel.log",
+      "sha256": "73593ad492ef6f3ff90097909e94929b28cbbe1a616c2e630085cfb3d0d9c750"
+    }
+  }
+}

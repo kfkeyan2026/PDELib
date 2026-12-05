@@ -1,0 +1,70 @@
+\documentclass[11pt,UTF8,fontset=none]{ctexart}
+\usepackage[a4paper,left=23mm,right=23mm,top=22mm,bottom=21mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,xcolor,fancyhdr,enumitem,hyperref}
+\setCJKmainfont{Noto Serif CJK SC}\setCJKsansfont{Noto Sans CJK SC}
+\setmainfont{TeX Gyre Pagella}\setsansfont{TeX Gyre Heros}
+\definecolor{navy}{HTML}{143649}\definecolor{teal}{HTML}{106663}
+\pagestyle{fancy}\fancyhf{}\lhead{\small\sffamily PDELib \enspace | \enspace R59}\rhead{\small 私人科研版}\cfoot{\small\thepage}
+\ctexset{section={format=\Large\sffamily\bfseries\color{navy},numbering=false},
+subsection={format=\normalsize\sffamily\bfseries\color{teal},numbering=false}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\newcommand{\R}{\mathbb R}\newcommand{\Om}{\Omega}\newcommand{\ep}{\varepsilon}
+\newcommand{\headnote}[1]{{\color{teal}\small\sffamily #1}\par}
+\begin{document}
+\headnote{2026 年 12 月 5 日 \quad 扰动方法与非线性椭圆分析}
+\section{R59 验收摘要}
+本版接续完整私用 R58，同时修复 12 月 2 日两组独立研究源码。第 4 节的 38 项设施与三个基准继续逐行跟踪。下列结论所用的域、方程与参数，均可在随包逐声明记录中核对。
+\subsection{源项集中在何处、质量有多大}
+在单位圆盘上，取 R58 已从原 Dirichlet 方程选出的同一支标量解。其原方程右端、同心子圆盘上的面积积分和有限测度极限分别为
+\[
+ f_\delta(z)=\frac{8\delta^2}{(\delta^2+|z|^2)^2},\qquad
+ \int_{|z|<r} f_\delta(z)\,dz=\frac{8\pi r^2}{\delta^2+r^2},\qquad
+ f_\delta\,\mathbf1_{B_1}\,dz\;\rightharpoonup\;8\pi\delta_0 .
+\]
+中式适用于 $0<r\le1$ 与该族有效的正尺度。右式对每个有界连续实测试函数成立。平移、缩放后，在任意圆盘 $B_R(c)$ 的实际零迹分支上，检验得到 $8\pi\delta_c$，其载荷为 $8\delta^2/(R^2+\delta^2)^2$。以 $r=\delta$ 检验，半径等于泡尺度时恰有 $4\pi$ 的源质量。
+\subsection{两分量系统已得到什么}
+对 $-\Delta u=\lambda[(1-a)e^u+a e^v]$ 与
+$-\Delta v=\lambda[b e^u+(1-b)e^v]$，圆盘齐次边值问题存在同步集中分支，两条真实反应源各以质量 $8\pi$ 集中。每个给定载荷 $0<\lambda<2$ 至少有两个不同的正解对。另一个结论适用于有界平面域及一般单调反应。若 $a+b\ge1$、$\lambda\ge0$、边界值相同、两行外力差至多为 $M$，且 $\overline\Om\subset\overline B_R(0)$，则
+\[
+ |u(x)-v(x)|\le \tfrac14 M (R^2-|x|^2).
+\]
+不对称权重与达到常数 $1/4$ 的实例已编译。不同中心的双分量分支以及强不定系统的右逆仍待构造。
+\subsection{一般域上的必要条件}
+对 Green 核互易的平面域，沿既有可容许解族，归一化物理约化行趋向 $(0,16\pi^2\partial_1 R,16\pi^2\partial_2 R)$。任意小尺度出现零乘子已强制极限中心为 Robin 函数的临界点。圆盘互易性通过 Perron 延拓唯一性证出。一般域上同时求解尺度行和两条平移行仍是独立的存在性问题。
+
+\newpage
+\section{三个端到端基准}
+\subsection{亚临界 Emden–Fowler 弱解}
+从三维非空有界开集上的非零、非负三次弱解出发，证明
+$U_r(x)=r^{-1}u(x/r)$ 在 $r\Om$ 上满足 $-\Delta U_r=U_r^3$ 的紧支测试弱式。梯度能与四次质量均精确乘以 $r^{-1}$。单位球放大两倍给出能量和质量减半的同一解族实例。任意次临界指数的统一结论仍按原清单单列。
+已将紧支光滑逼近一同运输到新域，得 $U_r\in H^1_0(r\Omega)$，且上述方程可对每个 $H^1_0(r\Omega)$ 函数测试；这两个结论用的是同一个缩放解。
+\subsection{小参数解与展开}
+设 $d\ge2$，$\Om\subset\R^d$ 为有界开集，$g\in L^2(\Om)$，$a\in L^\infty(\Om)$。对齐次 Dirichlet 问题 $-\Delta u=\ep(g+au)$，记 $P$ 为 Poisson 逆，$A$ 为先乘以 $a$ 再作用 $P$ 的能量空间算子。当 $\|\ep A\|<1$ 时，存在唯一弱解，且 $c_0=Pg$，$-\Delta c_{j+1}=a c_j$，并有
+\[
+ \left\|u-\sum_{j=0}^{n-1}\ep^{j+1}c_j\right\|
+ \le \frac{|\ep|^{n+1}\|A\|^n\|Pg\|}{1-\|\ep A\|}.
+\]
+圆盘阶跃势的实例给出非零源和非零解。一般非线性 $f(x,u)$ 的高阶展开需要对相应导数给出控制。
+\subsection{主特征值随区域与系数的解析变化}
+在 $(0,L)$ 上，令 $w=(1+bx)^{-2}$，考虑齐次 Dirichlet 问题
+$-[a(1+bx)^2 u']'+qw u=\lambda w u$。当 $L,a>0$ 且 $1+bL>0$，非仿射坐标 $y=x/(1+bx)$ 将该谱问题化为常系数问题。主特征值
+\[
+ \lambda_1=q+a\pi^2(1/L+b)^2
+\]
+是单的，对参数联合实解析。显式正特征函数与二阶变化均已验证。该定理适用于上述区间与变系数族，多维任意形变仍需独立证明。
+\newpage
+\section{命题 2.8 与可复查资料}
+\subsection{12 月 2 日草稿已进入哪些证明}
+两条原子幂源沿同一子列集中于有限峰点集的结论及双点实例已经编译。局部能量配对集中、序列估计等输入仍出现在 Lean 定理的类型中。
+圆盘通量部分从两条实际幂方程导出固定半径的 Pohozaev 恒等式，再用固定圆上的一阶迹收敛处理极限。对于两套局部能量极限 $A,B$、非负对数极点系数 $m,n$，在各项前提以及 $A>0$ 下得到
+\[
+ A=B,\qquad mn=8\pi A,\qquad m>0,\quad n>0 .
+\]
+须继续从论文所给原解序列导出所需的离峰梯度收敛、局部能量和其他输入，才能验收论文的整条命题。
+平移通量已从原幂方程固定圆恒等式出发，缩圆后给出 $m\,\partial_e k+n\,\partial_e h=0$。这里 $h,k$ 为两个对数极点的正则余项，$e$ 为坐标方向。将两者识别为实际 Green 核的正则部及其他峰的贡献，仍须验证相应极限。
+\subsection{复核边界}
+核验证据使用 Lean 4.36.0-rc2 与锁定的 mathlib 修订。新增生产声明和实例分别编译，再由未参与实现的审查者使用原生内核检查器复核并列出逐声明类型和公理。声明统计包括 Lean 自动生成的常量。源码包附逐文件来源、原始核验记录、41 行验收表、可重放脚本与既有作者致谢。本版本仅供私人科研。
+最终映射共 48 个 Lean 模块。45 个含声明的模块合计 725 个按模块归属统计的常量，其中本版 24 个新增生产模块含 482 个。其余涵盖前期研究模块与实证客户端。同名声明跨客户端去重后为 724 个。三个纯导入或打印公理的入口另行核查。
+\subsection{尚待证明的主链}
+一般光滑有界域上，仍需在目标补空间完成一致右逆，并从原方程构造能让尺度与平移乘子同时为零的参数。双分量不同中心的集中、次线性或强不定系统的完整约化，不能从已证的同步分支推出。三组基准已获得具体模型的强化，全规划的最终验收仍然开放。
+\end{document}

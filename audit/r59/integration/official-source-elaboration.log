@@ -1,0 +1,167 @@
+strict compile PDELibNextR59.Benchmark.CubicDilation
+strict compile PDELibNextR59.Benchmark.CubicEnergyTests
+strict compile PDELibNextR59.Benchmark.CubicZeroTraceDilation
+strict compile PDELibNextR59.Benchmark.SpatialResolvent
+strict compile PDELibNextR59.Benchmark.WeightedInterval
+strict compile PDELibNextR59.Bubble.RobinReciprocity
+strict compile PDELibNextR59.Bubble.DiskRobinSelection
+strict compile PDELibNextR59.Bubble.PhysicalRobinRows
+strict compile PDELibNextR59.Measure.DiskMass
+strict compile PDELibNextR59.Bubble.TranslatedDisk
+strict compile PDELibNextR59.Coupled.Synchronization
+strict compile PDELibNextR59.Coupled.LoadMultiplicity
+strict compile PDELibNextR59.Coupled.DiskBranch
+strict compile PDELibNextR59.Coupled.TransverseBarrier
+strict compile PDELibNextR59.Measure.SelectedMeasure
+strict compile PDELibNextR59.Measure.CoupledMass
+strict compile PDELibNextR59.Planar.LogPoleFlux
+strict compile CenteredGreenDisk
+strict compile PlanarPowerStress
+strict compile HarmonicEnergyWeights
+strict compile DiskEnergyFlux
+strict compile PDELibNextR59.Planar.PohozaevMass
+strict compile PDELibNextR59.Planar.BoundaryTrace
+strict compile PDELibNextR59.Planar.TranslationFlux
+strict compile PDELibNextR59.Planar.GreenMass
+strict compile PDELibNextR59.Planar.TranslationPDE
+strict compile PDELibNextR59.Planar.RobinDerivative
+strict compile PDELibNextR59.Planar.CartesianJet
+strict compile Prop28SourceLocalization
+strict compile AtomicPowerSource
+strict compile PDELibNextR59
+strict compile AtomicTwoSite
+'PlanarLE.Prop28.TwoSite.endpoint_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.TwoSite.profile_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.TwoSite.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.TwoSite.common_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile Benchmark.SpatialResolventClient
+'PDELibNextR59.Checks.SpatialResolvent.disk_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.SpatialResolvent.stepPotential_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Benchmark.SpatialResolvent.weak_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile FluxClients
+strict compile LogPoleClients
+strict compile R59Checks.MeasureExample
+strict compile R59Independent.SharpExamples
+strict compile TranslationClients
+strict compile VerifyAtomicPowerSource
+'PlanarLE.Prop28.source_le_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.exp_error_tends_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.integral_source_le_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.eventually_source_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.source_pairing_tends_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.signed_source_pairing_tends_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.common_coefficient_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.harmonic_scale_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.peakTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.peakTest_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.peakTest_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.peakTest_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.peakInterpolant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.peakInterpolant_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.densityPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.powerDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28.exists_atomic_power_source_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28Verification.realPeaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28Verification.realPeaks_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlanarLE.Prop28Verification.real_two_peak_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile reviewR59.Benchmark.CubicDilation
+'PDELibNextR59.Checks.CubicDilation.doubled_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile reviewR59.Benchmark.CubicZeroTraceDilation
+'PDELibNextR59.Checks.CubicZeroTraceDilation.doubled_ball_all_energy_tests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+strict compile reviewR59.Benchmark.WeightedAxioms
+'PDELibNextR59.WeightedInterval.coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.Mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.eigenvalues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.firstValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.pushforward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.spectrum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.isLeast_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.physical_ground_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.simple_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.flux_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.physical_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.analytic_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.distortion_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile reviewR59.Benchmark.WeightedInterval
+'PDELibNextR59.Checks.WeightedInterval.physical_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.WeightedInterval.nonflat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.WeightedInterval.negative_distortion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.isLeast_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.analytic_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.WeightedInterval.physical_ground_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile reviewR59.Bubble.DiskRobinClient
+'PDELibNextR59.Checks.DiskRobin.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.DiskRobin.pole_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.DiskRobin.offcentre_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile reviewR59.Bubble.RobinAxioms
+'PDELibNextR59.RobinReciprocity.Reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.lift_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.center_eq_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.robin_fderiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.robin_critical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.leadingVector_eq_robin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.critical_of_zero_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.regularLift_eq_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.physical_kernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.disk_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.physical_robin_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.eq_zero_of_robin_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.zero_multiplier_path_limits_at_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PDELibNextR59.DiskRobinSelection.eventually_nonzero_at_offcentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PDELibNextR59.RobinReciprocity.actual_rows_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.critical_of_frequent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile reviewR59.Bubble.TranslatedDisk
+strict compile reviewR59.Coupled.Example
+'PDELibNextR59.Coupled.Synchronization.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.Synchronization.row_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.Synchronization.RowsOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.Synchronization.difference_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.Synchronization.difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.Synchronization.ordered_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.Synchronization.ordered_at_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.Synchronization.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.IsDirichletPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.isDirichletPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.pair_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.agrees_with_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.source_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.exists_concentrating_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.LoadMultiplicity.reciprocal_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.LoadMultiplicity.central_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.LoadMultiplicity.central_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.LoadMultiplicity.two_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.DiskBranch.two_pairs_at_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict compile reviewR59.Coupled.Transverse
+'PDELibNextR59.Coupled.TransverseBarrier.transverse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Coupled.TransverseBarrier.synchronized_of_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PDELibNextR59.Checks.Transverse.squareRoot_system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.Checks.Transverse.sharp_balanced_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+PDELibNextR59.RobinReciprocity.actual_rows_tendsto (D : PDELibNextR7.MovingProjection.Domain)
+  (hG : PDELibNextR59.RobinReciprocity.Reciprocal D) {ρ M K δ₀ : ℝ} (hρ : 0 < ρ) (hM : 0 ≤ M) (hK : 0 ≤ K)
+  {s : PDELibNextR45.PhysicalEquation.Parameter D → PDELibNextR45.NonlinearBlock.State D}
+  (hf : PDELibNextR46.SelectedFamily.HasFamily D ρ M K δ₀ s) (a : ↑D.region)
+  (p : ℝ → PDELibNextR45.PhysicalEquation.Parameter D)
+  (hp : ∀ᶠ (t : ℝ) in nhdsWithin 0 (Set.Ioi 0), p t ∈ PDELibNextR46.SelectedFamily.AdmissibleSet D ρ M δ₀)
+  (hs : ∀ᶠ (t : ℝ) in nhdsWithin 0 (Set.Ioi 0), (↑↑(p t).1).1 = t)
+  (ha : Filter.Tendsto (fun t => (↑↑(p t).1).2) (nhdsWithin 0 (Set.Ioi 0)) (nhds ↑a)) :
+  Filter.Tendsto
+    (fun t =>
+      (↑↑(p t).1).1⁻¹ •
+        PDELibNextR54.ReducedRemainder.rows D (p t) (s (p t)) (PDELibNextR53.GrowingCutoff.width (ρ / 2) (↑↑(p t).1).1))
+    (nhdsWithin 0 (Set.Ioi 0))
+    (nhds
+      ![0, 16 * Real.pi ^ 2 * (fderiv ℝ (PDELibNextR25.PlanarGreenRobin.robin D) ↑a) 1,
+        16 * Real.pi ^ 2 * (fderiv ℝ (PDELibNextR25.PlanarGreenRobin.robin D) ↑a) Complex.I])
+Verified 48 release modules: 48 elaborated, 0 reused.

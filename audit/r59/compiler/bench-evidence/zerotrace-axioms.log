@@ -1,0 +1,7 @@
+'PDELibNextR59.CubicZeroTraceDilation.exists_zeroTrace_rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PDELibNextR59.CubicZeroTraceDilation.weak_congr_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.CubicZeroTraceDilation.exists_dilated_zeroTrace_solution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

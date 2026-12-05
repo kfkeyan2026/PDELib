@@ -1,0 +1,29 @@
+PDELibNextR59.RobinReciprocity.actual_rows_tendsto (D : PDELibNextR7.MovingProjection.Domain)
+  (hG : PDELibNextR59.RobinReciprocity.Reciprocal D) {ρ M K δ₀ : ℝ} (hρ : 0 < ρ) (hM : 0 ≤ M) (hK : 0 ≤ K)
+  {s : PDELibNextR45.PhysicalEquation.Parameter D → PDELibNextR45.NonlinearBlock.State D}
+  (hf : PDELibNextR46.SelectedFamily.HasFamily D ρ M K δ₀ s) (a : ↑D.region)
+  (p : ℝ → PDELibNextR45.PhysicalEquation.Parameter D)
+  (hp : ∀ᶠ (t : ℝ) in nhdsWithin 0 (Set.Ioi 0), p t ∈ PDELibNextR46.SelectedFamily.AdmissibleSet D ρ M δ₀)
+  (hs : ∀ᶠ (t : ℝ) in nhdsWithin 0 (Set.Ioi 0), (↑↑(p t).1).1 = t)
+  (ha : Filter.Tendsto (fun t => (↑↑(p t).1).2) (nhdsWithin 0 (Set.Ioi 0)) (nhds ↑a)) :
+  Filter.Tendsto
+    (fun t =>
+      (↑↑(p t).1).1⁻¹ •
+        PDELibNextR54.ReducedRemainder.rows D (p t) (s (p t)) (PDELibNextR53.GrowingCutoff.width (ρ / 2) (↑↑(p t).1).1))
+    (nhdsWithin 0 (Set.Ioi 0))
+    (nhds
+      ![0, 16 * Real.pi ^ 2 * (fderiv ℝ (PDELibNextR25.PlanarGreenRobin.robin D) ↑a) 1,
+        16 * Real.pi ^ 2 * (fderiv ℝ (PDELibNextR25.PlanarGreenRobin.robin D) ↑a) Complex.I])
+PDELibNextR59.DiskRobinSelection.eventually_nonzero_at_offcentre {ρ M K δ₀ : ℝ} (hρ : 0 < ρ) (hM : 0 ≤ M) (hK : 0 ≤ K)
+  {s :
+    PDELibNextR45.PhysicalEquation.Parameter PDELibNextR58.DiskProjection.domain →
+      PDELibNextR45.NonlinearBlock.State PDELibNextR58.DiskProjection.domain}
+  (hf : PDELibNextR46.SelectedFamily.HasFamily PDELibNextR58.DiskProjection.domain ρ M K δ₀ s)
+  (a : ↑PDELibNextR58.DiskProjection.domain.region) (ha₀ : ↑a ≠ 0)
+  (p : ℝ → PDELibNextR45.PhysicalEquation.Parameter PDELibNextR58.DiskProjection.domain)
+  (hp :
+    ∀ᶠ (t : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+      p t ∈ PDELibNextR46.SelectedFamily.AdmissibleSet PDELibNextR58.DiskProjection.domain ρ M δ₀)
+  (hs : ∀ᶠ (t : ℝ) in nhdsWithin 0 (Set.Ioi 0), (↑↑(p t).1).1 = t)
+  (ha : Filter.Tendsto (fun t => (↑↑(p t).1).2) (nhdsWithin 0 (Set.Ioi 0)) (nhds ↑a)) :
+  ∀ᶠ (t : ℝ) in nhdsWithin 0 (Set.Ioi 0), (s (p t)).2 ≠ 0

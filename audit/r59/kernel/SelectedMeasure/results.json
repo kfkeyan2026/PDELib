@@ -1,0 +1,44 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Measure.SelectedMeasure"
+  ],
+  "objects": {
+    "PDELibNextR59.Measure.SelectedMeasure": {
+      "path": "PDELibNextR59/Measure/SelectedMeasure.olean",
+      "sha256": "56feadf61d21e0a050974f74a5047af204ea1e7724105bf8910bf39a68cbbdca"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/SelectedMeasure/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "137db016e3d93d782c3970fd4a7337558666bb94a9c1f6882d7e209fbe96d146"
+  },
+  "declaration_count": 16,
+  "counts_by_owner": {
+    "PDELibNextR59.Measure.SelectedMeasure": 16
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Measure.SelectedMeasure": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Measure.SelectedMeasure"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Measure.SelectedMeasure.kernel.log",
+      "sha256": "88ff49b460ac26f52b01c0aca9c5e65c700640e85b1a1bcc544183bc05c98dd0"
+    }
+  }
+}

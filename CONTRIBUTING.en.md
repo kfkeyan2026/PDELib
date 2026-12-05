@@ -14,4 +14,4 @@ State the terms on which you offer your own contribution. The project-owned rese
 
 ## Cite the research origins
 
-When reusing PDELib's Lean code, cite both Qing Guo's *Existence, relative Morse index and the number of positive multi-peak solutions to subcritical Hamiltonian systems* and Qing Guo and Yixing Pu's *Concentration of positive solutions to the planar Lane–Emden system with two large exponents*. Acknowledge the authors and identify the library as PDELib R58. [arXiv:2611.14899](https://arxiv.org/abs/2611.14899) · [arXiv:2612.03324](https://arxiv.org/abs/2612.03324)
+When reusing PDELib's Lean code, cite both Qing Guo's *Existence, relative Morse index and the number of positive multi-peak solutions to subcritical Hamiltonian systems* and Qing Guo and Yixing Pu's *Concentration of positive solutions to the planar Lane–Emden system with two large exponents*. Acknowledge the authors and identify the library as PDELib R59. [arXiv:2611.14899](https://arxiv.org/abs/2611.14899) · [arXiv:2612.03324](https://arxiv.org/abs/2612.03324)

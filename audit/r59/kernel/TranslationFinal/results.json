@@ -1,0 +1,60 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Planar.TranslationPDE",
+    "PDELibNextR59.Planar.RobinDerivative"
+  ],
+  "objects": {
+    "PDELibNextR59.Planar.TranslationPDE": {
+      "path": "PDELibNextR59/Planar/TranslationPDE.olean",
+      "sha256": "fa53bcc1ec3b091a726daaefbceb88652c8a20ae86a263d6b59913be362e429f"
+    },
+    "PDELibNextR59.Planar.RobinDerivative": {
+      "path": "PDELibNextR59/Planar/RobinDerivative.olean",
+      "sha256": "4efd986fd14a278fb86d08115699f33db105e6ea512f83a8810249fb8146a700"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/TranslationFinal/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "2064e6d45bb56817b909f31d15c4601c7705d9e29b3b8a2f17cb20457eb26963"
+  },
+  "declaration_count": 38,
+  "counts_by_owner": {
+    "PDELibNextR59.Planar.TranslationPDE": 34,
+    "PDELibNextR59.Planar.RobinDerivative": 4
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Planar.TranslationPDE": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Planar.TranslationPDE"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Planar.TranslationPDE.kernel.log",
+      "sha256": "1d5328dcf291f42375f3c7693e2e779ffbaf2afc4058fa70dc3435daf85161e0"
+    },
+    "PDELibNextR59.Planar.RobinDerivative": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Planar.RobinDerivative"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Planar.RobinDerivative.kernel.log",
+      "sha256": "01f5bd1050c6fcc770dfef432914786035d4e4ad3d5a799cff83fd2492f07b64"
+    }
+  }
+}

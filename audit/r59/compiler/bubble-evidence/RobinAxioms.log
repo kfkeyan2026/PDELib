@@ -1,0 +1,20 @@
+'PDELibNextR59.RobinReciprocity.Reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.lift_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.center_eq_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.robin_fderiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.robin_critical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.leadingVector_eq_robin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.critical_of_zero_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.regularLift_eq_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.physical_kernel_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.disk_reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.physical_robin_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.eq_zero_of_robin_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.DiskRobinSelection.zero_multiplier_path_limits_at_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PDELibNextR59.DiskRobinSelection.eventually_nonzero_at_offcentre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PDELibNextR59.RobinReciprocity.actual_rows_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PDELibNextR59.RobinReciprocity.critical_of_frequent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

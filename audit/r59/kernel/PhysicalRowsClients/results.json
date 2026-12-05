@@ -1,0 +1,76 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "PDELibNextR59.Bubble.PhysicalRobinRows",
+    "reviewR59.Bubble.DiskRobinClient",
+    "reviewR59.Coupled.Transverse"
+  ],
+  "objects": {
+    "PDELibNextR59.Bubble.PhysicalRobinRows": {
+      "path": "PDELibNextR59/Bubble/PhysicalRobinRows.olean",
+      "sha256": "a2d941bd88ca21f53a33776d2b933e38d53dcc3acb3303df4d10ff8a34d4d54c"
+    },
+    "reviewR59.Bubble.DiskRobinClient": {
+      "path": "reviewR59/Bubble/DiskRobinClient.olean",
+      "sha256": "186205dd8ad1fe91591f0e59ca9fd4d13bbb7d06b4aa73f4a0c8a4a415708e7c"
+    },
+    "reviewR59.Coupled.Transverse": {
+      "path": "reviewR59/Coupled/Transverse.olean",
+      "sha256": "8404f4c1ef992464c01c6f5799c7d89ec0fd4fd784daeab98ba926e63f7bfd30"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/PhysicalRowsClients/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "587e7e7f182d40ffb1d73965899a322b4500e52ea323cb9ccd4402f7cea2d9d9"
+  },
+  "declaration_count": 35,
+  "counts_by_owner": {
+    "PDELibNextR59.Bubble.PhysicalRobinRows": 26,
+    "reviewR59.Bubble.DiskRobinClient": 5,
+    "reviewR59.Coupled.Transverse": 4
+  },
+  "kernel_checks": {
+    "PDELibNextR59.Bubble.PhysicalRobinRows": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "PDELibNextR59.Bubble.PhysicalRobinRows"
+      ],
+      "exit": 0,
+      "log": "PDELibNextR59.Bubble.PhysicalRobinRows.kernel.log",
+      "sha256": "cbecf680fbf0b427773506b5900efe037e83d9cdd64c0c2babe162d95be26533"
+    },
+    "reviewR59.Bubble.DiskRobinClient": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "reviewR59.Bubble.DiskRobinClient"
+      ],
+      "exit": 0,
+      "log": "reviewR59.Bubble.DiskRobinClient.kernel.log",
+      "sha256": "e309fdfeac49a5569625588848a61cbe41a5991ff8f9998c20a0bc660e93c37f"
+    },
+    "reviewR59.Coupled.Transverse": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "reviewR59.Coupled.Transverse"
+      ],
+      "exit": 0,
+      "log": "reviewR59.Coupled.Transverse.kernel.log",
+      "sha256": "f32bf25672a70be905d1b591eb16cf11ac5f424826bd5de67c4bfc21e242b7bd"
+    }
+  }
+}

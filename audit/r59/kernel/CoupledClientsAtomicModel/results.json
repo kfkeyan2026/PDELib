@@ -1,0 +1,60 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "reviewR59.Coupled.Example",
+    "AtomicTwoSite"
+  ],
+  "objects": {
+    "reviewR59.Coupled.Example": {
+      "path": "reviewR59/Coupled/Example.olean",
+      "sha256": "50b2bd9a713e96ccc3042e0fbfb5a598864c83cbf5db141f04ba6c32664d51d7"
+    },
+    "AtomicTwoSite": {
+      "path": "AtomicTwoSite.olean",
+      "sha256": "0bd79507b9000c8dfb471513236e882bbe72137b6f4d0344f35dd964fd8c2fd9"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/CoupledClientsAtomicModel/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "55c2e07d81d0e7f99de167bff2d18795a248966dbe6c7c13a56d94573974b294"
+  },
+  "declaration_count": 18,
+  "counts_by_owner": {
+    "reviewR59.Coupled.Example": 4,
+    "AtomicTwoSite": 14
+  },
+  "kernel_checks": {
+    "reviewR59.Coupled.Example": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "reviewR59.Coupled.Example"
+      ],
+      "exit": 0,
+      "log": "reviewR59.Coupled.Example.kernel.log",
+      "sha256": "f483922ef71d0693d61fe0276ad04f79f7b609852a23ce5489f241211b22eebf"
+    },
+    "AtomicTwoSite": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "AtomicTwoSite"
+      ],
+      "exit": 0,
+      "log": "AtomicTwoSite.kernel.log",
+      "sha256": "7420e2c932810b50f4089d5a8613c50808d02a28d46c3906a8be032dd9f7cf40"
+    }
+  }
+}

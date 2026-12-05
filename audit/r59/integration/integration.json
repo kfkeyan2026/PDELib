@@ -1,0 +1,47 @@
+{
+  "status": "accepted",
+  "source_modules": 48,
+  "counts_by_role": {
+    "production": 24,
+    "restored": 6,
+    "umbrella": 1,
+    "client": 14,
+    "independent-client": 1,
+    "axiom-check": 2
+  },
+  "prior_private_sources": 1414,
+  "historical_lake_libraries": 59,
+  "verified_frozen_inputs": 48,
+  "recompiled_in_final_replay": 0,
+  "commands": [
+    {
+      "exit": 0,
+      "command": "lake env lean -j2 --trust=0 -DautoImplicit=false -DwarningAsError=true -o .lake/build/lib/lean/PDELibNextR59.olean PDELibNextR59.lean",
+      "log": "umbrella-final.log"
+    },
+    {
+      "exit": 0,
+      "command": "lake env lean -j2 --trust=0 -DautoImplicit=false -DwarningAsError=true Consumer.lean",
+      "log": "consumer.log"
+    },
+    {
+      "exit": 0,
+      "command": "python3 scripts/verify-r59.py",
+      "log": "verify-final.log"
+    },
+    {
+      "exit": 0,
+      "command": "python3 scripts/verify-r59.py (extracted archive with official R58 cache, before reseeding)",
+      "log": "official-source-elaboration.log"
+    }
+  ],
+  "source_map_sha256": "30d78bddb2a3d67061d7ab6c7d8375e9fe522104cc835571cffe81c0220c685a",
+  "artifact_map_sha256": "462e49d56e5bebbb40246e1045bdbdb1b786b990bd081e3d92c977fe9ac3f5ec",
+  "fingerprints_sha256": "9a046c32dac8803147c0e1ce8c76704a4382b838f9b7e39a3247827e640c8243",
+  "umbrella_olean_sha256": "10c771f890cfe2d4ae0de17952d957edd11bbc867d631e2d4ce5a9f5b372b294",
+  "notes": "The final verifier resolved all 48 modules through ordinary Lake, matched the historical source set and local objects, and successfully elaborated an external consumer. Strict module and kernel checking evidence is retained separately.",
+  "official_historical_objects": 4498,
+  "strict_elaborations_against_official_cache": 48,
+  "new_binary_files_identical_after_reelaboration": 68,
+  "archive_kernel_receipt_sha256": "3867d369a17fb26c55293ca101b8cf61184d1234390b59282218b80656a8b553"
+}

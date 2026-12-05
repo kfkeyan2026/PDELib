@@ -1,0 +1,16 @@
+{
+  "historical_project_objects_checked_against_official_manifest": 4498,
+  "source_modules_strictly_reelaborated": 48,
+  "new_objects_identical_to_previously_reviewed": 68,
+  "replaced_development_seed_sha256": "c5f5045f9452c1555388916131ba963161e4705615c207af56eaa320d5540fb5",
+  "official_seed_sha256": "9a046c32dac8803147c0e1ce8c76704a4382b838f9b7e39a3247827e640c8243",
+  "historical_cache_manifest_sha256": "9d3f296d5bc2f51ed4806a8c42d268070d2d51dec49e6fa9b3261ad4410e5a91",
+  "historical_cache_difference_sha256": "e196840dffff4aba4b78f5e29dad89720a6c10c8aada6f6fc2e84de2ff553318",
+  "command": "python3 scripts/verify-r59.py",
+  "source_elaboration_log_sha256": "5209943e82fdab1e1b3047f56018e9f66731b508dfca0f4cb1bab36925ad5213",
+  "official_reuse_verified": 48,
+  "official_reuse_compiled": 0,
+  "official_reuse_exit": 0,
+  "reuse_log_sha256": "4c2cd6c253cada9e32ddfc37ed7ae450e837f56390180a5c1f661afc6060a61c",
+  "independent_archive_kernel_receipt_sha256": "3867d369a17fb26c55293ca101b8cf61184d1234390b59282218b80656a8b553"
+}

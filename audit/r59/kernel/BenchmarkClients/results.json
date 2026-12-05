@@ -1,0 +1,60 @@
+{
+  "accepted": true,
+  "toolchain": "4.36.0-rc2",
+  "tool_sha256": {
+    "lean": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "leanchecker": "2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798"
+  },
+  "modules": [
+    "reviewR59.Benchmark.CubicDilation",
+    "Benchmark.SpatialResolventClient"
+  ],
+  "objects": {
+    "reviewR59.Benchmark.CubicDilation": {
+      "path": "reviewR59/Benchmark/CubicDilation.olean",
+      "sha256": "c0f174360a836d12b5f08da298e7114e6d591f41a7e61482a61da3e5d2047b2f"
+    },
+    "Benchmark.SpatialResolventClient": {
+      "path": "Benchmark/SpatialResolventClient.olean",
+      "sha256": "ac3df635ad63634e4474ecf470c19e5aa08c546c6c7f5a931b88c73dac23d507"
+    }
+  },
+  "direct_census_run": {
+    "args": [
+      "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/lean",
+      "-DautoImplicit=false",
+      "-DwarningAsError=true",
+      "/workspace/scratch/34a6ab3ba0ca/next-work/audit/BenchmarkClients/DeclarationCensus.lean"
+    ],
+    "exit": 0,
+    "log": "declarations.log",
+    "sha256": "1bb020ee857df75c74b23420845884290175f0ad6360096ef49f84fa9d4f36f1"
+  },
+  "declaration_count": 13,
+  "counts_by_owner": {
+    "reviewR59.Benchmark.CubicDilation": 1,
+    "Benchmark.SpatialResolventClient": 12
+  },
+  "kernel_checks": {
+    "reviewR59.Benchmark.CubicDilation": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "reviewR59.Benchmark.CubicDilation"
+      ],
+      "exit": 0,
+      "log": "reviewR59.Benchmark.CubicDilation.kernel.log",
+      "sha256": "dc3a0c81ade4280494179a15892be0eaad16ba389e15734074f3071ef408dad6"
+    },
+    "Benchmark.SpatialResolventClient": {
+      "args": [
+        "/workspace/scratch/34a6ab3ba0ca/next-work/tooling/lean/bin/leanchecker",
+        "-v",
+        "Benchmark.SpatialResolventClient"
+      ],
+      "exit": 0,
+      "log": "Benchmark.SpatialResolventClient.kernel.log",
+      "sha256": "ce5a2d9463ed60f126023f4587834d43c15db0b98b962a4d989483b0c3ea2c38"
+    }
+  }
+}

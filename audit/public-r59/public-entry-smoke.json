@@ -1,0 +1,3642 @@
+{
+  "scope": "New import-only public umbrella and ordinary client; existing proof artifacts reused, not recompiled",
+  "clean_public_build_verified": false,
+  "default_source_closure": 503,
+  "imported_local_modules": 502,
+  "copied_project_artifacts": 706,
+  "new_umbrella_sha256": "4ad9451bc62b35b82140d78f6d37adf274afce8d4e4e91688ebd942d73330d34",
+  "new_umbrella_olean_sha256": "a379a8d5627a1bf194cace4046a2827280840169f0ae1a528e02af5b519cf486",
+  "lake_resolved_archived_modules": 48,
+  "compiler_commands": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "output": "Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)\n"
+    },
+    {
+      "command": [
+        "lake",
+        "query",
+        "+PDELibNextR59.Benchmark.CubicDilation:lean",
+        "+PDELibNextR59.Benchmark.CubicEnergyTests:lean",
+        "+PDELibNextR59.Benchmark.CubicZeroTraceDilation:lean",
+        "+PDELibNextR59.Benchmark.SpatialResolvent:lean",
+        "+PDELibNextR59.Benchmark.WeightedInterval:lean",
+        "+PDELibNextR59.Bubble.RobinReciprocity:lean",
+        "+PDELibNextR59.Bubble.DiskRobinSelection:lean",
+        "+PDELibNextR59.Bubble.PhysicalRobinRows:lean",
+        "+PDELibNextR59.Measure.DiskMass:lean",
+        "+PDELibNextR59.Bubble.TranslatedDisk:lean",
+        "+PDELibNextR59.Coupled.Synchronization:lean",
+        "+PDELibNextR59.Coupled.LoadMultiplicity:lean",
+        "+PDELibNextR59.Coupled.DiskBranch:lean",
+        "+PDELibNextR59.Coupled.TransverseBarrier:lean",
+        "+PDELibNextR59.Measure.SelectedMeasure:lean",
+        "+PDELibNextR59.Measure.CoupledMass:lean",
+        "+PDELibNextR59.Planar.LogPoleFlux:lean",
+        "+CenteredGreenDisk:lean",
+        "+PlanarPowerStress:lean",
+        "+HarmonicEnergyWeights:lean",
+        "+DiskEnergyFlux:lean",
+        "+PDELibNextR59.Planar.PohozaevMass:lean",
+        "+PDELibNextR59.Planar.BoundaryTrace:lean",
+        "+PDELibNextR59.Planar.TranslationFlux:lean",
+        "+PDELibNextR59.Planar.GreenMass:lean",
+        "+PDELibNextR59.Planar.TranslationPDE:lean",
+        "+PDELibNextR59.Planar.RobinDerivative:lean",
+        "+PDELibNextR59.Planar.CartesianJet:lean",
+        "+Prop28SourceLocalization:lean",
+        "+AtomicPowerSource:lean",
+        "+PDELibNextR59:lean",
+        "+AtomicTwoSite:lean",
+        "+Benchmark.SpatialResolventClient:lean",
+        "+FluxClients:lean",
+        "+LogPoleClients:lean",
+        "+R59Checks.MeasureExample:lean",
+        "+R59Independent.SharpExamples:lean",
+        "+TranslationClients:lean",
+        "+VerifyAtomicPowerSource:lean",
+        "+reviewR59.Benchmark.CubicDilation:lean",
+        "+reviewR59.Benchmark.CubicZeroTraceDilation:lean",
+        "+reviewR59.Benchmark.WeightedAxioms:lean",
+        "+reviewR59.Benchmark.WeightedInterval:lean",
+        "+reviewR59.Bubble.DiskRobinClient:lean",
+        "+reviewR59.Bubble.RobinAxioms:lean",
+        "+reviewR59.Bubble.TranslatedDisk:lean",
+        "+reviewR59.Coupled.Example:lean",
+        "+reviewR59.Coupled.Transverse:lean",
+        "+PDELibNextR59.Public:lean"
+      ],
+      "exit_code": 0,
+      "output": "/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Benchmark/CubicDilation.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Benchmark/CubicEnergyTests.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Benchmark/SpatialResolvent.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Benchmark/WeightedInterval.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Bubble/RobinReciprocity.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Bubble/DiskRobinSelection.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Bubble/PhysicalRobinRows.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Measure/DiskMass.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Bubble/TranslatedDisk.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Coupled/Synchronization.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Coupled/LoadMultiplicity.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Coupled/DiskBranch.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Coupled/TransverseBarrier.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Measure/SelectedMeasure.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Measure/CoupledMass.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Planar/LogPoleFlux.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/flux/CenteredGreenDisk.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/flux/PlanarPowerStress.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/flux/HarmonicEnergyWeights.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/flux/DiskEnergyFlux.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Planar/PohozaevMass.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Planar/BoundaryTrace.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Planar/TranslationFlux.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Planar/GreenMass.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Planar/TranslationPDE.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Planar/RobinDerivative.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Planar/CartesianJet.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/atomic/Prop28SourceLocalization.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/atomic/AtomicPowerSource.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/atomic/AtomicTwoSite.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/Benchmark/SpatialResolventClient.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/flux/FluxClients.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/clients/LogPoleClients.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/R59Checks/MeasureExample.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/R59Independent/SharpExamples.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/clients/TranslationClients.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/research/atomic/VerifyAtomicPowerSource.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Benchmark/CubicDilation.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Benchmark/CubicZeroTraceDilation.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Benchmark/WeightedAxioms.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Benchmark/WeightedInterval.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Bubble/DiskRobinClient.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Bubble/RobinAxioms.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Bubble/TranslatedDisk.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Coupled/Example.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/reviewR59/Coupled/Transverse.lean\n/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PDELibNextR59/Public.lean\n"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j2",
+        "--trust=0",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "--root=.",
+        "-o",
+        "/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/.lake/build/lib/lean/PDELibNextR59/Public.olean",
+        "PDELibNextR59/Public.lean"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j2",
+        "--trust=0",
+        "-DautoImplicit=false",
+        "-DwarningAsError=true",
+        "/workspace/scratch/34a6ab3ba0ca/r59-public/smoke/PublicClient.lean"
+      ],
+      "exit_code": 0,
+      "output": "PDELibNextR59.RobinReciprocity.actual_rows_tendsto (D : PDELibNextR7.MovingProjection.Domain)\n  (hG : PDELibNextR59.RobinReciprocity.Reciprocal D) {\u03c1 M K \u03b4\u2080 : \u211d} (h\u03c1 : 0 < \u03c1) (hM : 0 \u2264 M) (hK : 0 \u2264 K)\n  {s : PDELibNextR45.PhysicalEquation.Parameter D \u2192 PDELibNextR45.NonlinearBlock.State D}\n  (hf : PDELibNextR46.SelectedFamily.HasFamily D \u03c1 M K \u03b4\u2080 s) (a : \u2191D.region)\n  (p : \u211d \u2192 PDELibNextR45.PhysicalEquation.Parameter D)\n  (hp : \u2200\u1da0 (t : \u211d) in nhdsWithin 0 (Set.Ioi 0), p t \u2208 PDELibNextR46.SelectedFamily.AdmissibleSet D \u03c1 M \u03b4\u2080)\n  (hs : \u2200\u1da0 (t : \u211d) in nhdsWithin 0 (Set.Ioi 0), (\u2191\u2191(p t).1).1 = t)\n  (ha : Filter.Tendsto (fun t => (\u2191\u2191(p t).1).2) (nhdsWithin 0 (Set.Ioi 0)) (nhds \u2191a)) :\n  Filter.Tendsto\n    (fun t =>\n      (\u2191\u2191(p t).1).1\u207b\u00b9 \u2022\n        PDELibNextR54.ReducedRemainder.rows D (p t) (s (p t)) (PDELibNextR53.GrowingCutoff.width (\u03c1 / 2) (\u2191\u2191(p t).1).1))\n    (nhdsWithin 0 (Set.Ioi 0))\n    (nhds\n      ![0, 16 * Real.pi ^ 2 * (fderiv \u211d (PDELibNextR25.PlanarGreenRobin.robin D) \u2191a) 1,\n        16 * Real.pi ^ 2 * (fderiv \u211d (PDELibNextR25.PlanarGreenRobin.robin D) \u2191a) Complex.I])\n'PDELibNextR59.RobinReciprocity.actual_rows_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "copied_artifact_hashes": [
+    {
+      "module": "AtomicPowerSource",
+      "suffix": ".olean",
+      "sha256": "3149a7821ec1f1b7b4a4c414cd7f28647678e523dcf91db741322b7ba329dce2"
+    },
+    {
+      "module": "CenteredGreenDisk",
+      "suffix": ".olean",
+      "sha256": "ed247f774e0c24a3791ef5e8f110f675ca54599a93d40a2b6f5bb843939684e5"
+    },
+    {
+      "module": "CenteredGreenDisk",
+      "suffix": ".olean.private",
+      "sha256": "28a59b73e385f737c431570c1c4b2a2e507a9f094f7eb50c25de57439a36e54f"
+    },
+    {
+      "module": "CenteredGreenDisk",
+      "suffix": ".olean.server",
+      "sha256": "de8c6f7324a3a234850842928df490666907981e816671d6dae9daf75554d490"
+    },
+    {
+      "module": "CenteredGreenDisk",
+      "suffix": ".ir",
+      "sha256": "6ca9059d57a7cb5a95232fe89c2f97eefc9af75f0b03d0d341c7a943af8c4e54"
+    },
+    {
+      "module": "CenteredGreenDisk",
+      "suffix": ".ir.sig",
+      "sha256": "1dd1a0d791ecb5f8d5966a69281e67030580d48884d51659b0841dc19b56c136"
+    },
+    {
+      "module": "DiskEnergyFlux",
+      "suffix": ".olean",
+      "sha256": "254d6552568622e1b090dd25bb7a4901df2b5ffecca8e8991c006413948bc615"
+    },
+    {
+      "module": "HarmonicEnergyWeights",
+      "suffix": ".olean",
+      "sha256": "034032c67ff9209b8f61ec00863974ba6612bbdf23c6e48e2f814bd8cfa2e547"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskDirichlet",
+      "suffix": ".olean",
+      "sha256": "f7a8a5c4b63fe04c4109fdc2e6a2db4e5dda8c8a2167f66fe2e7de49cb460df0"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskDirichlet",
+      "suffix": ".olean.private",
+      "sha256": "4998e7e0304b362f273c812ccccd0723fdccf4c319f6416a2c587e3f22878249"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskDirichlet",
+      "suffix": ".olean.server",
+      "sha256": "1035c6799085b23ffebb6cf45ef310508ead1192959c3fb93c7be2079938a377"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskDirichlet",
+      "suffix": ".ir",
+      "sha256": "13ad35b789dd61ba7d50ab43a449452b4f24c1cec462ef22c1cfda87f8d59ee3"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskDirichlet",
+      "suffix": ".ir.sig",
+      "sha256": "7653642de55dfdfe1d20557c54420375b728ab4f4752ab1baaacea3448118833"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskGreen",
+      "suffix": ".olean",
+      "sha256": "dc458d6081f6fc811387102fa2dde629990a5ed3185f6f24516b891f7fd3896f"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskGreen",
+      "suffix": ".olean.private",
+      "sha256": "a9fc02e01594b43d5f4790fd0e4e45fa4766139a1c2d46a3359436c0e77d0d3f"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskGreen",
+      "suffix": ".olean.server",
+      "sha256": "338a9cb504f4a33ef9dca22e97933bea1e51e2fcc574ba4bd3c75675d725c50f"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskGreen",
+      "suffix": ".ir",
+      "sha256": "8c0859c8be33303b2a3ca28ba4925824569abc045ffd3464293e1da6b16d56f8"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskGreen",
+      "suffix": ".ir.sig",
+      "sha256": "c492b0e15c10f0f58453b87f54027f7fda6210f116842a00850cf86be6dee5b0"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskPoisson",
+      "suffix": ".olean",
+      "sha256": "d21f1af24da14869b285c9fa8d481c435162992549582e50506ce17435c191d3"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskPoisson",
+      "suffix": ".olean.private",
+      "sha256": "246ac1f0faebb73606f618e63bf48e5351bbb8a14649b406bcf1491ff4c1db47"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskPoisson",
+      "suffix": ".olean.server",
+      "sha256": "79fa96c2d738f90fb267e3013022ec87ea9635acf0d6b84856ea3a0e6c4fe409"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskPoisson",
+      "suffix": ".ir",
+      "sha256": "5c8708ddaab6b7c115e4b1e13f97a3c6c8fe4141a1d17c43f14e11b928db6859"
+    },
+    {
+      "module": "PDELib.Elliptic.DiskPoisson",
+      "suffix": ".ir.sig",
+      "sha256": "58b3c440bb876e3b7c5f02e9a69f9a6b79c3462b1f95b9707ad4b441b10272c8"
+    },
+    {
+      "module": "PDELib.Elliptic.HarmonicComparison",
+      "suffix": ".olean",
+      "sha256": "fc4444f97020d8ce53ceda92278b0fec59c6817d8b6576ad00bea4cb8ff1ce01"
+    },
+    {
+      "module": "PDELib.Elliptic.HarmonicComparison",
+      "suffix": ".olean.private",
+      "sha256": "f7c2f58c477c1df0962f5ffa73e84faa7e191284f46baa14f7cc303dcac36e63"
+    },
+    {
+      "module": "PDELib.Elliptic.HarmonicComparison",
+      "suffix": ".olean.server",
+      "sha256": "94bf21b5cc8fe2a22bc35e655e4fca50be43a0c65867c36abdaf91f67fa7e521"
+    },
+    {
+      "module": "PDELib.Elliptic.HarmonicComparison",
+      "suffix": ".ir",
+      "sha256": "bd09dc2da78d69936c74594ab9eaf199f4cd7de363d8f054b34eeb9956703832"
+    },
+    {
+      "module": "PDELib.Elliptic.HarmonicComparison",
+      "suffix": ".ir.sig",
+      "sha256": "e17c005a786cd69b99d629b410bd74a9358294ceb750438d652fa76ee2554cfe"
+    },
+    {
+      "module": "PDELib.Elliptic.MaximumPrinciple",
+      "suffix": ".olean",
+      "sha256": "a085f9b7578b46cb899553477b9bd12e485d032d3a2b6b78f7d10c42ffc1a772"
+    },
+    {
+      "module": "PDELib.Elliptic.MaximumPrinciple",
+      "suffix": ".olean.private",
+      "sha256": "4409ca4989b1374463407611902572fc662a03601ea16aaeb8c61c2af28ab2aa"
+    },
+    {
+      "module": "PDELib.Elliptic.MaximumPrinciple",
+      "suffix": ".olean.server",
+      "sha256": "080449a0857ff692845191e7cfd07dc119af54a853c4a80f67f7cd93b46cf9d6"
+    },
+    {
+      "module": "PDELib.Elliptic.MaximumPrinciple",
+      "suffix": ".ir",
+      "sha256": "8e78ec9e5e760a4f7b2461d7738508beda6b032237bd45802f99f286d32d7048"
+    },
+    {
+      "module": "PDELib.Elliptic.MaximumPrinciple",
+      "suffix": ".ir.sig",
+      "sha256": "79a200df7c4bf69209eb90adc30b080d5e28b3417d437edf6fb1e9ab1115c5c9"
+    },
+    {
+      "module": "PDELib.Examples.PrincipalEigenvalue",
+      "suffix": ".olean",
+      "sha256": "c464367ce992694419c647134e14e604788c32da49eee64eb2849c6262751c6a"
+    },
+    {
+      "module": "PDELib.Examples.PrincipalEigenvalue",
+      "suffix": ".olean.private",
+      "sha256": "1b246e981db41460ce5414f296f3aafee3816a88c5188831c7565ec21dea18d8"
+    },
+    {
+      "module": "PDELib.Examples.PrincipalEigenvalue",
+      "suffix": ".olean.server",
+      "sha256": "42b8f2a62741d9104e8526eddb555dfe53c08fc09ff093e8b5296f3912c28d4f"
+    },
+    {
+      "module": "PDELib.Examples.PrincipalEigenvalue",
+      "suffix": ".ir",
+      "sha256": "1e3df4bca349539eb4d5b92a81ee9954b5b21ea07423e575aada5802ce9d71a8"
+    },
+    {
+      "module": "PDELib.Examples.PrincipalEigenvalue",
+      "suffix": ".ir.sig",
+      "sha256": "b4214aa061184ee8433dec6b905843214d2878ee2e29a8f33e40ac258eb39573"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.ContDiff.Support",
+      "suffix": ".olean",
+      "sha256": "ca9b110a90c3aa4b6da98d9639a4f5d9f7f300ee0e8b9f2b103149050e35d64b"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.ContDiff.Support",
+      "suffix": ".olean.private",
+      "sha256": "e130199bf693587c8836533942cb1f32fe66e36e4601af4cd771503bc7750cd6"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.ContDiff.Support",
+      "suffix": ".olean.server",
+      "sha256": "23472a1b3d143445197f676bdfa50f27b6dc3a6108fb65e6b3a825e1d6f8b35e"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.ContDiff.Support",
+      "suffix": ".ir",
+      "sha256": "e6f367037ddb95f7c7abea9edc4c5dd19af8a9e570d4e60afd75a356c51a1984"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.ContDiff.Support",
+      "suffix": ".ir.sig",
+      "sha256": "6f9fb874c1e795cb28afc691dedf6d20ea546c5182f3617e03256d4a59a81d8e"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.AlmostEverywhereLipschitz",
+      "suffix": ".olean",
+      "sha256": "4a852f02c07645bdcc71031eb1149edf870611289740bdf686e90096e8a11402"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.AlmostEverywhereLipschitz",
+      "suffix": ".olean.private",
+      "sha256": "904668d446b34de9ca4f317357fc12c26153030afc6e07f55c20232f7bdde5f5"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.AlmostEverywhereLipschitz",
+      "suffix": ".olean.server",
+      "sha256": "35c6018a40b94f3c9996bd8dbc7f5471d7efa4011615f3d10a898321a264a78b"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.AlmostEverywhereLipschitz",
+      "suffix": ".ir",
+      "sha256": "93c284a86f30cd3b6e4c97c6b281125a76ffadb9293acce9279f7a9c8ee898e2"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.AlmostEverywhereLipschitz",
+      "suffix": ".ir.sig",
+      "sha256": "991cf88ec8ea6867514b860df21fe96439137c9a2a04d7d120c960ff6d32142d"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.ParametricIntervalIntegral",
+      "suffix": ".olean",
+      "sha256": "f96598c51d3f3df24017d12c10948798dc3da09437421bfbccbbe4b6261fc20b"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.ParametricIntervalIntegral",
+      "suffix": ".olean.private",
+      "sha256": "ac30dc5145c03eeb681b296ceafdbeb788c557a6eaf829be5e2ba38b2e5d12e9"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.ParametricIntervalIntegral",
+      "suffix": ".olean.server",
+      "sha256": "db5749d97a69165cf59b59c0ad6dba0d6983011116857fdff6f42fab8e58f3b8"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.ParametricIntervalIntegral",
+      "suffix": ".ir",
+      "sha256": "53af3fdf480d1535f6927622192a7537724e1704a828e59c245323e760cb54e4"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Derivative.ParametricIntervalIntegral",
+      "suffix": ".ir.sig",
+      "sha256": "7b47a6a5c07350413bf68f05ce66f12d41b011ec6d50809f96a6855b51a36b5a"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.IteratedDerivative.DirectionalJets",
+      "suffix": ".olean",
+      "sha256": "625bda903dc6abab5d78480538aa42044220eacab0ea05aa63c55ed9c41b8c57"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.IteratedDerivative.DirectionalJets",
+      "suffix": ".olean.private",
+      "sha256": "bdbf544bf86bfcd1b84ac9d99b6d58ce4ae842e5c67de4dfe58b5252955ccdbc"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.IteratedDerivative.DirectionalJets",
+      "suffix": ".olean.server",
+      "sha256": "52ebfce22154cd9861b2b72a3bce134f20c72e1f8c2c9cac3d5c13e2c4c2e993"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.IteratedDerivative.DirectionalJets",
+      "suffix": ".ir",
+      "sha256": "5d3e8cf75dbfdaa759b9cfd3830d22c28889687772da284371bad5de661e5655"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.IteratedDerivative.DirectionalJets",
+      "suffix": ".ir.sig",
+      "sha256": "3effd8a6f914861607691092929ed778ef7f7d35b442e6440320cfa6d7e170bc"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Rademacher",
+      "suffix": ".olean",
+      "sha256": "7ed92ac2ab44c76a523a5eb0aa9d57d4056ba921c67b0c9f16a3459cf3473b99"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Rademacher",
+      "suffix": ".olean.private",
+      "sha256": "f06555755ebb94cb86a1850b4ab9e8975e319df19ea1fc9e409879d8ff9e3ace"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Rademacher",
+      "suffix": ".olean.server",
+      "sha256": "598be61b023cb9978338b09b6af3fbb09f765ce89f575274b98ca76d35d006cf"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Rademacher",
+      "suffix": ".ir",
+      "sha256": "ae951f9f3d48ac8193ec10b14e8435fc8a5a39fc7db9a80547435c0a6724edd1"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Rademacher",
+      "suffix": ".ir.sig",
+      "sha256": "280015ac619e69474dc417684f458f8a4c866529cdd78e29de0bbd0c5516c788"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.SecondDerivative.Minimum",
+      "suffix": ".olean",
+      "sha256": "b42641491b534598beabd60c182baff9721f8a03799b32d854ac80ebf5361a5a"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.SecondDerivative.Minimum",
+      "suffix": ".olean.private",
+      "sha256": "c55b02892d63351c5106727b9d5405488e2e89ff6222b1637cbf17b0401cbebf"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.SecondDerivative.Minimum",
+      "suffix": ".olean.server",
+      "sha256": "1ee0e764f5350865e44c46e0344a2217c0073278840121b0b96277f22cf00563"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.SecondDerivative.Minimum",
+      "suffix": ".ir",
+      "sha256": "6b10e6b9d3f70c85574b2776f9ef3cd4083c0fcbf72b9a92b50f758a630bd50d"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.SecondDerivative.Minimum",
+      "suffix": ".ir.sig",
+      "sha256": "5cb31f760166d719576fcd4bdafaa079cde44c2c5633c91908bc6e68b04c5539"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Taylor",
+      "suffix": ".olean",
+      "sha256": "2ccb7844298ed1798e886414d7912940a7a654e4cfd8cbf7e170b3c80c4439ef"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Taylor",
+      "suffix": ".olean.private",
+      "sha256": "5e74bbe6f881994e6e51447afded07683593c6a91dff3a5136c5e454781fee52"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Taylor",
+      "suffix": ".olean.server",
+      "sha256": "71e29ec1267e57d0ac023628e27ed12215020b7996b4cb55ee490d275de32e47"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Taylor",
+      "suffix": ".ir",
+      "sha256": "ed8d77024f1fc7412a6a47b14f82684d50af54c0b980317de8f3337baf511940"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Calculus.Taylor",
+      "suffix": ".ir.sig",
+      "sha256": "c56909d5b2b6357370221ed84257aadb9fc621315404d2d2fa0e1ce9db6ee1b7"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.Disk.LogKernel",
+      "suffix": ".olean",
+      "sha256": "f4175f918f2d96579eee4695e2ae4be3e788163c8e933d67d6354673d361e1aa"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.Disk.LogKernel",
+      "suffix": ".olean.private",
+      "sha256": "74e80e0df7239cdcc873437f7b28eaa1de543a9a103a2dffeda2697e6b08154b"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.Disk.LogKernel",
+      "suffix": ".olean.server",
+      "sha256": "23dd148f074d040a7bb2faee67b490d04244c81e49310861c5b6d51283706296"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.Disk.LogKernel",
+      "suffix": ".ir",
+      "sha256": "142f86e1dfc1ff8b755858f1d5bf38d67a60b50000e708f4ea85ba683c47d719"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.Disk.LogKernel",
+      "suffix": ".ir.sig",
+      "sha256": "428b48d16d4ee8853ed38813dbbc108bd5cb1b5bd14220d7238cac2ad7656c11"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.GreenIdentity",
+      "suffix": ".olean",
+      "sha256": "d0c3ea581842be1ca080be3beacd5e818c7fab0e6ac6bcac7e529d722762f00e"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.GreenIdentity",
+      "suffix": ".olean.private",
+      "sha256": "ca8fb1f685afe500a50d2633ca8bc28568994e0439e31b3f8dcf04383b3e54c3"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.GreenIdentity",
+      "suffix": ".olean.server",
+      "sha256": "c38f4b7731618f435488d6f4af1443ceb95fe4008a5261f0a14ab7476c1084d9"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.GreenIdentity",
+      "suffix": ".ir",
+      "sha256": "145e7620aafc92321f5c5ca1fe3e30334c817ca912acb419261729a4eaa747a7"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.GreenIdentity",
+      "suffix": ".ir.sig",
+      "sha256": "a4d3d8252a47d7d806f2780a01e189f5bfb84476ead96b28b4b03d820caf02c6"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Basic",
+      "suffix": ".olean",
+      "sha256": "f5c376643c5cd70cd1b86fb4c91ddc80b4a304b8c083074fd9d555e1688833b9"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Basic",
+      "suffix": ".olean.private",
+      "sha256": "3b9df8fab2dd488fccd7582bd52fcee180501abcd75e86f060d41da21bca39a3"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Basic",
+      "suffix": ".olean.server",
+      "sha256": "66ce1eea076d4084037231b29a89000a13f1208d9fa04530e355fc5981d9c0ca"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Basic",
+      "suffix": ".ir",
+      "sha256": "5391bdc7819f16e0c704f8fd275787c1bc2be533df003c4d8835f32e1dd6d11e"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Basic",
+      "suffix": ".ir.sig",
+      "sha256": "7076b433076e90425b1cdd75e9aeece0abd6786525f7b006c662aa2a435543bf"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Distribution",
+      "suffix": ".olean",
+      "sha256": "ab9ab3a159d5dd8eca853b2369b3dec5e81a94703652c3f0ed51d525cd858dea"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Distribution",
+      "suffix": ".olean.private",
+      "sha256": "c4c21e4dd986b1753f898cd8444ccad32d29424c0adc3bd0584ef2419f245d41"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Distribution",
+      "suffix": ".olean.server",
+      "sha256": "4109e79b7b28373f47af90a70d510790cbc4a7f0a92dfc4d7fad82b16ca95f7d"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Distribution",
+      "suffix": ".ir",
+      "sha256": "d829285bcf1805d02c8a58536744304fb6ae31bec80710887c3118ea90f67bd6"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.Distribution",
+      "suffix": ".ir.sig",
+      "sha256": "d4155c489c6e77c9ca5a65d419fa823ca7e906ce7127e8a228fa4cda8f3ec903"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.FundamentalSolution",
+      "suffix": ".olean",
+      "sha256": "5407bfe53cf917c842f9f2174c2120759c789ab1b52cdedaedd9013d8ada9dea"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.FundamentalSolution",
+      "suffix": ".olean.private",
+      "sha256": "67d3ed69c523369bfe62c701622024792d3b2a93cfa29e9aa40fadbe4bd26836"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.FundamentalSolution",
+      "suffix": ".olean.server",
+      "sha256": "70a5ff3b7dadfe14c8b5b2855b14e665e65fe70a81629aae77bea48eed665f01"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.FundamentalSolution",
+      "suffix": ".ir",
+      "sha256": "89ba5491038824810a97a50f4e5c987112caf5abc8f2c21eafe5dc3e0ff81ee2"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.LogarithmicPotential.FundamentalSolution",
+      "suffix": ".ir.sig",
+      "sha256": "7143530ab90628eecb545f1bbb0d85855ea64b2c637e8cc38a4632c45b22e352"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.PolarDivergence",
+      "suffix": ".olean",
+      "sha256": "baea907f0fea03e582ea81107982b8f72cb23d6a6b279161644844c62c31edd0"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.PolarDivergence",
+      "suffix": ".olean.private",
+      "sha256": "4da9afed470b6f63c46d1db67c96830cccf68cf7dba9a6d23b633f757ecdcccf"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.PolarDivergence",
+      "suffix": ".olean.server",
+      "sha256": "a1199ae6555e88e1d8a83b5e43b52458b425d852d31004387d7e8d17b638a1e2"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.PolarDivergence",
+      "suffix": ".ir",
+      "sha256": "42c364505f15b40ce19ea57af8ae9368ac81ef9bc95c53b3667f9bca0f5a2f1b"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Elliptic.ComplexPlane.PolarDivergence",
+      "suffix": ".ir.sig",
+      "sha256": "1736f51f141da8f604b636c349d6ac8a7d61493d112a366c30a150a7b58f5c3d"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.HilbertSchmidt",
+      "suffix": ".olean",
+      "sha256": "411d958a200f1e6f6b93d91912b6a94aa9889aa400c178e577361a99252f1955"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.HilbertSchmidt",
+      "suffix": ".olean.private",
+      "sha256": "815ad11552f3468d449ed9d798868e28b21f1cf75e7adb63bb05dbe31904a2d8"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.HilbertSchmidt",
+      "suffix": ".olean.server",
+      "sha256": "13cc1c263b32bedf297d72d699c2c7ef82114665eb2bef3a808639485444abfd"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.HilbertSchmidt",
+      "suffix": ".ir",
+      "sha256": "2ce3d2ce1e9b8fec86d387d3445ef657d2201f995662dab99d5597a5098239f2"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.HilbertSchmidt",
+      "suffix": ".ir.sig",
+      "sha256": "2ba78c50069bff22a015ee21719b2dc143e5484f197a898bd7f83431be8b575a"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.Laplacian",
+      "suffix": ".olean",
+      "sha256": "2777121f31e1201cc2cfb4847924b94353a5048c3ffa112d0e39ab4b70afcc92"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.Laplacian",
+      "suffix": ".olean.private",
+      "sha256": "667b7b81e4ef62cd168585ae2fcb25183ba75485e9a7caf826934aaee9ee1eac"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.Laplacian",
+      "suffix": ".olean.server",
+      "sha256": "21b398ba74d86f64d2c52f5c75680fbd5b475fb5408ce8cb11cb5069fc2c32a0"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.Laplacian",
+      "suffix": ".ir",
+      "sha256": "574cba6a4afcdf16a8c65b46a26a68d817d661464525e5648e6d0539289b5e47"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.InnerProductSpace.Laplacian",
+      "suffix": ".ir.sig",
+      "sha256": "a12eba443745fadcd9ca2bd2cf413aa45c8053ab97c3cf743c7b13b4e702e8df"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Approximation",
+      "suffix": ".olean",
+      "sha256": "c3cf6b666100973e62cb8286137d39facaf5267a6cf4bcb203fc4449a54bc2e2"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Approximation",
+      "suffix": ".olean.private",
+      "sha256": "a6c039abdf1b50ec43e32f8de0dc68ccc007a6e79ce8142d423f5040f9cea70c"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Approximation",
+      "suffix": ".olean.server",
+      "sha256": "dd88eab7c0ba40b3f482bbd0935696e973636b3fe0e12f796384695a66d84d13"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Approximation",
+      "suffix": ".ir",
+      "sha256": "1e5edd63768623cae70579b5d79679ed155daf45dd5e61a18b17a29eaca87405"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Approximation",
+      "suffix": ".ir.sig",
+      "sha256": "909416bc82a61d640e5dea1af978f67ab457e45159a87b11e75c4ed7a4f791ab"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Derivatives",
+      "suffix": ".olean",
+      "sha256": "de6b24e1a575fcf2220cc23e5738eccdf94d5e9e3e854f5c1877c254ca629935"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Derivatives",
+      "suffix": ".olean.private",
+      "sha256": "d9a04074d74bba6ace2a019ef73a308796f5711f23cfa0b03658e2fc9a699d54"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Derivatives",
+      "suffix": ".olean.server",
+      "sha256": "5cd7dc3738df7fe4302d7689469c6b43a87ab70f04f584260b131b8bf19c2e9a"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Derivatives",
+      "suffix": ".ir",
+      "sha256": "43900fb95093df482a5712fafbf3821edfcac76dd90c7a85f77818f564e37dda"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Derivatives",
+      "suffix": ".ir.sig",
+      "sha256": "6451c0eda824353c309dc351ca5dfcf91f08f5a1f7f163c264ba33850b46d572"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Laplacian",
+      "suffix": ".olean",
+      "sha256": "c70f6adcae9145d6e8444f7db18e1d25fb6cb8bccabcffa2175c02e5e13a8b12"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Laplacian",
+      "suffix": ".olean.private",
+      "sha256": "22d9de2337620ae33fc6440b491ab3518cd2f77d6c1e6aa4752cce369224d53d"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Laplacian",
+      "suffix": ".olean.server",
+      "sha256": "f9168eef35f472182a594e411df53e2c8f7e912ef4a96cc96b05d9a5b90b79ed"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Laplacian",
+      "suffix": ".ir",
+      "sha256": "3c91d0256264cc8ff1abc495467ec25afa2f5a73c8c5d731d8c9eed2843c3848"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Laplacian",
+      "suffix": ".ir.sig",
+      "sha256": "afa3c7316b49f96b04106a876e44ece81460f6c885ae414f49474fef1d94e21c"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Asymptotics",
+      "suffix": ".olean",
+      "sha256": "4f87f8c2cacde7d963ef9f894045cec331048cea1286d648c15b095f513291e8"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Asymptotics",
+      "suffix": ".olean.private",
+      "sha256": "effe04bf43c47f0e955f859ff8e39daa208a3e5217e3fa1f1308465e6fc3455a"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Asymptotics",
+      "suffix": ".olean.server",
+      "sha256": "f15c37007ef076c6a5e076714eafa9b33ba0b9b84f9aa35e178fb4eca6f962d1"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Asymptotics",
+      "suffix": ".ir",
+      "sha256": "2a115b4ff19d4932f3b5e8bba7b10fe434add87247406a312300cfe9e3d73da9"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Asymptotics",
+      "suffix": ".ir.sig",
+      "sha256": "10c3fbe7a0d0b1440dca3a99eab36e4cdcc9deb3ea933c6efcd57fe47c57f9fd"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Laplacian",
+      "suffix": ".olean",
+      "sha256": "89c9f95467a0500cc7a87d4f8f20a0507cff6a2b1525a4e17b98dd816642a6b0"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Laplacian",
+      "suffix": ".olean.private",
+      "sha256": "a762e8a2375c75a8ff1058ad06b9660d296903874188584fd53fae1fa5c6d469"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Laplacian",
+      "suffix": ".olean.server",
+      "sha256": "f00231974bb72dc368bf5ef8fc45fc9b7c4b751796c35dfe2ebbf04e370db534"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Laplacian",
+      "suffix": ".ir",
+      "sha256": "2f167e5352f949c85deb45821d12b0a8398e0208ea6aa83a15f26607041b2dce"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.Laplacian",
+      "suffix": ".ir.sig",
+      "sha256": "be6fcc43d3c5c11edb0abb85e6fbc5519d008e949eec8f7c015c28753d85ad15"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.LocalIntegrationByParts",
+      "suffix": ".olean",
+      "sha256": "7b35583eb12702e4e75e11c3c59820a2a6949da68ee08271b0a5db2f4e866c67"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.LocalIntegrationByParts",
+      "suffix": ".olean.private",
+      "sha256": "918906f8f1e67a974cbb878681a9e4ac806c3a9b5451462ad4c2ba6e91a28df9"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.LocalIntegrationByParts",
+      "suffix": ".olean.server",
+      "sha256": "6ee73892f3fa717e23a93ab8165370bbf40c01868841562e810d73a3c645f76c"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.LocalIntegrationByParts",
+      "suffix": ".ir",
+      "sha256": "cb71ec1737559d769a8057d5a70fec59dac6dabf84f07789e7b47ff4d0ef4536"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Integral.LocalIntegrationByParts",
+      "suffix": ".ir.sig",
+      "sha256": "4c3e4c6afec8b5ef27ccdd91c92b95e95b136d8239e8c7e33f60319c6d0d5810"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.FiniteCover",
+      "suffix": ".olean",
+      "sha256": "5ddd8f58c9964e1982c0799d5cda68bb9165a87a57a5f5333718b8bc53ce8511"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.FiniteCover",
+      "suffix": ".olean.private",
+      "sha256": "f0548585defe5523a95d8556674afe9e2ef23e76641867ff6b6883c318261363"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.FiniteCover",
+      "suffix": ".olean.server",
+      "sha256": "93f543bbd6b6e33b8d9fd36746f4539d420c1d74862a72c43d8f4a4d4bf86ad5"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.FiniteCover",
+      "suffix": ".ir",
+      "sha256": "d985a85998bd53d3142b31c80420ffeb94f819548b2e9fd98a10610e7c6ef9aa"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.FiniteCover",
+      "suffix": ".ir.sig",
+      "sha256": "f8bdedcb11192c6a52708f09fd91faffef6212f799d9eaafd262693b9f0e4323"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.Lipschitz",
+      "suffix": ".olean",
+      "sha256": "83a9bd2660d6977874a651e30411068d2d9a95c6a16dc04f2bef09e948cbf243"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.Lipschitz",
+      "suffix": ".olean.private",
+      "sha256": "db22913ded0b0879b3e6f3fe556b7a94b926be9334ef85801298a3068b2ea500"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.Lipschitz",
+      "suffix": ".olean.server",
+      "sha256": "737dfd6b6f3319a717a2ace93f20a1e6397106b7136712d5d6afc0587667e293"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.Lipschitz",
+      "suffix": ".ir",
+      "sha256": "cf5af939819872713fe0f354cf96a212806e5da840eb6b92943afc8196ebc2e3"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Lp.Lipschitz",
+      "suffix": ".ir.sig",
+      "sha256": "9b050f36fb8d81653aecbf45ec130ff90fa2549f9438ceb9abc555f24a7ac576"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Measure.Polar.Complex",
+      "suffix": ".olean",
+      "sha256": "afe8be53016aa17a28e156b62d69cabbed42d5c591453924e00efb59df6e1bc3"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Measure.Polar.Complex",
+      "suffix": ".olean.private",
+      "sha256": "00a756cf941f9302c078b4052aad57bb874477eda30aa436b467dc2d357ef914"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Measure.Polar.Complex",
+      "suffix": ".olean.server",
+      "sha256": "b8e02a29ccc79b21b301598858d8ac67ced03bee36c5f3e836e455d43ec7c359"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Measure.Polar.Complex",
+      "suffix": ".ir",
+      "sha256": "c41cb001e38e82f4d824476f840e109fa9b1a830f68f1256f921b2b6c54de3a2"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.Measure.Polar.Complex",
+      "suffix": ".ir.sig",
+      "sha256": "b2a1390f98f63f21d062991e892cb3662c46563b49e53cbfea7c1054bad10e6f"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.PolarAnnulus",
+      "suffix": ".olean",
+      "sha256": "1e403b81a0b9a222e3bfbd2b253c9f89477657406ef7ef1fe4e7dab2e83bd1ba"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.PolarAnnulus",
+      "suffix": ".olean.private",
+      "sha256": "22498c47139ac13cd0260ed536dfe4c8040a5c5ec9052a3afcda5538c817b97a"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.PolarAnnulus",
+      "suffix": ".olean.server",
+      "sha256": "e23fa357cf0c4c662b2009f4d235a3c4af29cf6c5c3425ae9160515880101f6d"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.PolarAnnulus",
+      "suffix": ".ir",
+      "sha256": "4dddaa4b95eef1efdac8865b78c4f4aa9a60f8431c43b78d2fb715f8dd87b39d"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Analysis.Integration.PolarAnnulus",
+      "suffix": ".ir.sig",
+      "sha256": "8abec7cff15d9391f9520be5f6f8351a8f64154b88b969a86cafd662a648a1cc"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.LocallyLipschitzOperations",
+      "suffix": ".olean",
+      "sha256": "5039af879d98b822cd77718cacda7bc35f0a707de1365793fd771b7d9018a89c"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.LocallyLipschitzOperations",
+      "suffix": ".olean.private",
+      "sha256": "3129a7ddd7222d2b61b0b48fb9cf8ca386d0d84ad98d05f3245fbe278d5fa1d1"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.LocallyLipschitzOperations",
+      "suffix": ".olean.server",
+      "sha256": "22e161486cd0067499ff23cc244e8d4d76d3617bcb2e2536fc9b64160f9194e9"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.LocallyLipschitzOperations",
+      "suffix": ".ir",
+      "sha256": "faf0aa267ba88725efcc50ef13464f98e8c699aa27c95b1244e7fefa6f1e34ec"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.LocallyLipschitzOperations",
+      "suffix": ".ir.sig",
+      "sha256": "73f5b76a91ab1d61497ad10594f5a0247cf650bdd67c59e3109b7ff4731778b5"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.MetricSpace.Lipschitz",
+      "suffix": ".olean",
+      "sha256": "d4b9752c93388f4547761e70c057678f08d790520fe13e11d4d2745622ee2870"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.MetricSpace.Lipschitz",
+      "suffix": ".olean.private",
+      "sha256": "46b4372245e4e8cb7710573f0258caf3b3be185066607384e69c83476f5cda1e"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.MetricSpace.Lipschitz",
+      "suffix": ".olean.server",
+      "sha256": "807e2903ff1ad23814539dd928737c678424c43f0e5e234b2cfa0bdcbac4b23f"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.MetricSpace.Lipschitz",
+      "suffix": ".ir",
+      "sha256": "a512aa0e9cb184b865e9e6139e0591abdd4ad50c219e7c5720af8112bca115fc"
+    },
+    {
+      "module": "PDELib.External.DifferentialGeometry.Topology.MetricSpace.Lipschitz",
+      "suffix": ".ir.sig",
+      "sha256": "fe86aebd40ed1bd17b8dcfee9b3436814738442c787a03a2387ab17322b02709"
+    },
+    {
+      "module": "PDELibBubble.Disk",
+      "suffix": ".olean",
+      "sha256": "6161952d9c897da727cc3c0235c10000b767be6cd8de82cdf1aa7b6378f43fda"
+    },
+    {
+      "module": "PDELibBubble.HalfLine",
+      "suffix": ".olean",
+      "sha256": "a6389383a5066c2cc69cf1832e23a819851ee645c7f0fa2c514af84cf5be4091"
+    },
+    {
+      "module": "PDELibBubble.Jacobi",
+      "suffix": ".olean",
+      "sha256": "2204256081fadf2a2f1a468f3f4b057b316df0688fd87c6ebc3a0672219d5ab5"
+    },
+    {
+      "module": "PDELibBubble.Physical",
+      "suffix": ".olean",
+      "sha256": "33d25b5b87039e3bf6c5abd5557af40279f5bcd647cb8aaa5392a7a8d5319efa"
+    },
+    {
+      "module": "PDELibBubble.Reduction",
+      "suffix": ".olean",
+      "sha256": "3041ef420906f6d615c6a0893ac9d2a3a561e359c9d4177e47dd07b32eff1f83"
+    },
+    {
+      "module": "PDELibBubble.Robin",
+      "suffix": ".olean",
+      "sha256": "d6c3cd4d9b4efbe2bd5264e9e61a596c8a1920b33a60f121928f8ce37a3e0ab2"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.HighHalfCartesian",
+      "suffix": ".olean",
+      "sha256": "6c79164e7e93a9c153819be72136e60e2913daee22cb6ace4fe82f5c06191005"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.HighHalfDecay",
+      "suffix": ".olean",
+      "sha256": "53e0bc9b130640f9bf8b1e0d987814120e51bee282888211206b57af2974360a"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.HighHalfLine",
+      "suffix": ".olean",
+      "sha256": "849333fdd60b9e6495fee5445a33c7d0300ce44e37f0105c4bbf8167c0e28915"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.HighHalfSeries",
+      "suffix": ".olean",
+      "sha256": "10eb8560e377ccb8f55f0fb9495f78f563da90f8cd36f29e5dbfd3e8925d14d7"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.OrthogonalBounds",
+      "suffix": ".olean",
+      "sha256": "5ba4fc2356475fd259f49a1f1664cd40c916497720bdd3d382eac166853a654b"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.OrthogonalUniform",
+      "suffix": ".olean",
+      "sha256": "d4af8ee77a9ac029161280296ac1a45ee3082ff7b05b3bbe9b4858d6af4478e7"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.OrthogonalUniqueness",
+      "suffix": ".olean",
+      "sha256": "afb2facd72562acaf131bd4080102d0e412e898a4319b2dd1bc4e4c2378bb334"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.PhysicalOrthogonality",
+      "suffix": ".olean",
+      "sha256": "126b403e54f0ef9526d18cc91333720d512d28b28420054f652411f03f9e12a6"
+    },
+    {
+      "module": "PDELibNextR10.Bubble.PhysicalSupport",
+      "suffix": ".olean",
+      "sha256": "ce375481500b2a6ba225dc6ff2dfdf100208b3ecce586d3ca7cf89dc11314f20"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.FourierRealHigh",
+      "suffix": ".olean",
+      "sha256": "d32711c08a78949e70fcfe4ea111937ab971255536953a36f2a242eccaacd8e3"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.FourierReconstruction",
+      "suffix": ".olean",
+      "sha256": "208ed2850190136929d8a828c9ade8833c6a9738f11e6970fa18bb3742da2c54"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.HighWeakRadial",
+      "suffix": ".olean",
+      "sha256": "2ff498e2cb5a4fef3555bebf567c88b7f9063e29589d010fb53d7695c444915b"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.HighWeakSeries",
+      "suffix": ".olean",
+      "sha256": "23523f112b53462c62e7682f1215fbe3bdf0ae7d2aac7a0d37b745edc7867b69"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.HighWeakTensor",
+      "suffix": ".olean",
+      "sha256": "693b8bf0c8153c3e69daee0a6efd0e264f2b5174ed2aab3a4532fda3cec1a0eb"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.PhysicalJacobi",
+      "suffix": ".olean",
+      "sha256": "3bc57446d94f1306ffcd8480434c3c3978d532cab0fa755a165de9bbaa6a4df3"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.PhysicalTranslations",
+      "suffix": ".olean",
+      "sha256": "a3c4637a59713dfcc6bc066545e84ade1fdd3bcfb7b9e1cf6e8162c4db841467"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.PhysicalWeakChart",
+      "suffix": ".olean",
+      "sha256": "fd2b2d9fac64171d4c1acc0f4b984882f2cf79e367b90f45d1db12dee070075e"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.PhysicalWeakSource",
+      "suffix": ".olean",
+      "sha256": "d2d490362b80034b4fdb4f443e835a06bdcd995e05b6dc1112986ce90973eaa0"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.PhysicalWeakTensor",
+      "suffix": ".olean",
+      "sha256": "f2aaf49872577ba1db38840b5f7736adec31e0ec895047492f2e7cc813fe39c4"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.TranslationDomain",
+      "suffix": ".olean",
+      "sha256": "eb5cbc2cce68e89908b1d72daafe1eaf11990889a42f0e9af190b70913d8d3c3"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.TranslationMaximum",
+      "suffix": ".olean",
+      "sha256": "b1d23412fa3371e4a943b25fcc05a6287b1f476656830b4f84db9b78b1527b1b"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.TranslationPhysical",
+      "suffix": ".olean",
+      "sha256": "2a4d6d1e3cb29db070179e6e28c915c2f2884eab92e183287b97e3ca828fcbc6"
+    },
+    {
+      "module": "PDELibNextR11.Bubble.TranslationReciprocity",
+      "suffix": ".olean",
+      "sha256": "a650ebdaaf91a707a4069ae1bc832543d9fecfa2b9fa97effe0dd4513e3443a9"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.GeneralWeakMode",
+      "suffix": ".olean",
+      "sha256": "563d3017e7d8475a7ebc9c07a0193b59f40900ca24bdd6b22b4629362fc4e813"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.GeneralWeakPhysical",
+      "suffix": ".olean",
+      "sha256": "0a2a103ea2114705452bd02753f065e7edb746abb8681a1fcb3f5268a943c73d"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.GeneralWeakSeries",
+      "suffix": ".olean",
+      "sha256": "2e6228e2cfcc3bfd4b0bdaf579b70b59a04cb4c60f99456dd256257dae62e9a8"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.GeneralWeakSource",
+      "suffix": ".olean",
+      "sha256": "4969c44b8af6b66f0c200b7b7c111def9a29b959308f1aa57cdcc06817bf52f1"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.GeneralWeakTest",
+      "suffix": ".olean",
+      "sha256": "17576e4eef27058cae17f44c23785aafdf994897cc4818223903443d1cba7601"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.PeriodicCartesian",
+      "suffix": ".olean",
+      "sha256": "edbab237568d7cc9b12d0421a41fe099bfba838bc90a703ab41e8df2f38bcc61"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.PeriodicModes",
+      "suffix": ".olean",
+      "sha256": "9aa0fe9aef5028ae425b1736e9d5603fba29be1355be1506b71dd01ef99dc4fc"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.PhysicalScale",
+      "suffix": ".olean",
+      "sha256": "1c15c6c61bfabdedc746abcf35075b02d2e0c57b2aa84ca3b0be69a2668a9013"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.PhysicalScaleMoments",
+      "suffix": ".olean",
+      "sha256": "bf3d54a4afa1404aa5782da9f91a703e0b54e46aaaa03cb3374a95d9016264ff"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.ScaleDomain",
+      "suffix": ".olean",
+      "sha256": "52a818714fcaea0707f899e918aa52d740eaf278294963ed90484ac7d870b7d6"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.ScaleInner",
+      "suffix": ".olean",
+      "sha256": "3a38a254a689ae3d258e7510e57cd38547b5159ede202d6770436df795007027"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.ScaleProfile",
+      "suffix": ".olean",
+      "sha256": "bb7284148308cd76cc6b621e21b85a361a7fb6962d4f1aa03f1788bb242f6bc3"
+    },
+    {
+      "module": "PDELibNextR12.Bubble.ScaleSource",
+      "suffix": ".olean",
+      "sha256": "3eb018eeb13cab60cc319ca011b4ce3e23ebb0f1dd757e103d7bfa8d41028b79"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.AngularChart",
+      "suffix": ".olean",
+      "sha256": "e6ef0f1fec34535d6aae64a7bd86776c39b7c43103085be08f8b6421bed67241"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.AngularGlobal",
+      "suffix": ".olean",
+      "sha256": "d44d32dbcacefdec3d6ba8ba4957951f903ecec1fa83328242a754501b270fd5"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.AngularPhysical",
+      "suffix": ".olean",
+      "sha256": "e891236808b5220c5e31e11e8f381c0f88100a94c833ede0f309ec461c3f01a9"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.AngularWeak",
+      "suffix": ".olean",
+      "sha256": "9cb963888e92b00ca18d7a4e97af3ee01fc34718d956f56c2b0548db48ec573b"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.PolarArea",
+      "suffix": ".olean",
+      "sha256": "0585a88d2d194570261d0e9a3c2a0bdf7b327812a0311489cf8d8ff5285e26fc"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.PolarDifferential",
+      "suffix": ".olean",
+      "sha256": "e767fc3f43fa12f0a9591b857f108c659c2e4d3f4dc21bf0aef053c2598e7c2d"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.PolarSupport",
+      "suffix": ".olean",
+      "sha256": "e4583d5ec585a4188b4dd4a2c5299da59083743be0eca6ee391de8df9505cda3"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ProjectionScale",
+      "suffix": ".olean",
+      "sha256": "24ca3ace85fea349ae4329c528a1601b4e15d4b5cf20c786e2f9f786aeb01856"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ProjectionScaleC1",
+      "suffix": ".olean",
+      "sha256": "2479fa383aafbbb2c3d10c3f6ff218856a88b26f6a7c978e1fccca79d34e8b43"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ProjectionScaleDerivative",
+      "suffix": ".olean",
+      "sha256": "71982e74174bca91d86560f751073c280a302b1bb703f571b899f52545a7f85e"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ScaleCartesian",
+      "suffix": ".olean",
+      "sha256": "53cd15b6d253e8943876b67bf550f6460cf0a72b07cb927957e4591ac5a32d57"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ScaleDomain",
+      "suffix": ".olean",
+      "sha256": "2b82c29c4a738e53e23c278b2d5ce0234329e5e03dfe82b210f00915d1311c4e"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ScaleGrowth",
+      "suffix": ".olean",
+      "sha256": "fd3b63a4a555304020d623e1f58518b16620d5f7c9fb58822b97fbbfc66335e9"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ScaleOrthogonal",
+      "suffix": ".olean",
+      "sha256": "7f44cb2a8c52bc8cc0f38f6aad83edbe2e04e7b7f69054f15ea3b62c541e7119"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ScaleResolvent",
+      "suffix": ".olean",
+      "sha256": "323a2f611260cfe4918f2f2cfdf3f413b7d3822615cb1737b723fbb8899e561b"
+    },
+    {
+      "module": "PDELibNextR13.Bubble.ScaleUniform",
+      "suffix": ".olean",
+      "sha256": "3f43e647a0a7ba8039bc09d40136d7e10be9bcbe129a0515e2e021bb8b209a0a"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PeriodicCancellation",
+      "suffix": ".olean",
+      "sha256": "5ebd849a6755e997cbc2611b21109b22d1b9eb2e1b5d18651f479a9103f31ff7"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PeriodicCutoff",
+      "suffix": ".olean",
+      "sha256": "b6cedf63d773af82a59abc455105e734526fa103b91da006fd946ae21512b9f0"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PeriodicPairing",
+      "suffix": ".olean",
+      "sha256": "a870af145b5c4ad59aa3d8c5d3d5dff0f84b81aa4b2dac500ec7969674c87d08"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PeriodicWeak",
+      "suffix": ".olean",
+      "sha256": "b3cf88f33ee795749775a86f37534c028c04b3253f5eb163012b1b0a0a724380"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PhysicalSourceCenter",
+      "suffix": ".olean",
+      "sha256": "ae9830b2eeeefe7d50648349ff6765bd3f72dc33fd295e6c2c4f6ddb9298c6cc"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PhysicalWeak",
+      "suffix": ".olean",
+      "sha256": "e2d8ed7c9a681e64371f0b27cddc3049f696b10c0fc59188bca081bd25de5b50"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PhysicalWeakArea",
+      "suffix": ".olean",
+      "sha256": "d7d3301651d3c40fc0dd0751741dfc1a1630ee8da06b199b0cc0bf659f1873ba"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PhysicalWeakGeometry",
+      "suffix": ".olean",
+      "sha256": "39bc58cfa0ba56f5376516310c907afe21572cdf6082f016a446c4c261066152"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.PhysicalWeakSource",
+      "suffix": ".olean",
+      "sha256": "d8406773e823257d6b480c506be8988e0e67f3f0a2c07e9489ab039ed3eb02fd"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.ProjectionJoint",
+      "suffix": ".olean",
+      "sha256": "e7fc767cbc6d4236ca11f7488905f920d93d6d6d98397ca5926ff9c5e11797db"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.ProjectionJointData",
+      "suffix": ".olean",
+      "sha256": "a158010ad737a7aca8584d2ae7925d2880ad9c53ef3ad7a947bf9a9e22002ee9"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.ProjectionJointDerivative",
+      "suffix": ".olean",
+      "sha256": "18924793ac111495741fd85a00dfdb31112279e90e6e4c997836b003189abc39"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.ScaleLinear",
+      "suffix": ".olean",
+      "sha256": "12a449483809e8ee3b8741984fae501f62473acd7f5fa253be23dac94213df11"
+    },
+    {
+      "module": "PDELibNextR14.Bubble.ScaleLinearAlgebra",
+      "suffix": ".olean",
+      "sha256": "3582b8a964952698987f9f23261a3412c3e24641048f14c311fec458468ce264"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.CenterCutoff",
+      "suffix": ".olean",
+      "sha256": "35d3a1b0167a9f4577d5d561a14049fcc7eee39787194920ae7c0d80374d6359"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.CenterIntegral",
+      "suffix": ".olean",
+      "sha256": "b3020452c8d2e30b38e40838b667d4002b0913dad2e7fc0d684f03ece649db42"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.HighLinear",
+      "suffix": ".olean",
+      "sha256": "ec8a2c01095e9e7a63cf0914dc3c101f188ea4016715f600324b64cd08cf23a0"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.HighLinearAlgebra",
+      "suffix": ".olean",
+      "sha256": "7e1c4258bc7685ee3a3c194f28b75dbc2c544cb2277ad40651e9d3c5f91f1885"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.HighLinearSource",
+      "suffix": ".olean",
+      "sha256": "de9f83a91ff167538f29fae6580ee6d7106e04f839dd108a297453700454864c"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.LaplacianMean",
+      "suffix": ".olean",
+      "sha256": "c59ee0e43ac6d9bef04eebfb3ed8535e8db746128c29f87e041079b30bf0167f"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.PhysicalCenterData",
+      "suffix": ".olean",
+      "sha256": "277c4a1998058de14d64ae2e89ade6cf7df3a137c6d7ea0c6e8f601ff50d99a6"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.PhysicalProduct",
+      "suffix": ".olean",
+      "sha256": "d93e44a2c294c8204578ddd8c2298bb93a391c1ff0f4375caf1f578629f92ac3"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.PhysicalWeakCenter",
+      "suffix": ".olean",
+      "sha256": "d81cf4c2bcd6c70cec5b4b914dd871914afcb278da9219972769306d5c123729"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.WeakRemovable",
+      "suffix": ".olean",
+      "sha256": "40f5eb6318cb624f627949814b541f8e8d4e7a0dec6e527a90dc46db2e5d0a18"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.WeakRemovableBasic",
+      "suffix": ".olean",
+      "sha256": "a2e0698b72b2e08fc37218e0e230625d00f4626c3531ec5b3c933120040ff3b2"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.WeakRemovableEstimate",
+      "suffix": ".olean",
+      "sha256": "0756032008e0f3b6e6bf23cf54d9c978fed06f50a3f7df9e781490e36deba27d"
+    },
+    {
+      "module": "PDELibNextR15.Bubble.WeakRemovableGeneral",
+      "suffix": ".olean",
+      "sha256": "0e5c826a0a8bf3c9ec6cc8b76867ded003872e6087ceebc147b5be34911387ab"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.ChannelMomentsAngular",
+      "suffix": ".olean",
+      "sha256": "ac8374961f677f7ebcad50670620c34139a2c0510d5f78e4a2c76e2da0b6cb55"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.ChannelMomentsHigh",
+      "suffix": ".olean",
+      "sha256": "02560c8273ac8412caab38e77bcce8c08be2da4eaf77719bcf3545d66bc49d14"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.ChannelMomentsLow",
+      "suffix": ".olean",
+      "sha256": "fed897fe0ec45d0633efe24001948e6fd8eccdb9b1ecf364af0419d4094f2fa8"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.ChannelMomentsSeries",
+      "suffix": ".olean",
+      "sha256": "4c348a50e49e02eec366007b22ac4c992b6738d496637580881035dc15447904"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.FullLinear",
+      "suffix": ".olean",
+      "sha256": "02456b0f4d176d1ee2a40fec9b9470dc0525388bb6c604a82d22c137f7f38acc"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.FullMoments",
+      "suffix": ".olean",
+      "sha256": "ec88a1f937ba1d378076db3255a03c6140fd1b01dbddf47f3e544101d9d988f1"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.FullSource",
+      "suffix": ".olean",
+      "sha256": "5411cca241f522f79d6718d6cc1c96e172719e80722f54e9c513e269c1493016"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.FullWeak",
+      "suffix": ".olean",
+      "sha256": "79b50ff6fd0258e93abb97146a18a3f538256a25fe594cb520e7889445b8a78b"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.LowWeakMode",
+      "suffix": ".olean",
+      "sha256": "7032547fe3f660d8cab9b25a5cbb1fa9c5dfa765457f3d9b8f7636a871b68685"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.LowWeakPeriod",
+      "suffix": ".olean",
+      "sha256": "a8ca36a0111b256fb3ed59dc39c87b6d4ed39f12dac19be4f1ab4103a656ec09"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.LowWeakPhysical",
+      "suffix": ".olean",
+      "sha256": "57acc96dabc0bc2faa44c14cfef125dae6ed728b6751654ad011432b63f61a3d"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.ScaleWeak",
+      "suffix": ".olean",
+      "sha256": "fcd9f5c2eb81e1a1f2aa0e4ef6e57d8f62fcbecfc3c8d7410e3d934ec7fc67ce"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.ScaleWeakData",
+      "suffix": ".olean",
+      "sha256": "05f5f45170e1a6b0a5c584efcc80a4ab7806f3c4ea893783acfdae1c0283e01e"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.ScaleWeakSource",
+      "suffix": ".olean",
+      "sha256": "5ed5e5161cb6a0c5ca8fc5b9cf2e3c0e327d3ac3339d4588bfb722eb09353ee5"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.TranslationAlgebra",
+      "suffix": ".olean",
+      "sha256": "9689c75d0679ca69beb35017e3a12a31f005323680d749cdc66d95e8855f6749"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.TranslationCartesian",
+      "suffix": ".olean",
+      "sha256": "23860b1720b1d728a1e2719175d46912ee9cfaf41941bff8045ba5399d094b97"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.TranslationLinear",
+      "suffix": ".olean",
+      "sha256": "217b067917ea44c53cf0d1b5b7abe8db45cac6713d37f1dba84ed27b49c0130e"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.TranslationWeak",
+      "suffix": ".olean",
+      "sha256": "b053f4b8cc285bff25c0ee28862a600a8a6d95fe6976f8b1103d1e949716d659"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.TranslationWeakProfile",
+      "suffix": ".olean",
+      "sha256": "60f306416d1a923db8dcc9421471632e8aba564bec70da88415e3da45f2d1c7a"
+    },
+    {
+      "module": "PDELibNextR16.Bubble.TranslationWeakSource",
+      "suffix": ".olean",
+      "sha256": "4835d3febc65586db4ef5773e38d7735b3445b99e9fdb8665946745af81ab7a9"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.ComplementSolver",
+      "suffix": ".olean",
+      "sha256": "4e61ae22cba59fb812e2f40e8fba6fe217f34a66a64413042ce0e1556948d218"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.DirichletComplement",
+      "suffix": ".olean",
+      "sha256": "cec50d6227161d4b3f811b445006ce9e69832fc4b73526d92e0cb9729a53a732"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.DirichletNormed",
+      "suffix": ".olean",
+      "sha256": "dae8659c183ba34b56156c2f5a442c25e6419c95b22aeb70e1d6c3973d22adbf"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.DirichletSpace",
+      "suffix": ".olean",
+      "sha256": "b172421c0bf27cccfc7b756102df0a2c899d2a6fb69fa1d7625d91e25b747319"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.FullComplement",
+      "suffix": ".olean",
+      "sha256": "cec0bc336721cb662e6f97d3ce3603bd1f7b013aefdec1ca03f400b98c70b31b"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.JacobiGram",
+      "suffix": ".olean",
+      "sha256": "dfe3901e7c8e3db18d4dcc165f2ae715405df9fc9c692dea60d5c16ed72e4a11"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.JacobiSection",
+      "suffix": ".olean",
+      "sha256": "7fb5f346248454bc34710481e823ccaff09dc303655c7d503c0111bc995fa0a1"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.MomentFunctional",
+      "suffix": ".olean",
+      "sha256": "cbbfd07af7e5bd15df8aaba8927633cdd5f45d2d3ae1c6568de6bb588afba332"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.MomentFunctionalBasic",
+      "suffix": ".olean",
+      "sha256": "217be1660e5c6940cda0002fa83f4211e93e6e923f1d90f5ed8b05bb77de5ffe"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.SplitComplement",
+      "suffix": ".olean",
+      "sha256": "f954565ae2514312113023d7b3bb2d489e76ea60fd7188a834df9ad3c80e7f28"
+    },
+    {
+      "module": "PDELibNextR17.Bubble.WeightMass",
+      "suffix": ".olean",
+      "sha256": "40789aa2503e2d3064ddac3fad949ae3a34cad6ab224199c9e756e8a4c71d1ea"
+    },
+    {
+      "module": "PDELibNextR18.Bubble.NonlinearCoefficient",
+      "suffix": ".olean",
+      "sha256": "a9dbfd5c1f02bca653018054160a978761f68a73b054f0f67cc78d2129be545e"
+    },
+    {
+      "module": "PDELibNextR18.Bubble.NonlinearCorrection",
+      "suffix": ".olean",
+      "sha256": "864a2e7cd31d68575ff25a98111ba6445bc1b12bda4a2a3ad4d8f08b3e7d57e6"
+    },
+    {
+      "module": "PDELibNextR18.Bubble.ZeroExtension",
+      "suffix": ".olean",
+      "sha256": "998962c6dcd68756e7adc85a3b8a05ca4a201476d4c81a20aeb7b681cfc8eb7e"
+    },
+    {
+      "module": "PDELibNextR19.Bubble.ClassicalDiskGeometry",
+      "suffix": ".olean",
+      "sha256": "a66c5189a93da0cefff46290649b8202b82732b636fdec84a8a3f02cd2a0043f"
+    },
+    {
+      "module": "PDELibNextR19.Bubble.ClassicalFourierBounds",
+      "suffix": ".olean",
+      "sha256": "f115bb8dfa111967ef9096d5c8bb82a1a5d8eef8b5e83cd70c908c4d3982bfee"
+    },
+    {
+      "module": "PDELibNextR19.Bubble.ClassicalFourierCalculus",
+      "suffix": ".olean",
+      "sha256": "b4bf52babdde9e1527408097b511a5ef729705ec3ff1c848b8fe5e7cf372b1d9"
+    },
+    {
+      "module": "PDELibNextR19.Bubble.ClassicalFourierCompleteness",
+      "suffix": ".olean",
+      "sha256": "dd844546ab22f2451ad26d378837a9c3138c08efe836f9ab037f65289d588d2f"
+    },
+    {
+      "module": "PDELibNextR19.Bubble.HighUniqueness",
+      "suffix": ".olean",
+      "sha256": "42fd14c19fe51dcd10ad9778ba245668f1c5442ee075e2a53b0244a7e8759c33"
+    },
+    {
+      "module": "PDELibNextR19.Bubble.HighUniquenessBasis",
+      "suffix": ".olean",
+      "sha256": "136e6bccb576c92a409167cce118e7868d31f900a8a93f060d9787f4c7f0b7b0"
+    },
+    {
+      "module": "PDELibNextR19.Bubble.ScaleUniqueness",
+      "suffix": ".olean",
+      "sha256": "d0d38bf27d27d761af8f92ecd61f6ab51cee59ddc1a10e681699eaaa0c1ba2ba"
+    },
+    {
+      "module": "PDELibNextR19.Bubble.TranslationUniqueness",
+      "suffix": ".olean",
+      "sha256": "98efe4187a3a8fefbbdccfe625da0321723cef9d748a0eb2873bdcee24b54891"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.ConformalDirichlet",
+      "suffix": ".olean",
+      "sha256": "3f2974b63e7c201ae63e7998182f33df2ebae13944234a2d942274082d786bf5"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.ConformalDirichlet",
+      "suffix": ".olean.private",
+      "sha256": "7a4ab15c409d1ae7df9d0616e4a1fc18532a770ae3c76fa07f37230d4a303be9"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.ConformalDirichlet",
+      "suffix": ".olean.server",
+      "sha256": "116ab0f5b2b4298e3891925e9a19b5e64ab715f946d6ac88c6d02384e946c2b5"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.ConformalDirichlet",
+      "suffix": ".ir",
+      "sha256": "ff9418651afaeee3aad89f7353714e95c368c085ad42e2378e0a987b72e2d0f3"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.ConformalDirichlet",
+      "suffix": ".ir.sig",
+      "sha256": "98143e3ce9527c0314c1962f56d285dc3815abbcac3b0a2d98e672572b33742d"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.DiskGreenBoundary",
+      "suffix": ".olean",
+      "sha256": "223106a6e1705329c0f56b915d70225b487ec708ee75f018441abdf620d50fc5"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.DiskGreenBoundary",
+      "suffix": ".olean.private",
+      "sha256": "39397edc264375ce4a02727ea8a70f2098ce27bd1478d175f147d4b319e9d058"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.DiskGreenBoundary",
+      "suffix": ".olean.server",
+      "sha256": "0cc2329404bca5583c56baf64e7629d735f5b83a558b8506cd06a256d7775cd3"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.DiskGreenBoundary",
+      "suffix": ".ir",
+      "sha256": "135253f716ebae93b70dd093739ae6eed4779122417d59513ed1724c0cf7e75b"
+    },
+    {
+      "module": "PDELibNextR2.Elliptic.DiskGreenBoundary",
+      "suffix": ".ir.sig",
+      "sha256": "73cf86e41b9cdb1038d438fb721c5d14660f30801daac78318575138fd73c4eb"
+    },
+    {
+      "module": "PDELibNextR20.Bubble.AugmentedSourceFourier",
+      "suffix": ".olean",
+      "sha256": "1d904465bdd8601cd35385b7f5f630858bf91d9d78faa8756c1400ac686ba165"
+    },
+    {
+      "module": "PDELibNextR20.Bubble.AugmentedSourceFourierTrig",
+      "suffix": ".olean",
+      "sha256": "1646c6d418b714943dd20d8cd7b3f2f6f2b711e10b40686ef2a644d1235fa396"
+    },
+    {
+      "module": "PDELibNextR20.Bubble.ContinuousDiskExtension",
+      "suffix": ".olean",
+      "sha256": "3fb7f209df275573b7e902f98a17b8a2e989722f5d143956f6a35f49d2b7ac3d"
+    },
+    {
+      "module": "PDELibNextR20.Bubble.PhysicalMomentBase",
+      "suffix": ".olean",
+      "sha256": "1bf466e79cc27be340aade2289e209b8833ddd69e719b3c78ac5fbed2e920e0c"
+    },
+    {
+      "module": "PDELibNextR20.Bubble.PhysicalMomentTransport",
+      "suffix": ".olean",
+      "sha256": "93c2b79fe91aa734ac63230fa74928d9dbcf18cf744e308a0fb56ab76e1746fd"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.AnnularRegularity",
+      "suffix": ".olean",
+      "sha256": "cf8036b069cfbe9d7dc1b79cbf314f8e264a5977026438fd69289063ae2e62dc"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.AnnularTest",
+      "suffix": ".olean",
+      "sha256": "5efbe0dfcd60d87517917cb426da961a98726456d3d464c6974f353e09117651"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.FullWeakData",
+      "suffix": ".olean",
+      "sha256": "42c8a9a2807906c9e6a399b893ae4d488d13021eb9b19e7bd45e8915421d1064"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.WeakFourierEquation",
+      "suffix": ".olean",
+      "sha256": "547c6f81e6adac00bee872fc2ef7afb8726681cde72200ed76f098bdb5b09a7b"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.WeakFourierLocal",
+      "suffix": ".olean",
+      "sha256": "c4bfa46ccb5db9244584c3d40e0f5e24dc4e624a057f57ed3adbc2ca38c85703"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.WeakFourierTest",
+      "suffix": ".olean",
+      "sha256": "c4801e91a2504d601f7e8804b8df4fe8b306b603d48089e749804d30a9326b65"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.WeakFourierTransport",
+      "suffix": ".olean",
+      "sha256": "b4e332364a94e78a66fc7b7036137b3a48e12292685b9bf8782250e735533c57"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.WeakODEAffine",
+      "suffix": ".olean",
+      "sha256": "efb1942f3dba2dc115d8a7c10d9891a5fd6bf6b9351be36116d65d85d115ea48"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.WeakODEConvolution",
+      "suffix": ".olean",
+      "sha256": "52d91fd3fa6b2bf0a6a77c0dfb3370b1cc2ec76c530a22adce7da5e4562aee6b"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.WeakODEPrimitive",
+      "suffix": ".olean",
+      "sha256": "baa82527ddb51f49adb7f67f5a50379e1890768a630666bf3e5faa0b6bc70fc6"
+    },
+    {
+      "module": "PDELibNextR21.Bubble.WeakODERegularity",
+      "suffix": ".olean",
+      "sha256": "d41b36969570c40553c3976cfb7781ff8d3c2208158faee186f10dad063f4e01"
+    },
+    {
+      "module": "PDELibNextR22.Bubble.SmoothWeakApproximation",
+      "suffix": ".olean",
+      "sha256": "0eb09a3c18805f51b01ffecffb5e986c2fd729787042fb695711977858846bbc"
+    },
+    {
+      "module": "PDELibNextR22.Bubble.SmoothWeakEquation",
+      "suffix": ".olean",
+      "sha256": "f63888e7c31c04e37a5802c842cfafa2fde6e2877329c6cc9af2679ed2cf6460"
+    },
+    {
+      "module": "PDELibNextR23.Bubble.HarmonicCenterC2",
+      "suffix": ".olean",
+      "sha256": "bebfb90d5531dad43bfa6b3225af7bbd3cef309e8a81eef06a044ec76f54f642"
+    },
+    {
+      "module": "PDELibNextR23.Bubble.HarmonicCenterSecond",
+      "suffix": ".olean",
+      "sha256": "c6a2d88c12c99a599acb38136bc11eee13b18afe095b58a6fb33e230912e29f5"
+    },
+    {
+      "module": "PDELibNextR23.Bubble.HarmonicCenterSecondData",
+      "suffix": ".olean",
+      "sha256": "474a1f6f9d97895d0c29db68d8a3501dec5b656a3b72986574e8fd89251584bd"
+    },
+    {
+      "module": "PDELibNextR23.Bubble.ProjectedCoefficient",
+      "suffix": ".olean",
+      "sha256": "55e261995af1e6afa0740d7bb5e1fadedaee2296952c1715809d62ab5d642383"
+    },
+    {
+      "module": "PDELibNextR23.Bubble.ProjectedInverse",
+      "suffix": ".olean",
+      "sha256": "266bfa26cf7c63721ce4da3f055945eafb2c9c6fd4998c4b773c75a2ae6cddd8"
+    },
+    {
+      "module": "PDELibNextR23.Bubble.ProjectedInverseAlgebra",
+      "suffix": ".olean",
+      "sha256": "3e939e6fa44c50b3a4b43ff47e31362d9fde6cce51e1e7b3a4d69e14caa45b77"
+    },
+    {
+      "module": "PDELibNextR23.Bubble.ProjectedWeakData",
+      "suffix": ".olean",
+      "sha256": "edaa3d3a263b220ecfe4f184491357931a5e36544122f79aa6977cc35b96a931"
+    },
+    {
+      "module": "PDELibNextR23.Bubble.WeakPotentialShift",
+      "suffix": ".olean",
+      "sha256": "a5db64af8b360dfdad83bbeb2b5df3528bf20ada9b9534473b8d7dfefb4ee764"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.GelfandWeakEquation",
+      "suffix": ".olean",
+      "sha256": "a7a2dbfd0c17be732ad5ccb29c24c7c1156d8f2bfcd336da0b069fefeda375ae"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.GeneralDomainContinuousBounds",
+      "suffix": ".olean",
+      "sha256": "070f9b647f136514d80a333a6e536793a406e54149eb58438b5437b5606234fe"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.GeneralDomainContinuousPoisson",
+      "suffix": ".olean",
+      "sha256": "dd0cec5420da93c6b419d473dafb8f65a4ec50d3e9924f12fe06b481be3ccea5"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.GeneralDomainPoisson",
+      "suffix": ".olean",
+      "sha256": "4f80dd71b272105b74ae8b293fa3ab9af4d4a59a427e1a49087074de8f386663"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.GeneralDomainPoissonBounds",
+      "suffix": ".olean",
+      "sha256": "f8e1ee1fb6dfe90102433e7ec84ae5bc8faa02682a2d0fac3929d1c63c56798f"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.HarmonicDiagonal",
+      "suffix": ".olean",
+      "sha256": "730ceeee99b97b80b4e29f8198617c1dbdbb7d3931fa8f8d2259a46b4bded0c4"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.HarmonicMixedRegularity",
+      "suffix": ".olean",
+      "sha256": "916842142d896850d162c2740f4dedffefe64d4d1cd038069f70714b0b5bcc80"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.HarmonicSpatialDerivative",
+      "suffix": ".olean",
+      "sha256": "44e76673a8595b5f36caa388e75b143c7df0eb5973274dd08eb8b8fac04c8ea4"
+    },
+    {
+      "module": "PDELibNextR24.Bubble.ProjectedNonlinearWeakEquation",
+      "suffix": ".olean",
+      "sha256": "69185d5f6d7737b0e1c33ad12635d4a741c84e0b368ee0e44d09d38ce6847f5b"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.DomainContinuousExtension",
+      "suffix": ".olean",
+      "sha256": "2330b3e1da224abbbd31512cc01c46d2e30c078284fbb630fbf04f58e0df62a4"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.DomainPoissonData",
+      "suffix": ".olean",
+      "sha256": "b98f6a795bd6668c2843997721b78b60814c7d0eb2991c45233b08b4c71bd692"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.DomainPoissonOperator",
+      "suffix": ".olean",
+      "sha256": "17eaf2ce9045ca897b5fdfd0ed84ac2f7334f3e5fd939dece7eae0a726dea0ff"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.DomainPoissonWellPosed",
+      "suffix": ".olean",
+      "sha256": "e2d89b6c266e7f48dea9502516f7c4f7a6629f752189fc89af91de015c7d4bbf"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.GeneralDomainContinuousAlgebra",
+      "suffix": ".olean",
+      "sha256": "06c2660e1b0a52c8d9614532d7d699a86251745325f4bd494f1ea5dda70c1843"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.GeneralDomainPoissonAlgebra",
+      "suffix": ".olean",
+      "sha256": "fc114cc764cdb8e7a051f4b12b95ff38775d172282f312ae656fd0a01c554da2"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.GeneralDomainWeakIdentification",
+      "suffix": ".olean",
+      "sha256": "4649cbd038ff274f40fc5561874545957a1b3c16b658596a34109cc6c8d712f0"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.GeneralDomainWeakRegularity",
+      "suffix": ".olean",
+      "sha256": "b193f5a5fdaf6a477fabd2b24ec3d8f5c8160c5e7cd0360bb3bd42efccffb687"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.HarmonicDiagonalC1",
+      "suffix": ".olean",
+      "sha256": "c2dcc8a440f4ec740f6664928357df28e99ec8fc42b90d2d2fe724ea16683105"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.HarmonicDiagonalC2",
+      "suffix": ".olean",
+      "sha256": "888c789a77295cdc1f76be6605955c4e25ddab89b1459045847178c0dc1e90e4"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.HarmonicJointRegularity",
+      "suffix": ".olean",
+      "sha256": "2160c141e113e8884eddd1565edf53a9195528042819436b0aebcab9d2b1a263"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.HarmonicSecondRegularity",
+      "suffix": ".olean",
+      "sha256": "0f50578c364c5c09c2581a7a0a5861656fb329daaa50a4a92feebe3ad54823df"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.HarmonicSpatialSecond",
+      "suffix": ".olean",
+      "sha256": "002bfbb9a8693d6d7a366f1732b2d46d4d7279b4deb8b96ac388bf6fcce4f564"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.PlanarGreenRobin",
+      "suffix": ".olean",
+      "sha256": "1c02fd64917207b81329aa704bfd1c9f6a0295ced00bf4901ca2bef78f86b4fb"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.WeakHarmonicMaximum",
+      "suffix": ".olean",
+      "sha256": "f95a15d1e503703b01877925d625170d2481bdb1dad843ad515f5f09a3e9565a"
+    },
+    {
+      "module": "PDELibNextR25.Bubble.WeakHarmonicMollifier",
+      "suffix": ".olean",
+      "sha256": "eeee923239c85e18da0950879a6574bb90f356fce6bad09b1c95ba4fac6a8524"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.DomainBoundaryCorrection",
+      "suffix": ".olean",
+      "sha256": "08ffe82b523334550dfdbbaa847d8138ac4ef01f6467a8995956ea071382ec9d"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.DomainPoissonCompact",
+      "suffix": ".olean",
+      "sha256": "3f17d01419ea5db1b2feece1fb8993a02396bce400a48129ed1c5c1746e461cb"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.DomainPotentialFactorization",
+      "suffix": ".olean",
+      "sha256": "7dc7b57831b71be0c512d61342d6b1e093b4b95e95b5f83acefb7c5a324549cd"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.DomainUniformExtension",
+      "suffix": ".olean",
+      "sha256": "5d297bd4690f4cd4808e061d30fe9a728ff14492c0486c3610508625830ede43"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.JacobiAlternative",
+      "suffix": ".olean",
+      "sha256": "ec6e19c4566083c2c2bdb1af077b88445cda5572ab9c48bfc1cc437ee987c73f"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.JacobiOperator",
+      "suffix": ".olean",
+      "sha256": "664b76fd7a06c1f36eda64e0826a029f7b94a2bdfe5ebd711f8eead2c365e013"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.L1Translation",
+      "suffix": ".olean",
+      "sha256": "bfc14810cd88e5c900360900478fc7aa1920ab970b3ba7b82dff5bb99f2c5bfc"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.PoissonPotentialBounds",
+      "suffix": ".olean",
+      "sha256": "2bb7816d345ca5e6b907d29bec439ff7fcc52a164e27f59aa0d4049b4fcfa60c"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.PoissonPotentialCompact",
+      "suffix": ".olean",
+      "sha256": "724d73336d567e4f9002bc0abe0d64f843b6ba135f4faa6d4f1b3891d5468406"
+    },
+    {
+      "module": "PDELibNextR26.Bubble.PoissonPotentialMaps",
+      "suffix": ".olean",
+      "sha256": "6a15e9d8582d4d00d4d8f62576dafe22a0ba26ad2e1e07cfad193d8f0db43dec"
+    },
+    {
+      "module": "PDELibNextR27.Bubble.CompactClosedRange",
+      "suffix": ".olean",
+      "sha256": "fc4100632f3177fd667e9e5b2ecaa4b31a34f626bbe976e5962691b07aa77b7a"
+    },
+    {
+      "module": "PDELibNextR27.Bubble.CompactCokernel",
+      "suffix": ".olean",
+      "sha256": "3a98c1c287361ac43ed247f89425c82c3b352e2354cc640719375d38d1671710"
+    },
+    {
+      "module": "PDELibNextR27.Bubble.CompactFredholm",
+      "suffix": ".olean",
+      "sha256": "1143dad97c7f30e1a4b46ee8bfdb159ccd69c98385a97efdf9525729972ffbb8"
+    },
+    {
+      "module": "PDELibNextR27.Bubble.FredholmSolver",
+      "suffix": ".olean",
+      "sha256": "e62bf6e23e7a6bbe9ade6e3f78fbbb6236910816cd215744254c6b08fe27c25b"
+    },
+    {
+      "module": "PDELibNextR27.Bubble.ResonantDisk",
+      "suffix": ".olean",
+      "sha256": "4b99094128563e994687b98b976181bd15f759b84ec0f49ac323c5ded3660e37"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubbleMomentDomain",
+      "suffix": ".olean",
+      "sha256": "c02913122ac420567578ab9ed035782b61ebac512cc41fc7a8301d4620e1ffce"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubbleMomentFunctional",
+      "suffix": ".olean",
+      "sha256": "40700b059141c75cc264246e93bb3342c26c6feb6b5ea9896d3163c5b40508f3"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubbleMomentJacobi",
+      "suffix": ".olean",
+      "sha256": "6203db75a63d63df9d19e3a0ddeb4a337b99a406a217e1157abad77f4784daae"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubbleMomentModes",
+      "suffix": ".olean",
+      "sha256": "ca369587b2dcbc023a0fe1630060654f6708ff5dda409cd8f39c47492759dc32"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubbleMomentOperatorParameters",
+      "suffix": ".olean",
+      "sha256": "1bd5dc618b68224d53150965c4d436b29819def12089ac63975bdffe30051302"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubbleMomentParameterIntegral",
+      "suffix": ".olean",
+      "sha256": "c0dc158ad6b80fdd395a709342f5a79feedfa59008210a407c86ff1a92c1c708"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubbleMomentParameters",
+      "suffix": ".olean",
+      "sha256": "eed22ecbd6ec90855a049c0c85735b602981ed45196f362492df127c022ea637"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubbleMomentProjection",
+      "suffix": ".olean",
+      "sha256": "139d97c1f15c5bc98f8376f676e46aa450c30f196c5ec9ce8616049df4b30cfb"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.BubblePotentialParameters",
+      "suffix": ".olean",
+      "sha256": "33cbd220c25bcf4ff937ecd2469887d24f679a6a62f645ca59d478ce3c10d36d"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.EnergyJacobi",
+      "suffix": ".olean",
+      "sha256": "71c3b707f7553a23aed9c5522ea73af95681612d9baff5c53a84f7c1c7c1311a"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.EnergyLocal",
+      "suffix": ".olean",
+      "sha256": "0965d9dc241a89b51351ebd3065ea5c9e2ea084b6e7ea1d23e2ac890aa0ddbd5"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.EnergyPoisson",
+      "suffix": ".olean",
+      "sha256": "f926c327e627b3cef777b9a565d169f5972d648479b5021b5f4a87f0c782d50b"
+    },
+    {
+      "module": "PDELibNextR28.Bubble.MomentJacobi",
+      "suffix": ".olean",
+      "sha256": "e056c5aca0908adc49842da7228b0c1f8d2feeefa14212aba84fea351a662176"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.CompactEnergy",
+      "suffix": ".olean",
+      "sha256": "510f86f05c4dbc6f34cef1631d3b8d6c4340ab6d9ffc2dc02c37931c3da92069"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.CompactEnergyBubble",
+      "suffix": ".olean",
+      "sha256": "5745441907ff6a5ecc5c9e0b948ec21201568de5bebd9aacddcf618dde16c3cd"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothAugmentedJacobi",
+      "suffix": ".olean",
+      "sha256": "79491008d665d539926a539a6a9db6506587905de25d25d96547bf41070c253b"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothBubbleBasis",
+      "suffix": ".olean",
+      "sha256": "d37ac181d0a5e2401ce4a9f1b217f36a99f204daf75015ce3cbfa32607c64c6b"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothBubbleDomain",
+      "suffix": ".olean",
+      "sha256": "36dabb98ff56278926a159d232ec00a763b7fdf3ac370b3cf2e7044b45e8b15c"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothBubbleParameterSmooth",
+      "suffix": ".olean",
+      "sha256": "cfe6fbb23bf5cab7c48f62861d3c5b49112bbae80ec0ca93222c7d8960b4f5c4"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothBubbleParameters",
+      "suffix": ".olean",
+      "sha256": "918205842600c97fa87ccf10c29434066ea7f384b98e80db854249021fb2d82d"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothBubbleScaling",
+      "suffix": ".olean",
+      "sha256": "31b98dbfd4491781b8ac99a8f550c3f35a017396f2a7e2f73edd8f6ab5150755"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothBubbleSource",
+      "suffix": ".olean",
+      "sha256": "9116c1837dda59a32edbaa75b66ea774d6a703bf29605566e8b84c0833e66dd2"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothBubbleSourceBounds",
+      "suffix": ".olean",
+      "sha256": "fbc2f1d6074df59c804b4c6ef68f2c703ae2f14ba925d66d2cde8888d3ef7d8d"
+    },
+    {
+      "module": "PDELibNextR29.Bubble.SmoothBubbleSourcePoisson",
+      "suffix": ".olean",
+      "sha256": "5fea27cecb80e5a1a6d35c94e970000756af63dfb297f23a0d6bec29b5e5cd45"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.BanachParametersBasic",
+      "suffix": ".olean",
+      "sha256": "e98fdd2d5b4f46fa9ea7474708656f11288686a0d735aaf452899dab6444a335"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.BanachParametersBubble",
+      "suffix": ".olean",
+      "sha256": "533dd5bc6f3b75cf7d5ee8cc5968da8f7b5fff99fcb2cda2b99fd9ef3f4c9165"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.BanachParametersJoint",
+      "suffix": ".olean",
+      "sha256": "380129f807514852300b1a43401c3bf9e43dcc98748170325a57c2ae04a28bfd"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.EnergyLocalization",
+      "suffix": ".olean",
+      "sha256": "b1bf0bed102f8b9d12e8c725b423bdde29c003a2bc598a33d9b22babccb1b686"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.EnergyLocalizationBasic",
+      "suffix": ".olean",
+      "sha256": "a1b030235b1ce92c86246dff96a83971233cb01543bcef11327bdfce73b292c2"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.EnergyScaling",
+      "suffix": ".olean",
+      "sha256": "5435ebac1d21c8bf5b80e63bbb782da7b5ecb9b0c3286eacc6187df4a0ba930f"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.EnergyScalingJacobi",
+      "suffix": ".olean",
+      "sha256": "d59bc2af8707bcaa12106c147b7569904ff0c6a1d5aa666a570611e6d5af9e1d"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.JacobiDefect",
+      "suffix": ".olean",
+      "sha256": "e803d35bf74e6c9711677cb77113e24a2ce635a8ffefdf4002680975a7d64a07"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.JacobiDefectModes",
+      "suffix": ".olean",
+      "sha256": "44b828b9e1ee6c975080098733cd9080979cfc51b708d668c5a4f2990e715b51"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.ParameterDerivativeBounds",
+      "suffix": ".olean",
+      "sha256": "eb77e5644803a29bda6008fcc2594a1993efad86cbe98b145507dc822dda0925"
+    },
+    {
+      "module": "PDELibNextR30.Bubble.ParameterDerivativeBoundsCompact",
+      "suffix": ".olean",
+      "sha256": "bc06a33cdc0335282f214953d4661eca8a5440eed86f81446efc2d2aa398ea37"
+    },
+    {
+      "module": "PDELibNextR31.Bubble.JacobiGradientDecay",
+      "suffix": ".olean",
+      "sha256": "d4a0fc56196fc12191b7ec4fedb2b50c5b5b403a5ab83859044201365ee92bc5"
+    },
+    {
+      "module": "PDELibNextR31.Bubble.LogCutoff",
+      "suffix": ".olean",
+      "sha256": "4b13a1a630c5a389cd4e1e1ea1a4bba075d2177b6dea457a7b1a119db6c4b651"
+    },
+    {
+      "module": "PDELibNextR31.Bubble.LogCutoffEnergy",
+      "suffix": ".olean",
+      "sha256": "6d51ca86182e4b5b2b52732cfd0bc8a5f9b9249c3815ba6fe8360e2f4797910f"
+    },
+    {
+      "module": "PDELibNextR31.Bubble.LogJacobi",
+      "suffix": ".olean",
+      "sha256": "4dc81809cdd741966f9b45f7e236b8207797cca6fd3910ee8a663b8824e72a37"
+    },
+    {
+      "module": "PDELibNextR32.Bubble.LogDefect",
+      "suffix": ".olean",
+      "sha256": "f196689f21fa260e52cbc78d4a9523e99fa9d4ecb611f0a322986350f7d4d896"
+    },
+    {
+      "module": "PDELibNextR32.Bubble.LogLaplacian",
+      "suffix": ".olean",
+      "sha256": "eb1572af043b6303eec2e7a5222cfcf8593155a0d65fc48d874b95b82f902e92"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.JacobiFourier",
+      "suffix": ".olean",
+      "sha256": "872df421237fba3fa5f2efec27528b1ebd8266bec57a831f4732a6d4dcc23ac9"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.JacobiMoments",
+      "suffix": ".olean",
+      "sha256": "20b88c27b95aed790386ac58449d23248ed18b0f1a57604abd1f40f6c33c112a"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.WholeLineModes",
+      "suffix": ".olean",
+      "sha256": "4616221fdeb8dc9c8628489a098bd10ad3c211a360777014e3551d05f674c1dc"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.WholePlaneComplement",
+      "suffix": ".olean",
+      "sha256": "05bb23af148edfad60f069f851b1166828c6cb91ef0cd00dd8262b60e34a22e5"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.WholePlaneKernel",
+      "suffix": ".olean",
+      "sha256": "813c2427349146088d4e055304772592b50279a76bfae2054fa586d2bf79eb55"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.WholePlaneMembership",
+      "suffix": ".olean",
+      "sha256": "6d4e3d6ff23d3d8812565546e59982a566a8efd5faee380ce1194b3fb19d9d6a"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.WholePlaneModes",
+      "suffix": ".olean",
+      "sha256": "fcda5d2174128b9df31ccf86305f417f296972c018e9a53a6cc9dd4c756c837b"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.WholePlaneReconstruction",
+      "suffix": ".olean",
+      "sha256": "5fd06fd1f0b8dc95183da859c76dc4be7dab6d349b9af967e21b397f036472be"
+    },
+    {
+      "module": "PDELibNextR33.Bubble.WholePlaneWeak",
+      "suffix": ".olean",
+      "sha256": "c095274352fc8dd7d7ac88ced27532fbb30f5fbc0bf8892bdeb7ceb82d87a6ac"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.BlowupExhaustion",
+      "suffix": ".olean",
+      "sha256": "2b3d642727dde368a6d0176da36e01d902b2c5beabf8d58af758284f7db5ed1a"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.BlowupKernelLimit",
+      "suffix": ".olean",
+      "sha256": "22f8ef77635a2dc94fae00d521e88dc8e8fa6cf6288000b1a928c9a369229df7"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.CompactDomainCover",
+      "suffix": ".olean",
+      "sha256": "947e3c1c24b4c691a6092a0425862e1c42677cdb3f78ab968a2c5dbcd6fc3774"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.LocalCompactExtraction",
+      "suffix": ".olean",
+      "sha256": "9c8218c3242e5b34344b9eacad6c956b819a9764d8da2c59b105b2486dc3697c"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.LocalHarmonicCompactness",
+      "suffix": ".olean",
+      "sha256": "c7e62422701062fa58adf9eb8e7de8bd966a0e62cbb24fe6b503b2452e0d3dec"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.LocalJacobiCompactness",
+      "suffix": ".olean",
+      "sha256": "c52a928ad57ff04c3968bcd3749e0df7c6877300db943fad4804af3ab25a2e8f"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.LocalWeakCompactness",
+      "suffix": ".olean",
+      "sha256": "1b70b461c6f8fd8d1bf19108cc2938fc50ea41a372e1c88ea505802b5eebe732"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.LocalWeakEquicontinuity",
+      "suffix": ".olean",
+      "sha256": "7a20f69ab56059bbb92e83bacb26dd9c6f40e7c7096ef1159f6ff65026102a73"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.MomentLimit",
+      "suffix": ".olean",
+      "sha256": "a0a736e92935c71081a71b8e82698f4ed5eee84ca80cec4855596f66c22a46d3"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.MomentRescaling",
+      "suffix": ".olean",
+      "sha256": "12fc69c92246229a690f9857c73b37ab9404a15219343563ca9b40319636266f"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.WeakLimit",
+      "suffix": ".olean",
+      "sha256": "a507de4b2a4e3864f0bd3f1a24a00754dd7f12df9f0fdff3a0008bcb39bbe74b"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.WeakRescaling",
+      "suffix": ".olean",
+      "sha256": "ca49d191aea2a79a238498f6db4e46bb23a3b9f77d16b55e3c09b732d1538b67"
+    },
+    {
+      "module": "PDELibNextR34.Bubble.ZeroBlowupSubsequence",
+      "suffix": ".olean",
+      "sha256": "e3d77c7fd62b9ed28b8cf05925ea62c16dd23faf421c4ca5631564dca6beaf0a"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.BlowupDomain",
+      "suffix": ".olean",
+      "sha256": "bc329375ea1b072ba42b833011552850e0fe39a2f10dc4bb649bd6c92e9c4a07"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.ClassicalBarrierComparison",
+      "suffix": ".olean",
+      "sha256": "06cefb7de47bf8e421342572dd973503a9cdda8ac619497ece1fc74ea4e9653e"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.ExteriorBarrier",
+      "suffix": ".olean",
+      "sha256": "008f6ff0226335529f934957bf3eb1978dfdc167b0bd6fc72e33e564b9384980"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.ExteriorGeometry",
+      "suffix": ".olean",
+      "sha256": "5553a7daa777bc1921114b1d0d80f5b5eaad58dfc3f0932f1898e743466ea607"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.ExteriorWeakEstimate",
+      "suffix": ".olean",
+      "sha256": "f368ea5e76d3f1f1fc297cdccea6b08c11396cb31c90bcf68fc134e89559b5d9"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.GlobalVanishingSubsequence",
+      "suffix": ".olean",
+      "sha256": "1d18d027dbd4fdd28a1c1fc5108d406eb9725b70f85a43a5fcf1582dc0196528"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.PhysicalFarfield",
+      "suffix": ".olean",
+      "sha256": "3fabdd6c2e55009741f2e04f225783af146ce4d02fcec417848b1b2007edb24b"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.SourceWeightBlowup",
+      "suffix": ".olean",
+      "sha256": "c382c12c014a3b057c0450f45cab5bb5615ac8ec16e3cd9136d0fde536bc4b40"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.SourceWeightDomain",
+      "suffix": ".olean",
+      "sha256": "eac602b72167e4403325636b3230356a3fe222930649f8a83bacd58661af464a"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.WeakBarrierComparison",
+      "suffix": ".olean",
+      "sha256": "3440b7255a3ba11259abfc335af8318152010c50fb7415a1b9ef490d38d784c3"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.WeakPoissonMollification",
+      "suffix": ".olean",
+      "sha256": "778575e06040087dfc4e74ff84da27ed80953a2f2849f422246098767f746b90"
+    },
+    {
+      "module": "PDELibNextR35.Bubble.WeakPoissonTouching",
+      "suffix": ".olean",
+      "sha256": "cbfd428a64de8cfbc82742ca4c642e727a14f6a9fdefd12f225eb2bf169ac392"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.AugmentedEstimate",
+      "suffix": ".olean",
+      "sha256": "ed1220c7d8794ece236add09c90dbb248ebd728a5de6ba5efbc71262adac9156"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.AugmentedTestIdentity",
+      "suffix": ".olean",
+      "sha256": "d9c301a69b9294768b16417cec6e20344aa31beb3e2f72eaa6157e7521071dd8"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.DomainJacobiBridge",
+      "suffix": ".olean",
+      "sha256": "a6f9674eecfa56d9e843127185ea0840e541cc0f6f61078e1234cc014909d63e"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.LogDefectL1",
+      "suffix": ".olean",
+      "sha256": "f56cdb782faf03c538a50f917e2711a33da34de8d2c1fa41180c9dfeb3e73043"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.LogDefectL1Radial",
+      "suffix": ".olean",
+      "sha256": "1d05e92fc524c6cc377fc27368e3a2ed356f3141b52a5281ab993cb364f423ca"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.MixedGram",
+      "suffix": ".olean",
+      "sha256": "4070e65f42fea1499d5fa0348da8842e2c106931b7a6baa68ff48272f4e435d0"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.MixedInverse",
+      "suffix": ".olean",
+      "sha256": "cbc6c5742226934a51c4dc5365aed7d4e5bb8547327c47c7de89b6d8f1747a78"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.MixedTests",
+      "suffix": ".olean",
+      "sha256": "ba51e3ff82450cbcc24cc39d9a0cf174ad3cebf6bb0e30b809ab0d3e860142a7"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.MultiplierEstimate",
+      "suffix": ".olean",
+      "sha256": "d1e21cf41536d4f92504a0e775c1a91707b81bfe9f7990fe20f1ce8dd65a0322"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.MultiplierPairing",
+      "suffix": ".olean",
+      "sha256": "83f7f7dd404d0a7e170b59f312c0cf7818101268eaad60e2e76275a2c8e8c0b7"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.SourceNorm",
+      "suffix": ".olean",
+      "sha256": "a0f35e89dd0159fd3334337ae10361627c630305eb5ba8fa803b799bd110b0d1"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.SourceNormDual",
+      "suffix": ".olean",
+      "sha256": "dcddb58b370c6269f72e488e37abc26fe52480238da834fb27045b0455aaa9bf"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.SourceNormSynthesis",
+      "suffix": ".olean",
+      "sha256": "1e338a622dd34e953e1f5ba208c95f88cd0dfd545d900da849fb23bf60d9c378"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.UnaugmentedCoercivity",
+      "suffix": ".olean",
+      "sha256": "23740127262a61b99ae773970191dc6c2899220645206f2bfbaa283f71fa5422"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.UnaugmentedEstimate",
+      "suffix": ".olean",
+      "sha256": "ed5b3e0519540efd29cdaf6da15b6f08af2d350eee30e625e65f05e252960a9d"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.UniformComplementFixed",
+      "suffix": ".olean",
+      "sha256": "8715caeaa04fce3b76a9d03289ece52e43e04dc145eaf709b25b6e840ba2ea8f"
+    },
+    {
+      "module": "PDELibNextR36.Bubble.UniformComplementSolver",
+      "suffix": ".olean",
+      "sha256": "c54c6b7dcdb0e2807b799f187746c5d073dda570bd7afb6d153f3c24714daf39"
+    },
+    {
+      "module": "PDELibNextR37.Bubble.ActualComplementCorrection",
+      "suffix": ".olean",
+      "sha256": "d0a02e64d98187ab9118d651732c729b5434f839a0fd37990ec9fa889d982bed"
+    },
+    {
+      "module": "PDELibNextR37.Bubble.ClosedExponential",
+      "suffix": ".olean",
+      "sha256": "d461a293924b6b2eaff851838733b82bfe2aad43b1581826528cd8b9a0fcf560"
+    },
+    {
+      "module": "PDELibNextR37.Bubble.ClosedNonlinearSource",
+      "suffix": ".olean",
+      "sha256": "7eacb8d827cc9189ebb2e55dae705e08372d0bf765aef1c5b4fbd1dea60d2022"
+    },
+    {
+      "module": "PDELibNextR37.Bubble.ClosedProjectedData",
+      "suffix": ".olean",
+      "sha256": "3f74b573122f7374e66fafd1d0119bfa1d117e38b25a23eb0c6b352ca7d19cf1"
+    },
+    {
+      "module": "PDELibNextR37.Bubble.ClosedProjectedEstimates",
+      "suffix": ".olean",
+      "sha256": "f2b75a9c5714963094aa7c82fba5df5089233be2a988f81153f0d7f13a67aaf7"
+    },
+    {
+      "module": "PDELibNextR37.Bubble.ComplementContraction",
+      "suffix": ".olean",
+      "sha256": "ba61bac4fbfb2f72aeb8a9965f717463e87f33c7322761075a3c098d177ef740"
+    },
+    {
+      "module": "PDELibNextR37.Bubble.InteriorGeometry",
+      "suffix": ".olean",
+      "sha256": "b5c01dca0c3a63c492007c2c2ef35579a0d4453f0476c026528377715f068f20"
+    },
+    {
+      "module": "PDELibNextR37.Bubble.NonlinearWeakBridge",
+      "suffix": ".olean",
+      "sha256": "7e999b09ead572897f72547b05305f3f4aa9fcb7d5cf887de75a04238c7f59ee"
+    },
+    {
+      "module": "PDELibNextR38.Bubble.DetunedCorrectionFamily",
+      "suffix": ".olean",
+      "sha256": "8f5991af21bf484471dc6c884c5e8a81914d75e261226fe3963f6805e926dd5f"
+    },
+    {
+      "module": "PDELibNextR38.Bubble.DetunedData",
+      "suffix": ".olean",
+      "sha256": "ba78133de63c31964087bb3f10aebcf9bb8b80523466c68c8f6cdac5de3d1c88"
+    },
+    {
+      "module": "PDELibNextR38.Bubble.DetunedEstimates",
+      "suffix": ".olean",
+      "sha256": "ee48e5a7fdc723942bacbf67ef031e7efdf64de7b9251bdee02c629dac49dc83"
+    },
+    {
+      "module": "PDELibNextR38.Bubble.DetunedPDE",
+      "suffix": ".olean",
+      "sha256": "3338e0ad771002c694949a45364e39cc90dfc0b5b32be102d69212aaf10bdd12"
+    },
+    {
+      "module": "PDELibNextR38.Bubble.DetunedStability",
+      "suffix": ".olean",
+      "sha256": "50761003064807cfc482fd0f71da8bda6e9a86c9e5ce81fff16c1264378b85db"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.ContractingDerivative",
+      "suffix": ".olean",
+      "sha256": "124e64bd891025fab76f14787cedccad368f82402c38dd56b35dbed07a09df86"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.DetunedDerivative",
+      "suffix": ".olean",
+      "sha256": "ff9f9822d33a581855385bef3a3d8ffc4782f60316386ec578a951f0462c2903"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.DetunedDerivativeBounds",
+      "suffix": ".olean",
+      "sha256": "0fa97eae4a8413dc2975197f799c0145745d9430702ebd900f95e66534cfb650"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.DetunedDerivativeFamily",
+      "suffix": ".olean",
+      "sha256": "307b725eb543cf5ba81702495194b5482ebcf6525a783f5a8d5e391727423546"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.DetunedDerivativePDE",
+      "suffix": ".olean",
+      "sha256": "2a30c7b2b58aadf721df7b784ca1080d6b11a5d5dfa10bcfa9180958ae73f6b2"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.DetunedDerivativeTools",
+      "suffix": ".olean",
+      "sha256": "11549be8375ee7b92869f78bb1cfd487f63647bd308491088ff0d2d5c0d6b15c"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.DetunedSourceCalculus",
+      "suffix": ".olean",
+      "sha256": "1d129617385b3f40b30783a30240b56f4fc2c7b3e93aeecbaa3afcab8ef97f37"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.FullDomainDerivative",
+      "suffix": ".olean",
+      "sha256": "5f40c3048d32d715d2a00da027d6aeec0205b282df0a7f9a07bd87b0547ea598"
+    },
+    {
+      "module": "PDELibNextR39.Bubble.NonlinearMultiplierPairing",
+      "suffix": ".olean",
+      "sha256": "616cf7f27245b1571377f10659c1106659385ef604e6d1a3341ffeff52d704b2"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.AnnulusGeometry",
+      "suffix": ".olean",
+      "sha256": "37f6e44bd8792198d9020f5769d73fd49c0013333e3c40e6558ec8b807497c48"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.AnnulusGeometry",
+      "suffix": ".olean.private",
+      "sha256": "b9ea3890f7968397080cd05923d001b15d4d8a2f1656f051b601dab7cc475b26"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.AnnulusGeometry",
+      "suffix": ".olean.server",
+      "sha256": "e33255ae895d71cf29c40e1889eed1a13d743cea8327bfa72ca52b954a15fa8e"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.AnnulusGeometry",
+      "suffix": ".ir",
+      "sha256": "07b786deb4e8c00e5ad21456bf194e770310e260ccf3476a155f02fb33758cdd"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.AnnulusGeometry",
+      "suffix": ".ir.sig",
+      "sha256": "a0397a0466a76ac5d1ca298648c9ee73db5213d4d11d3ec07c757fbc5c7278c0"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.DomainPerron",
+      "suffix": ".olean",
+      "sha256": "efef4055f18a54b7b4265640ad9f82aecab0604492fdd1fd8fa1c3cb4b34bfb1"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.DomainPerron",
+      "suffix": ".olean.private",
+      "sha256": "167175ab319b2429052b702f32661acb7e9217fc3712f6e8a1717e2c3c02d89e"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.DomainPerron",
+      "suffix": ".olean.server",
+      "sha256": "eb43fd57aefed6b1d82b8852b36c31d25c77864329f2c981883824296ef9f0b4"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.DomainPerron",
+      "suffix": ".ir",
+      "sha256": "d6f84fb35b76c992ef73e4e3965e3dfb76c1a1fefd36404722d9e7efba3ebdcb"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.DomainPerron",
+      "suffix": ".ir.sig",
+      "sha256": "46c9d2c5970b8d9e48f69d396cd52d23b722533acaed923b385317fa1dd70f38"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorBallGeometry",
+      "suffix": ".olean",
+      "sha256": "da856b06f087fdd73b30963c8d4a7bc72ca72116241a0ccb6b5c030cac39fa1c"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorBallGeometry",
+      "suffix": ".olean.private",
+      "sha256": "cea8f97307dde1081c59bbb16094aafefc172b4eb24531accb2a44b7520571a3"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorBallGeometry",
+      "suffix": ".olean.server",
+      "sha256": "84886d4e99a7428bfbe4deb8d46f6355ed247acd3d3c4d5460eb8be9d768a48f"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorBallGeometry",
+      "suffix": ".ir",
+      "sha256": "876bb22500a126e78987e3ab1978228c7ff1d1d470f6190cd78cb63b2a9e7ece"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorBallGeometry",
+      "suffix": ".ir.sig",
+      "sha256": "3e867627a797ef5bbbe7b47bd030920e80592d1cfc8950b96068d9902e514b5b"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorDiskBarrier",
+      "suffix": ".olean",
+      "sha256": "bcf73e281954150d0d59376c897b1bb999fd0d00df3dfe40b41b0467580245fc"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorDiskBarrier",
+      "suffix": ".olean.private",
+      "sha256": "eb76829eef5d0df62d0ca32e0ab33ac2b274556c7bdf6e129b9e9454eb197569"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorDiskBarrier",
+      "suffix": ".olean.server",
+      "sha256": "c1013b18ad2fd9b85195ad31eba258464f74abbacdc94790513e229ffe357dd8"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorDiskBarrier",
+      "suffix": ".ir",
+      "sha256": "2f6bb313cc6d48ce5a63628afb607100f51f93a9dc4a10c76904498debb98ee6"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.ExteriorDiskBarrier",
+      "suffix": ".ir.sig",
+      "sha256": "44933f4fb292461a486ff31c4ea35fd12d234ae0671659ebbc29fd68daab22e4"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerforatedDirichlet",
+      "suffix": ".olean",
+      "sha256": "074b1323aadd0f91e43f1684795047936940b74ab1dd9736f6924f3c31cafe7f"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerforatedDirichlet",
+      "suffix": ".olean.private",
+      "sha256": "66425d5bd27a7f830b13a82b86b5d3b7b0b4c7a063e24611acd5aa776a316a4a"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerforatedDirichlet",
+      "suffix": ".olean.server",
+      "sha256": "3074d417879098898fc94fdf372bdd8f7587d73f6f79f6cdfb5146ce2058cfb7"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerforatedDirichlet",
+      "suffix": ".ir",
+      "sha256": "53b653f7cb9a4e5aec746171a6666581a90ef0246a622ba72f19d9ded51ad015"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerforatedDirichlet",
+      "suffix": ".ir.sig",
+      "sha256": "002002610f8c2efd1cb146befe5021b6e8d8fddd18a76ddcfa923345cd31645d"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBall",
+      "suffix": ".olean",
+      "sha256": "2cc4632a144807c8e1852681087aec6f12d239931553dced8e3889109975af95"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBall",
+      "suffix": ".olean.private",
+      "sha256": "4b12e0949c9c463bc6c447d44b2683d7a32dd2dd81e7f4343ff3b779377f4a73"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBall",
+      "suffix": ".olean.server",
+      "sha256": "c38d1bb153125c088b884cfc0f970d621e2ece573ed6b0c1f7238018904d9897"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBall",
+      "suffix": ".ir",
+      "sha256": "791037e02ff0c83bc960004256dade795fb83f1ada3160e149f151c3379bb09a"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBall",
+      "suffix": ".ir.sig",
+      "sha256": "9b755c9a279ef25b803723305550d97dd6640b96052c71146f277d7590843713"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBarrier",
+      "suffix": ".olean",
+      "sha256": "51d4215451fb943e0639264b559e853a1c35c1516e250293892f4f643c60ffb2"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBarrier",
+      "suffix": ".olean.private",
+      "sha256": "3d3fd807ee20f3db03e577f3eb09f03e2c8fa5702b4ac09c5bb747a82acccd61"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBarrier",
+      "suffix": ".olean.server",
+      "sha256": "8275cffaf8b386e6d36ec8e1ace8444e78ff00067438051533a19ca1d2d52bc1"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBarrier",
+      "suffix": ".ir",
+      "sha256": "2d5f53eb1312dfb282077196ba0c0204b9a704c9aaca998fb8933799f7bd1b90"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronBarrier",
+      "suffix": ".ir.sig",
+      "sha256": "0f7d55a873f741f353aa9a081dfbe124f2ecde752eb6bc5bc2e337f9b9fb4a8e"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronCountable",
+      "suffix": ".olean",
+      "sha256": "3eaa7c1d135f52dede8290c3104513ce030453185d122d5250d7d206c36771e6"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronCountable",
+      "suffix": ".olean.private",
+      "sha256": "2415a65a5aa32780044e95b62aaf44e05f89aac7f9bf8480edcafe05cced57d6"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronCountable",
+      "suffix": ".olean.server",
+      "sha256": "f7306e2f9b8bd57cb4bb0849d52a72ae2829609a6ea1435159f0251d06ce7ac6"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronCountable",
+      "suffix": ".ir",
+      "sha256": "ec8b364df0bfff04499896c185fdc14d76922da696096fba060056f2af6267f5"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronCountable",
+      "suffix": ".ir.sig",
+      "sha256": "9c6ee840d4a660a96857d53f07dc057160f5b5fb36a40230a510f4e9539f310c"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronExteriorDirichlet",
+      "suffix": ".olean",
+      "sha256": "2d5c05356880a093949b0d2bec11425052b79798645072841b6233e12fbd98e4"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronExteriorDirichlet",
+      "suffix": ".olean.private",
+      "sha256": "f0a4e04df8953ac6edc83a15e14e8eda75b1a732bb34587c5f10a7d5d29ca15c"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronExteriorDirichlet",
+      "suffix": ".olean.server",
+      "sha256": "245772b3f5e91a905112f81ef3521753187c50ea646dd83c126416ab8ab4a919"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronExteriorDirichlet",
+      "suffix": ".ir",
+      "sha256": "55b56d3c712b82d307d81d6a661ced1b6a9537dfc92479c9223fddf567587696"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronExteriorDirichlet",
+      "suffix": ".ir.sig",
+      "sha256": "c2351fa618d239b23f3268a50f9e002b311520d428f6e7c9088ceb47b9f3c3c5"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronInterior",
+      "suffix": ".olean",
+      "sha256": "f48b3d044c8f64ed14a06e85ace98aff1881706433756a5a16cd683c216ba8a8"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronInterior",
+      "suffix": ".olean.private",
+      "sha256": "a40840f25054de2f573951ce6a41d57d6a4b36af066e2279c9e645c2aeb95088"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronInterior",
+      "suffix": ".olean.server",
+      "sha256": "3194f3fffaa58bc8395ff6c35e78ad741a197251ae8ab84d35363627a98ea320"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronInterior",
+      "suffix": ".ir",
+      "sha256": "db384175bdaf0277e02a5557e471335ca44bdd1c40dae148459a8c4964b62c32"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronInterior",
+      "suffix": ".ir.sig",
+      "sha256": "ddb8c7f5919b2fb3ce376132ae3ca7d5905fab5ac03fb441fd0318f114289018"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronPoissonLimit",
+      "suffix": ".olean",
+      "sha256": "c631ed2397dc7ed9c757cc7a01a8e7b5ddb00a0336fd465cef45c4c3fade713a"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronPoissonLimit",
+      "suffix": ".olean.private",
+      "sha256": "0934a38422b6bd31486537847c55a21a638289f21b6b1c50a15daad25c61a2a3"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronPoissonLimit",
+      "suffix": ".olean.server",
+      "sha256": "fe0aff7ec6da5dbe6134cce5a62d5d31525bb325fc45f11c95627cf80e3a3d42"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronPoissonLimit",
+      "suffix": ".ir",
+      "sha256": "cb3478b509d4f8d115f1a5569a51ae382149f091f2c111997035042247327c90"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronPoissonLimit",
+      "suffix": ".ir.sig",
+      "sha256": "7c0eb537d248d558279e7bf26c08b42f39e1f047bf269cd971f9f47371dbea83"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronRegular",
+      "suffix": ".olean",
+      "sha256": "3fbcaf6afcb71a981a8b059955707bcba762c2463853f9aaefa8204c9355d779"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronRegular",
+      "suffix": ".olean.private",
+      "sha256": "b6e44cac742b6b097a4328204c5ce47c8b60505c9a925a2a0823bd424cf89b8a"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronRegular",
+      "suffix": ".olean.server",
+      "sha256": "9c74f84ed645da30e368d2eebc07ede92e6cdccc051cbd69f6049f8102d7d875"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronRegular",
+      "suffix": ".ir",
+      "sha256": "5f900e8f97cf94bd102d100aa580a5e32014c3687dd20b61281380f88abf4c80"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronRegular",
+      "suffix": ".ir.sig",
+      "sha256": "24449f0a7ba933111e9f90d5cb733795eb599d4b7b1c6a22e352c86bbc957da2"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronReplacement",
+      "suffix": ".olean",
+      "sha256": "98ee3ea72886572b15018eff60a897a44d119be52d1bb82b14b553f26f4193bb"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronReplacement",
+      "suffix": ".olean.private",
+      "sha256": "c35ca0aaffbabcf12dcc8f3bb03964653cfc80bbcf0032342e3c81add3b211ef"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronReplacement",
+      "suffix": ".olean.server",
+      "sha256": "ab124ad9c8323dc0df054e9c55ccd8301a16234eebfebc81f0744ded16d22b1b"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronReplacement",
+      "suffix": ".ir",
+      "sha256": "1d10584d3af74925348e95555343e633b5c750ac9a42df3868bf3b1f38d24855"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronReplacement",
+      "suffix": ".ir.sig",
+      "sha256": "984feb832cb98e18a6b41fe99b66085f3e393b5c147ebca97e35a636f81e8dc6"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronSequence",
+      "suffix": ".olean",
+      "sha256": "6a422c6699ae1ccb20b6fd39591505bb2448f5ecc571b261265be999dc96b822"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronSequence",
+      "suffix": ".olean.private",
+      "sha256": "766695f506d45cea184cbe1ddd02b24093567db51775e2a96627bf51b6f98ffc"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronSequence",
+      "suffix": ".olean.server",
+      "sha256": "1fca98321888975289373abb62a555d73a8a7324b7a933a72522e2fa35ef1c71"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronSequence",
+      "suffix": ".ir",
+      "sha256": "8510adc7ac3b994a860c16856fe1e578cfa97fb1166b73a8391604f5e533fe75"
+    },
+    {
+      "module": "PDELibNextR4.Elliptic.PerronSequence",
+      "suffix": ".ir.sig",
+      "sha256": "558906556843c828b9c0ab613ad75935b3630f422fd8a403c4d22568ead2e35b"
+    },
+    {
+      "module": "PDELibNextR40R.Bubble.JointResponseBound",
+      "suffix": ".olean",
+      "sha256": "18aebc9903bf26df0fb0d3a03e70ac5ba5d6e337028bf5f67d350b7a75d303a8"
+    },
+    {
+      "module": "PDELibNextR40R.Bubble.PhysicalLoadCalculus",
+      "suffix": ".olean",
+      "sha256": "b77885b488bd7d2937b9c19193593045a57e7d5b3a02b072c9ff64d0d084404e"
+    },
+    {
+      "module": "PDELibNextR40R.Bubble.PhysicalLoadFamily",
+      "suffix": ".olean",
+      "sha256": "49b1069b61e4459b470eb901e657993e99d7d81492f2cf45c6343b335eacc514"
+    },
+    {
+      "module": "PDELibNextR40R.Bubble.PhysicalResponsePDE",
+      "suffix": ".olean",
+      "sha256": "90e1d07fd0c06b6924d9b50f739a81bcae291dde4bd23663f656acfd1c26b9f8"
+    },
+    {
+      "module": "PDELibNextR41.Bubble.BoundedResponseInverse",
+      "suffix": ".olean",
+      "sha256": "2b40a9667347abbcbf8689837c80f2521c9162ba24653dc1b187deb63b1e79bc"
+    },
+    {
+      "module": "PDELibNextR41.Bubble.PhysicalTangentFamily",
+      "suffix": ".olean",
+      "sha256": "0bbec9872a75700cb48e1f97acec269730a0b5ec651495d3247c559315878b7c"
+    },
+    {
+      "module": "PDELibNextR41.Bubble.TangentSolver",
+      "suffix": ".olean",
+      "sha256": "16b71390a22a65d4a736653f3a2790301b5715c6d44cad15c738acdb55749c08"
+    },
+    {
+      "module": "PDELibNextR41.Bubble.UniformTangentSolver",
+      "suffix": ".olean",
+      "sha256": "1789b8dd5271e027da1ca1c02bac8a6f7a907d4936a2a326bed05712d9965185"
+    },
+    {
+      "module": "PDELibNextR42.Bubble.TangentComparison",
+      "suffix": ".olean",
+      "sha256": "075ec23ecc70021660beaf773aec3fbb07df4fffa8216ef31ea3636fc5aaee96"
+    },
+    {
+      "module": "PDELibNextR43.Bubble.SmoothSectionContinuity",
+      "suffix": ".olean",
+      "sha256": "e41a8890229a1edab38d872948305fb1e4e6fce9f2446888bdde77df9b9f6922"
+    },
+    {
+      "module": "PDELibNextR43.Bubble.TransportJacobi",
+      "suffix": ".olean",
+      "sha256": "eccda7f3c3b496b59fd8fd0b4081c27a31bc17c175e49d1ccb5232e58832ca86"
+    },
+    {
+      "module": "PDELibNextR44.Bubble.AmbientBlock",
+      "suffix": ".olean",
+      "sha256": "d5c1fb8f67b5b5ec456f493f548a6243db580233779e15fbc01988b49289e1c4"
+    },
+    {
+      "module": "PDELibNextR44.Bubble.MovingInverse",
+      "suffix": ".olean",
+      "sha256": "6f8e8dc9d16d36d31712b9380533d7bf229ca3387bcdcb64223f1ffa3d323e2c"
+    },
+    {
+      "module": "PDELibNextR44.Bubble.PrescribedMoments",
+      "suffix": ".olean",
+      "sha256": "679ccdba87365946ee4c4910ce9d874df692d162fdd0a7e2814c5d247ca8e7d6"
+    },
+    {
+      "module": "PDELibNextR44.Bubble.ReferencePotential",
+      "suffix": ".olean",
+      "sha256": "4ee9b8919f2e6fda72805b0365d44f16b23b3aee480d4ca16a8077a02144bb1e"
+    },
+    {
+      "module": "PDELibNextR45.Bubble.ContinuousBranch",
+      "suffix": ".olean",
+      "sha256": "cfde90c4af65d369cd44bd20fc9a0dba059ae34e775c342132cef309f645d119"
+    },
+    {
+      "module": "PDELibNextR45.Bubble.NonlinearBlock",
+      "suffix": ".olean",
+      "sha256": "b69da8c75a61dc9c2999b5cbbecaf9fa712748ea51f7064926ca0028c0c42744"
+    },
+    {
+      "module": "PDELibNextR45.Bubble.PhysicalBranch",
+      "suffix": ".olean",
+      "sha256": "ecaca10d18d6f6d48f3b971875753dad5b5b1d7da595b21379b539f1ccf3ae79"
+    },
+    {
+      "module": "PDELibNextR45.Bubble.PhysicalCoefficients",
+      "suffix": ".olean",
+      "sha256": "6e5e79ea0aca0f28a4844195a520fc24e1cafe8070630b1d67b37b737f449394"
+    },
+    {
+      "module": "PDELibNextR45.Bubble.PhysicalEquation",
+      "suffix": ".olean",
+      "sha256": "fa5e52a6ecf8e07fffaa10cb4014e28c901bc3916d10a717a303fe2d78e5d9fb"
+    },
+    {
+      "module": "PDELibNextR45.Bubble.PhysicalEquationCore",
+      "suffix": ".olean",
+      "sha256": "daa75a36535d44ac9bc3baa140fe2b82221c3c1a6e9c176d5f311d64d204e87d"
+    },
+    {
+      "module": "PDELibNextR46.Bubble.FamilyContinuity",
+      "suffix": ".olean",
+      "sha256": "859c68831ac9a69b4929063cf5be8fecf29ab4a1646e804182b4c35235546870"
+    },
+    {
+      "module": "PDELibNextR46.Bubble.LargerBall",
+      "suffix": ".olean",
+      "sha256": "afee609881f1b7feebd1e5736ba0df748de0afa2550a65912db14337fabdcd99"
+    },
+    {
+      "module": "PDELibNextR46.Bubble.PhysicalUniqueness",
+      "suffix": ".olean",
+      "sha256": "2dbacaf71b3985cbafae7a3c861f5ccdb904706f117f76e49755353a222666fe"
+    },
+    {
+      "module": "PDELibNextR46.Bubble.SelectedFamily",
+      "suffix": ".olean",
+      "sha256": "215f37ccda1b87d0a31488d51afa323a0bf66a3bff1242e14862c50f2d17e361"
+    },
+    {
+      "module": "PDELibNextR46.Bubble.SelectionContinuity",
+      "suffix": ".olean",
+      "sha256": "7dd5b17c535911122f7d4ee8606bdce86c80c97fe66a048f4dcda56357d8ce59"
+    },
+    {
+      "module": "PDELibNextR46.Bubble.SourceBridge",
+      "suffix": ".olean",
+      "sha256": "2f48b386a3040f36fb775fd5a1f7bb17dc9292a7b05362706596a3f651f1abca"
+    },
+    {
+      "module": "PDELibNextR47.Bubble.MomentKernelAE",
+      "suffix": ".olean",
+      "sha256": "09d3ef537f468d7290186e232cc65a560cf4463264a8b06f28ba591ca2aa52fa"
+    },
+    {
+      "module": "PDELibNextR47.Bubble.MomentKernelDual",
+      "suffix": ".olean",
+      "sha256": "1d5219c33c191f9bf6422c971cfbf8270c8020391ff86060bc45ce84c0baf3a7"
+    },
+    {
+      "module": "PDELibNextR47.Bubble.OpenFamily",
+      "suffix": ".olean",
+      "sha256": "86b0a5d616138504f7a8cb6f957d397da696d76d089358d2f04c88019e8e8e09"
+    },
+    {
+      "module": "PDELibNextR47.Bubble.ParameterDomain",
+      "suffix": ".olean",
+      "sha256": "8f1a7b2f23e83722d1d2c9a587d787622986b60f110d7b455a2746f3a926437c"
+    },
+    {
+      "module": "PDELibNextR48.Analysis.L1Differentiation",
+      "suffix": ".olean",
+      "sha256": "ea5387741d9776330b60d9d8b82a13b2a1c618ac44ef4da9574aef8558564ba5"
+    },
+    {
+      "module": "PDELibNextR48.Bubble.KernelC1",
+      "suffix": ".olean",
+      "sha256": "3144887aa875e26bb5c1c3fe20800b11d1dacde260e145e058f5b7bba6bceb6b"
+    },
+    {
+      "module": "PDELibNextR48.Bubble.KernelClamp",
+      "suffix": ".olean",
+      "sha256": "347141d65f7bcd5a2afa955c116f6e8ae760037baef231ae23fa12347674456f"
+    },
+    {
+      "module": "PDELibNextR48.Bubble.KernelDerivativeData",
+      "suffix": ".olean",
+      "sha256": "a4316c787a5e8d42b12a9628c8916aa246cbc058195818cda86b1dee02585b86"
+    },
+    {
+      "module": "PDELibNextR48.Bubble.KernelLipschitz",
+      "suffix": ".olean",
+      "sha256": "b89cda2818b99287ee89c3ca694f4cff5b13e45ee4f88d78219afb80d6898322"
+    },
+    {
+      "module": "PDELibNextR48.Bubble.KernelPointwiseC1",
+      "suffix": ".olean",
+      "sha256": "9152ed2f6be0692b14dcca37ece28c151a08e71dab0c9c034d80ad7e5eba2823"
+    },
+    {
+      "module": "PDELibNextR48.Bubble.MomentC1",
+      "suffix": ".olean",
+      "sha256": "efd9c3b5dcbebe9980ab9c0c2215206b8a507fd2bcceb05d6b7b8a2162a07f25"
+    },
+    {
+      "module": "PDELibNextR49.Bubble.CoefficientsC1",
+      "suffix": ".olean",
+      "sha256": "afd6b1c1e0b84269b934a1aa8235786784ba6588b318a745b5de12695707584c"
+    },
+    {
+      "module": "PDELibNextR49.Bubble.GeometryChart",
+      "suffix": ".olean",
+      "sha256": "fa4d3184e14f9340e47243c0c2bc0920af7849eb0f47325c24862bed44251289"
+    },
+    {
+      "module": "PDELibNextR49.Bubble.ImplicitSelectionC1",
+      "suffix": ".olean",
+      "sha256": "d7f9b415e848cf7d6087f8acd3dbe0471149d9f15e40cbeed4fc7f02dc5d2343"
+    },
+    {
+      "module": "PDELibNextR49.Bubble.ResidualC1",
+      "suffix": ".olean",
+      "sha256": "934b3b0691b1edc86edb95122b0855076fafc1435969b8323366db2853b0e592"
+    },
+    {
+      "module": "PDELibNextR49.Bubble.ResidualDerivative",
+      "suffix": ".olean",
+      "sha256": "99d9f7b470d534c78056343b75757c1f1dd90a95ebe3739022300e6b0825c006"
+    },
+    {
+      "module": "PDELibNextR49.Bubble.SameFamilyResponse",
+      "suffix": ".olean",
+      "sha256": "eb98e8b96cc63acf7da3bd6ec3ded2d8b0fcffe6a7fac9a8fc3a98b55de2de10"
+    },
+    {
+      "module": "PDELibNextR49.Bubble.SectionC1",
+      "suffix": ".olean",
+      "sha256": "d42239eb50b764814fd4d1915e923151b3a78646a42185d273e728145103ce76"
+    },
+    {
+      "module": "PDELibNextR49.Bubble.SelectedC1",
+      "suffix": ".olean",
+      "sha256": "3ab47c3403f0df0bd6d22a39b60822aa812ea78aeacf768dab7440aee06947ee"
+    },
+    {
+      "module": "PDELibNextR50.Bubble.PhysicalDerivative",
+      "suffix": ".olean",
+      "sha256": "fac5f6e6f35d19aa33cd07c0207d80a968df613f7f722ee89869c0b53e10d090"
+    },
+    {
+      "module": "PDELibNextR50.Bubble.ResponseUniqueness",
+      "suffix": ".olean",
+      "sha256": "7535df7abe7728da1d34f3a711262118f0ecf7f4c53764cdaaf99998b00173cf"
+    },
+    {
+      "module": "PDELibNextR50.Bubble.ResponseWeakPDE",
+      "suffix": ".olean",
+      "sha256": "3b14bb99b0830af9b4da0a5c541e4d89b8ba7795a2a1a28408824c1d89d7f4a4"
+    },
+    {
+      "module": "PDELibNextR50.Bubble.SameFamilyWeakResponse",
+      "suffix": ".olean",
+      "sha256": "def2beadfc996eb90ea330935476eef73ed474e9e211b14633debe4f69a99b7b"
+    },
+    {
+      "module": "PDELibNextR50.Bubble.SourceDerivative",
+      "suffix": ".olean",
+      "sha256": "5e2a3b98fcfde85ebbb817df306169ca14c189abc7afed1a230609f5eb8d0a02"
+    },
+    {
+      "module": "PDELibNextR51.Bubble.MovingGeometryForcing",
+      "suffix": ".olean",
+      "sha256": "420eefdbe198986c0c46386fe900b1872243f3a088b92ade5f2ab94181099c23"
+    },
+    {
+      "module": "PDELibNextR51.Bubble.WeightedMomentDerivative",
+      "suffix": ".olean",
+      "sha256": "d56e9e364e9dc17bfba60be49f6a11e5f959f346db963e4f491a700ed1090b9e"
+    },
+    {
+      "module": "PDELibNextR51.Bubble.WeightedSourceDerivative",
+      "suffix": ".olean",
+      "sha256": "6d37fee4a1ac52ad2154f9e41b5dc5150ab6b5baa13504ecf1b640d2d0a4013f"
+    },
+    {
+      "module": "PDELibNextR52.Bubble.AdjustedSourceBound",
+      "suffix": ".olean",
+      "sha256": "32550168df215404bfdf65941c1b3976dcfbc9652e1cd3a563e136cfa896490c"
+    },
+    {
+      "module": "PDELibNextR52.Bubble.BackgroundDerivativeBound",
+      "suffix": ".olean",
+      "sha256": "aaa3c1b0f0f33890981791beeb43e4dac99a344219b73d6a87ea60cc7e016dd6"
+    },
+    {
+      "module": "PDELibNextR52.Bubble.CoefficientDerivativeBound",
+      "suffix": ".olean",
+      "sha256": "0cb923cc9dffc7bcfc83320d68f62bf3a0c77264203d2fc1287144a7533a0706"
+    },
+    {
+      "module": "PDELibNextR52.Bubble.DensityDerivativeBound",
+      "suffix": ".olean",
+      "sha256": "68afbe17192f6bd45be156f02229662d29b13afe7cfc50430f3ad5f6be292279"
+    },
+    {
+      "module": "PDELibNextR52.Bubble.FullResponseBound",
+      "suffix": ".olean",
+      "sha256": "24d365b619160f99c1d0c02f135feda389603fb932e6e75ad40c02c929a7c57c"
+    },
+    {
+      "module": "PDELibNextR52.Bubble.SameFamilyForcingBound",
+      "suffix": ".olean",
+      "sha256": "18dbe79540d557f5326ac1a33e62377494b8ac86d67271584c001fec513ae2c1"
+    },
+    {
+      "module": "PDELibNextR53.Bubble.GrowingCutoff",
+      "suffix": ".olean",
+      "sha256": "4bee21748d084e336cb6ff455a5277d57519342b4cf07bf6760a51295969c691"
+    },
+    {
+      "module": "PDELibNextR53.Bubble.SelectedPairing",
+      "suffix": ".olean",
+      "sha256": "c7226716de353086b0df4a4cd8eff8fe5bc5fec0d42636c1c06d1315a663e491"
+    },
+    {
+      "module": "PDELibNextR54.Bubble.MixedSourcePairing",
+      "suffix": ".olean",
+      "sha256": "c23ed83557c5ffbe66cd72e656729d80b9be71d2d8e1b840b0d53c2f62280010"
+    },
+    {
+      "module": "PDELibNextR54.Bubble.NonlinearSourceBound",
+      "suffix": ".olean",
+      "sha256": "be45b70faa29b4a6fc696825c72faac734ee81f9ada0090bd18be7a8f1cd6da7"
+    },
+    {
+      "module": "PDELibNextR54.Bubble.ReducedRemainder",
+      "suffix": ".olean",
+      "sha256": "ec8cdf28bf4ec232afd2c91ead727eb2ccf9271e5bfe20567bc5e67672fa7c14"
+    },
+    {
+      "module": "PDELibNextR55.Bubble.BareDensity",
+      "suffix": ".olean",
+      "sha256": "06f7f64518eb81f1cf666cb501deccccc0c8acc2f2d4148fe88a79f38638d714"
+    },
+    {
+      "module": "PDELibNextR55.Bubble.BareLimit",
+      "suffix": ".olean",
+      "sha256": "97260cd7e98e81eae4dd8dd0960dcc5f3512ff65e959b4af259f81dbf710c9dc"
+    },
+    {
+      "module": "PDELibNextR55.Bubble.BubbleMoments",
+      "suffix": ".olean",
+      "sha256": "a05e1ee2de33cad40c768b86f829a51fcac50507813295576d139fec19be6d4e"
+    },
+    {
+      "module": "PDELibNextR55.Bubble.MatchedLimit",
+      "suffix": ".olean",
+      "sha256": "281c6ee37879356e553f9697bcd03a337cd44713d509664d40bce998f5593050"
+    },
+    {
+      "module": "PDELibNextR55.Bubble.ProjectedTaylor",
+      "suffix": ".olean",
+      "sha256": "2cbaf034e2b18b9f34751dcbd6149364beaa7a7dc8f50a2a5e2ecc849b9d865e"
+    },
+    {
+      "module": "PDELibNextR55.Bubble.PureDetuning",
+      "suffix": ".olean",
+      "sha256": "9ff1fbc1c158605f345e0ac5cb066d34ac9826c916e9f22281684bad961941f8"
+    },
+    {
+      "module": "PDELibNextR55.Bubble.SelectedLeading",
+      "suffix": ".olean",
+      "sha256": "4b4630d6f14974a6a70bcac334039ed39c24b563a53abed1b6592d34e155e498"
+    },
+    {
+      "module": "PDELibNextR55.Bubble.TestScaling",
+      "suffix": ".olean",
+      "sha256": "c55fe3602711e9f0c10f137c49d29cce180063b4a2c9d024d542865bab0d4412"
+    },
+    {
+      "module": "PDELibNextR56.Bubble.MovingLimit",
+      "suffix": ".olean",
+      "sha256": "11da2604736cc239b5e96dc4cd42193335a31675d721267518bbefc5feb73769"
+    },
+    {
+      "module": "PDELibNextR56.Bubble.MovingSelected",
+      "suffix": ".olean",
+      "sha256": "e63fc5ef6376bbb4fb88f84f30a6b1ea0c5eac3ee579575821884a9d3db45216"
+    },
+    {
+      "module": "PDELibNextR56.Bubble.MovingTaylor",
+      "suffix": ".olean",
+      "sha256": "6b261dd43c57744014a348fbd41573031379807b707cebac31177c5a443ce0aa"
+    },
+    {
+      "module": "PDELibNextR56.Bubble.NecessaryCenter",
+      "suffix": ".olean",
+      "sha256": "39fd9fc39b7ff5ed1c6b0000ef999ad2aedd4f0e90a1daae330160d8ba9b7ace"
+    },
+    {
+      "module": "PDELibNextR57.Bubble.LinearResponse",
+      "suffix": ".olean",
+      "sha256": "32f55bb810d5d19bc950ba6a48a35a804684a77e665af3ce50c64ea1ca7577bd"
+    },
+    {
+      "module": "PDELibNextR57.Bubble.SecondResponse",
+      "suffix": ".olean",
+      "sha256": "9887baf442abd381674d7e0abad264b63f15f6d087b8c4f623e703e0c4518c5e"
+    },
+    {
+      "module": "PDELibNextR57.Bubble.SelectedResponse",
+      "suffix": ".olean",
+      "sha256": "891911a69dab266d50908e4e3177202f864802c4b4a19dad3799283edfc90000"
+    },
+    {
+      "module": "PDELibNextR58",
+      "suffix": ".olean",
+      "sha256": "3a575cdebb7f895236187bf21323d02bf69199b04f15943ff4484f32f02226bd"
+    },
+    {
+      "module": "PDELibNextR58.Bubble.DiskConcentration",
+      "suffix": ".olean",
+      "sha256": "bdb76745f17e1eda73905127f95a8632fdec8e7a83ab1ef34d9d3a799a76ba2e"
+    },
+    {
+      "module": "PDELibNextR58.Bubble.DiskProjection",
+      "suffix": ".olean",
+      "sha256": "1ec6eb6a9bc686690d87ddf38f0c561da9fd66ad9380f0d1d0509f1ed82e06f3"
+    },
+    {
+      "module": "PDELibNextR58.Bubble.DiskSelected",
+      "suffix": ".olean",
+      "sha256": "464004bdeef58e5fe2274ce7eeaa160a0b5f63c028f625b5f6df3ac0829dc850"
+    },
+    {
+      "module": "PDELibNextR58.Bubble.DiskState",
+      "suffix": ".olean",
+      "sha256": "b1ddc4a4b6568fd8eae5636c3f44c6c2eb9a89be9ac415ddab9bc252a36a0b8f"
+    },
+    {
+      "module": "PDELibNextR59.Benchmark.WeightedInterval",
+      "suffix": ".olean",
+      "sha256": "e9796a8bd5d246b94e1d643cc2c03396c08b3aba2a4248e08f2623c81993dd68"
+    },
+    {
+      "module": "PDELibNextR59.Benchmark.WeightedInterval",
+      "suffix": ".olean.private",
+      "sha256": "266ddb4e2a00ffdec02bca1d15d0b05e5f6945beffd5595e849ec324cc4b3449"
+    },
+    {
+      "module": "PDELibNextR59.Benchmark.WeightedInterval",
+      "suffix": ".olean.server",
+      "sha256": "98cd91743c7f1c89014b1ce8f21d942b818e26bb6f3df29f246914c8367f5c56"
+    },
+    {
+      "module": "PDELibNextR59.Benchmark.WeightedInterval",
+      "suffix": ".ir",
+      "sha256": "5a247ee4ec230260261c88628c136e794eba32fc6a601aa3f17998824083964d"
+    },
+    {
+      "module": "PDELibNextR59.Benchmark.WeightedInterval",
+      "suffix": ".ir.sig",
+      "sha256": "b9026ef97c9d560da33bab57775958a66a7ad001533a4cbfc194bdcdc691d05f"
+    },
+    {
+      "module": "PDELibNextR59.Bubble.DiskRobinSelection",
+      "suffix": ".olean",
+      "sha256": "dab7781df172a23f3e64b3997e27f05be09a3991e748f9b532bbcda7ce8960a1"
+    },
+    {
+      "module": "PDELibNextR59.Bubble.PhysicalRobinRows",
+      "suffix": ".olean",
+      "sha256": "a2d941bd88ca21f53a33776d2b933e38d53dcc3acb3303df4d10ff8a34d4d54c"
+    },
+    {
+      "module": "PDELibNextR59.Bubble.RobinReciprocity",
+      "suffix": ".olean",
+      "sha256": "95b2d35254c370a9c2556cf2cff1d449fe638e5f436eb9db3c1cb3b9a32b3793"
+    },
+    {
+      "module": "PDELibNextR59.Bubble.TranslatedDisk",
+      "suffix": ".olean",
+      "sha256": "17086a487a3abdea21ca96406ab50437a43cdfcd40f28d9e4aa24642af19b42c"
+    },
+    {
+      "module": "PDELibNextR59.Coupled.DiskBranch",
+      "suffix": ".olean",
+      "sha256": "4e6311be614ea6b4298fde27ac24f5d6d699e9d8617c8f69466ebafc2f40ba0a"
+    },
+    {
+      "module": "PDELibNextR59.Coupled.LoadMultiplicity",
+      "suffix": ".olean",
+      "sha256": "99b7af543347d8d6c55349e066a4aa9608c2bf72149ba4e0570bd74899dd8e2d"
+    },
+    {
+      "module": "PDELibNextR59.Coupled.Synchronization",
+      "suffix": ".olean",
+      "sha256": "2b57133bcd4453310125af29e1cb541168ef775c8d9bea1bfff0676a0e4d06af"
+    },
+    {
+      "module": "PDELibNextR59.Coupled.TransverseBarrier",
+      "suffix": ".olean",
+      "sha256": "a3503fc083ca7f36bcbe73e824c6a17495c107fc19eae57bc51c6912d672e740"
+    },
+    {
+      "module": "PDELibNextR59.Measure.CoupledMass",
+      "suffix": ".olean",
+      "sha256": "f5c5a1da330161976d96662c15845218cecb197c914f0ea452728f6523a4ded7"
+    },
+    {
+      "module": "PDELibNextR59.Measure.DiskMass",
+      "suffix": ".olean",
+      "sha256": "9166dab120a0b82e327e3571d4e477dff36a6505f58afb1dea820ffca40f6968"
+    },
+    {
+      "module": "PDELibNextR59.Measure.SelectedMeasure",
+      "suffix": ".olean",
+      "sha256": "56feadf61d21e0a050974f74a5047af204ea1e7724105bf8910bf39a68cbbdca"
+    },
+    {
+      "module": "PDELibNextR59.Planar.BoundaryTrace",
+      "suffix": ".olean",
+      "sha256": "33b00614f4228888d869f25ef5c746eef89d60a8d46db3ca789c77146c31b5c9"
+    },
+    {
+      "module": "PDELibNextR59.Planar.CartesianJet",
+      "suffix": ".olean",
+      "sha256": "5e20820653d6963836da3ea763613319fffb1d6c049b9fda1a7011b5629a34d4"
+    },
+    {
+      "module": "PDELibNextR59.Planar.GreenMass",
+      "suffix": ".olean",
+      "sha256": "858876c9d819714d713a3598216d0c90fed79658c7fb057999a1541367ec06c7"
+    },
+    {
+      "module": "PDELibNextR59.Planar.LogPoleFlux",
+      "suffix": ".olean",
+      "sha256": "b71c783371e22af31386d0b1deab21ec831ee2f557709a245dd4386b1066f625"
+    },
+    {
+      "module": "PDELibNextR59.Planar.PohozaevMass",
+      "suffix": ".olean",
+      "sha256": "513c8c803021bbc42a2384ba97f5c9028caab9c1c77f70c8b6387b67002a4c20"
+    },
+    {
+      "module": "PDELibNextR59.Planar.RobinDerivative",
+      "suffix": ".olean",
+      "sha256": "4efd986fd14a278fb86d08115699f33db105e6ea512f83a8810249fb8146a700"
+    },
+    {
+      "module": "PDELibNextR59.Planar.TranslationFlux",
+      "suffix": ".olean",
+      "sha256": "d1de9c0a2e3f9762ad1017392cf45efb248fd1d7fb423d73955961218e4c7970"
+    },
+    {
+      "module": "PDELibNextR59.Planar.TranslationPDE",
+      "suffix": ".olean",
+      "sha256": "fa53bcc1ec3b091a726daaefbceb88652c8a20ae86a263d6b59913be362e429f"
+    },
+    {
+      "module": "PDELibNextR6.Bubble.AngularBounds",
+      "suffix": ".olean",
+      "sha256": "4e869fa2190b37b75ef172b27c90126f7b5bcc2e77497ff53edaae705c310d58"
+    },
+    {
+      "module": "PDELibNextR6.Bubble.AngularGreen",
+      "suffix": ".olean",
+      "sha256": "0e857f21047e490d58a4d945e1a9d5dff7eb221882450793c911071efeb1d125"
+    },
+    {
+      "module": "PDELibNextR6.Bubble.TranslationModes",
+      "suffix": ".olean",
+      "sha256": "11c3cbe082db7c9f201aaad5d1d9d2b4b5c435d61ecf9448218c6bf18f54b9ca"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.Dipole",
+      "suffix": ".olean",
+      "sha256": "1fb69e7f584e6b313b5bb46881f3d75a236ae796f90d4ae6d49cfd27baaf7cfd"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.DipoleGeometry",
+      "suffix": ".olean",
+      "sha256": "375240fe8c6bdbfdba01305222d67237a38db400b2683600fc078c4ec318ca65"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.MovingProjection",
+      "suffix": ".olean",
+      "sha256": "81093b3072a814c2f052f750bf83e2dd703a623d1aa960db8a8e42f34ef117dc"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.PhysicalSourceNorm",
+      "suffix": ".olean",
+      "sha256": "cbbbfcdd3784a4ddc86f002fa2f398a7d149c98717854cd917070421e9d30235"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.ProjectedDipole",
+      "suffix": ".olean",
+      "sha256": "66f8c885ec2f1fcde0fba1c787e000488ff120938019361aa9f509fecc6416ed"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.ProjectionEquation",
+      "suffix": ".olean",
+      "sha256": "4b0008e57f1947e67317c7f67dc8b74934a2f1e0f8186fb56bba5a4bcaac6a4b"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.ProjectionExamples",
+      "suffix": ".olean",
+      "sha256": "96b49820070809a285c1c3e22047dbcd4f29a88ddf3fbab2bd4bbd832b5cef9d"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.ProjectionResidual",
+      "suffix": ".olean",
+      "sha256": "af4d89e700793be2b09316f05b20d000c9153b5631e9c3b7a84037554cc5a1c7"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.ProjectionResidualBounds",
+      "suffix": ".olean",
+      "sha256": "61c14fc54fd9a51cde808603007d7ee5473605880bf25cc40058e48cbcf8aa8c"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.ProjectionResidualExamples",
+      "suffix": ".olean",
+      "sha256": "0992ac2a47311667f778be92da01ec92d4dc1568c3f20e53c8b31288fa10f210"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.ProjectionWeightedResidual",
+      "suffix": ".olean",
+      "sha256": "415062362b3f9e2c0d66ee12a4770e5880544cb7d53742f1f18f662a03dcace8"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.TranslationCutoff",
+      "suffix": ".olean",
+      "sha256": "6b739d4baae42272949c2e9238bbfc96199bcac99c1a584373e86ececdb942b3"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.TranslationGreen",
+      "suffix": ".olean",
+      "sha256": "ddb92c520b27fe33747e75130128ebd8665311f81f4bcc7c9b2c982a94972e8a"
+    },
+    {
+      "module": "PDELibNextR7.Bubble.TranslationProjection",
+      "suffix": ".olean",
+      "sha256": "80653f2a7c88d26f3008a22adf0e950052968b3b9a2f4903f2674db5797dc11c"
+    },
+    {
+      "module": "PDELibNextR7.Nonlinear.ExponentialCorrection",
+      "suffix": ".olean",
+      "sha256": "e3ff24a682d4de117b5e1091ecb963768965cacac1216b22ae3c235cd38187de"
+    },
+    {
+      "module": "PDELibNextR7.Nonlinear.ExponentialRemainder",
+      "suffix": ".olean",
+      "sha256": "47927fbc6f06bb72fd966fc22d373ba8d6fc7b200adb06ebb4c7231dcab8b371"
+    },
+    {
+      "module": "PDELibNextR7.Reduction.DiskRobinTilt",
+      "suffix": ".olean",
+      "sha256": "3f2def0cfb3d32bbe8042033ae464f8eda8c24b10b663f7476f0f81dab18abc1"
+    },
+    {
+      "module": "PDELibNextR7.Reduction.QuantitativeZero",
+      "suffix": ".olean",
+      "sha256": "06ae2c46d4256d08e7aeea27b3d065118979dba4e660e2471a332b418f06bc04"
+    },
+    {
+      "module": "PDELibNextR8.Bubble.FourierHalfLine",
+      "suffix": ".olean",
+      "sha256": "35c79294659bb32be2eae4654e6bba8dc01f11c1a8565c2dce62c0b47d179f78"
+    },
+    {
+      "module": "PDELibNextR8.Bubble.FourierSource",
+      "suffix": ".olean",
+      "sha256": "4d948fe0102f00576f3088fd122044dacaa8371f12f8e9c5e73f2d6af20bd277"
+    },
+    {
+      "module": "PDELibNextR8.Bubble.HarmonicCenter",
+      "suffix": ".olean",
+      "sha256": "11a956cc7015a1a9763ad7b04240f70aacc03f1101b95281506995ee413ab9c8"
+    },
+    {
+      "module": "PDELibNextR8.Bubble.HarmonicLift",
+      "suffix": ".olean",
+      "sha256": "22b5be2d4c4f560753e624711586de3e1ad126e5221b01b8db98b7f5907cf8ae"
+    },
+    {
+      "module": "PDELibNextR8.Bubble.LocalFourierSource",
+      "suffix": ".olean",
+      "sha256": "2dcec737dd9bcdb360995bb2e000ffc45076be8413bfa7d4eca35b48f400e9ec"
+    },
+    {
+      "module": "PDELibNextR8.Bubble.TranslationHalfLine",
+      "suffix": ".olean",
+      "sha256": "37c24e3e218fd79bd2c06308804984c7b65d1230f11e464e481965ab1c35c345"
+    },
+    {
+      "module": "PDELibNextR8.Bubble.TranslationHalfLineUniqueness",
+      "suffix": ".olean",
+      "sha256": "1c42f3c0dfbf5ef9da87712d678524bc35d03856a9d9d72ba29d0980a735d6f9"
+    },
+    {
+      "module": "PDELibNextR8.Bubble.WeightedSource",
+      "suffix": ".olean",
+      "sha256": "3a518b6de8323539fcf3f3a339aeeaac84daa698d9528aaab4e54caa54dd3117"
+    },
+    {
+      "module": "PDELibNextR9.Bubble.HarmonicCenterC1",
+      "suffix": ".olean",
+      "sha256": "2b34e30da22d062a86cb2231fb82691ff5215454736fd8b8bd37d3fbe940ef85"
+    },
+    {
+      "module": "PDELibNextR9.Bubble.HighModeBounds",
+      "suffix": ".olean",
+      "sha256": "769a13d52b2f93106e8a2b9334d75f763ba51e5d26ec46d1e04e8d20bfc884f7"
+    },
+    {
+      "module": "PDELibNextR9.Bubble.HighModeSeries",
+      "suffix": ".olean",
+      "sha256": "d361d1e9b6ef5c49e25b4cbb814457160a2db3c1f487c25f0656e338bfd6fb2d"
+    },
+    {
+      "module": "PDELibNextR9.Bubble.LocalHighMode",
+      "suffix": ".olean",
+      "sha256": "b3810f0754ec81466856d6b7a7ab59bf8db83b37696ebbc655ee250744c78670"
+    },
+    {
+      "module": "PDELibNextR9.Bubble.OrthogonalInverse",
+      "suffix": ".olean",
+      "sha256": "796a8ce9b9f8e07c0df4b55b5f076aa607f870945eeb91b25eebacfdad2828fa"
+    },
+    {
+      "module": "PDELibNextR9.Bubble.OrthogonalKernel",
+      "suffix": ".olean",
+      "sha256": "9f08f7b032929c961a1a98f5b3647fe9ea7f83bb545c6002f31a1746aa6a318a"
+    },
+    {
+      "module": "PlanarPowerStress",
+      "suffix": ".olean",
+      "sha256": "6e43ca2c99b36d710f67a54d06cc09f300669eb1ac6d4daed2d74ffceeeffdaf"
+    },
+    {
+      "module": "Prop28SourceLocalization",
+      "suffix": ".olean",
+      "sha256": "a897b692145b4d27a311b3399f04e71d4144e27993e387d6778caf482c17e64d"
+    }
+  ]
+}
