@@ -1,0 +1,17 @@
+module
+public import PDELibNextR2
+public import PDELibViscosity
+public import PDELibNextR3.Operators.SpectralEnergy
+public import PDELibNextR3.Operators.SpectralScaleEquiv
+public import PDELibNextR3.Elliptic.DirichletEnergyDomain
+public import PDELibNextR3.Examples.SpectralPowersApplications
+public import PDELibNextR3.Perturbation.SpectralFirstVariation
+public import PDELibNextR3.Perturbation.SimpleSpectralProjection
+public import PDELibNextR3.Elliptic.BallInversion
+public import PDELibNextR3.Variational.BrezisNirenbergGeometry
+public import PDELibNextR3.Elliptic.GreenHarmonicLift
+public import PDELibNextR3.Elliptic.DirichletGreenPole
+public import PDELibNextR3.Elliptic.BallGreenBoundary
+public import PDELibNextR3.Elliptic.BallGreenKernel
+public import PDELibNextR3.Elliptic.BallGreenRegularPart
+public import PDELibNextR3.Elliptic.EuclideanGreenPole

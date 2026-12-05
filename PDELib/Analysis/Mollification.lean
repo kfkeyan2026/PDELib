@@ -1,0 +1,14 @@
+module
+
+public import PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Approximation
+public import PDELib.External.DifferentialGeometry.Analysis.Integration.Convolution.Derivatives
+
+/-! Normalized mollification, convergence and differentiation of convolutions. -/
+public section
+namespace PDELib.Analysis.Mollification
+export ContDiffBump (tendstoUniformly_normed_convolution)
+export MeasureTheory (tendstoLocallyUniformly_convolution_right fderiv_convolution_left_apply
+  fderiv_convolution_right_apply fderiv_fderiv_convolution_left_apply)
+export PDELib.External.DifferentialGeometry.Analysis
+  (tendstoLocallyUniformly_convolution_rescale tendsto_fderiv_fderiv_convolution_rescale_of_isLittleO)
+end PDELib.Analysis.Mollification

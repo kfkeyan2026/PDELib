@@ -1,0 +1,14 @@
+import PDELibNextR28.Bubble.BubbleMomentDomain
+import PDELibNextR28.Bubble.BubbleMomentFunctional
+import PDELibNextR28.Bubble.BubbleMomentJacobi
+import PDELibNextR28.Bubble.BubbleMomentModes
+import PDELibNextR28.Bubble.BubbleMomentOperatorParameters
+import PDELibNextR28.Bubble.BubbleMomentParameterIntegral
+import PDELibNextR28.Bubble.BubbleMomentParameters
+import PDELibNextR28.Bubble.BubbleMomentProjection
+import PDELibNextR28.Bubble.BubblePotentialDerivative
+import PDELibNextR28.Bubble.BubblePotentialParameters
+import PDELibNextR28.Bubble.EnergyJacobi
+import PDELibNextR28.Bubble.EnergyLocal
+import PDELibNextR28.Bubble.EnergyPoisson
+import PDELibNextR28.Bubble.MomentJacobi

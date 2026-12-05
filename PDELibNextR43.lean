@@ -1,0 +1,4 @@
+import PDELibNextR43.Bubble.KernelChart
+import PDELibNextR43.Bubble.SmoothSectionContinuity
+import PDELibNextR43.Bubble.TransportJacobi
+import PDELibNextR43.Bubble.MovingComplementChart

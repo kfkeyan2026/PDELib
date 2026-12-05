@@ -1,0 +1,11 @@
+import PDELibNextR37.Bubble.ActualComplementCorrection
+import PDELibNextR37.Bubble.ClosedExponential
+import PDELibNextR37.Bubble.ClosedNonlinearPDE
+import PDELibNextR37.Bubble.ClosedNonlinearSource
+import PDELibNextR37.Bubble.ClosedProjectedData
+import PDELibNextR37.Bubble.ClosedProjectedEstimates
+import PDELibNextR37.Bubble.ComplementContraction
+import PDELibNextR37.Bubble.FullDomainGelfand
+import PDELibNextR37.Bubble.InteriorGeometry
+import PDELibNextR37.Bubble.NonlinearWeakBridge
+import PDELibNextR37.Bubble.UniformNonlinearCorrection

@@ -1,0 +1,4 @@
+import PDELibNextR42.Bubble.SourceContinuity
+import PDELibNextR42.Bubble.TangentComparison
+import PDELibNextR42.Bubble.TangentContinuity
+import PDELibNextR42.Bubble.PhysicalLoadC1

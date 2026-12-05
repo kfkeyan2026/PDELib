@@ -1,0 +1,16 @@
+import PDELibNextR24.Bubble.GelfandResidualClosure
+import PDELibNextR24.Bubble.GelfandWeakEquation
+import PDELibNextR24.Bubble.GeneralDomainContinuousBounds
+import PDELibNextR24.Bubble.GeneralDomainContinuousPoisson
+import PDELibNextR24.Bubble.GeneralDomainPoisson
+import PDELibNextR24.Bubble.GeneralDomainPoissonBounds
+import PDELibNextR24.Bubble.HarmonicDiagonal
+import PDELibNextR24.Bubble.HarmonicMixedRegularity
+import PDELibNextR24.Bubble.HarmonicSpatialDerivative
+import PDELibNextR24.Bubble.ProjectedNonlinearCorrection
+import PDELibNextR24.Bubble.ProjectedNonlinearEstimates
+import PDELibNextR24.Bubble.ProjectedNonlinearWeakCandidate
+import PDELibNextR24.Bubble.ProjectedNonlinearWeakEquation
+import PDELibNextR24.Bubble.ProjectedNonlinearWeakExistence
+import PDELibNextR24.Bubble.ProjectedNonlinearWeakWellPosed
+import PDELibNextR24.Bubble.ProjectedResidualSmallness

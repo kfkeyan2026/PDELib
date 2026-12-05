@@ -1,0 +1,6 @@
+import PDELibNextR45.Bubble.NonlinearBlock
+import PDELibNextR45.Bubble.ContinuousBranch
+import PDELibNextR45.Bubble.PhysicalCoefficients
+import PDELibNextR45.Bubble.PhysicalEquationCore
+import PDELibNextR45.Bubble.PhysicalEquation
+import PDELibNextR45.Bubble.PhysicalBranch

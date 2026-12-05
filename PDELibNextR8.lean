@@ -1,0 +1,12 @@
+import PDELibNextR8.Bubble.DipoleSmoothSource
+import PDELibNextR8.Bubble.FourierHalfLine
+import PDELibNextR8.Bubble.FourierSource
+import PDELibNextR8.Bubble.HarmonicCenter
+import PDELibNextR8.Bubble.HarmonicLift
+import PDELibNextR8.Bubble.LocalFourierSource
+import PDELibNextR8.Bubble.TranslationHalfLine
+import PDELibNextR8.Bubble.TranslationHalfLineUniqueness
+import PDELibNextR8.Bubble.TranslationSmoothBridge
+import PDELibNextR8.Bubble.WeightedCorrectionData
+import PDELibNextR8.Bubble.WeightedSource
+import PDELibNextR8.Coupled.SpatialWeight

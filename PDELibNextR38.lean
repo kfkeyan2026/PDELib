@@ -1,0 +1,8 @@
+import PDELibNextR38.Bubble.DetunedCorrection
+import PDELibNextR38.Bubble.DetunedCorrectionFamily
+import PDELibNextR38.Bubble.DetunedData
+import PDELibNextR38.Bubble.DetunedEstimates
+import PDELibNextR38.Bubble.DetunedFullDomain
+import PDELibNextR38.Bubble.DetunedFullDomainFamily
+import PDELibNextR38.Bubble.DetunedPDE
+import PDELibNextR38.Bubble.DetunedStability

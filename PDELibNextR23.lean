@@ -1,0 +1,14 @@
+import PDELibNextR23.Bubble.HarmonicCenterC2
+import PDELibNextR23.Bubble.HarmonicCenterSecond
+import PDELibNextR23.Bubble.HarmonicCenterSecondData
+import PDELibNextR23.Bubble.ProjectedCoefficient
+import PDELibNextR23.Bubble.ProjectedCoefficientNonlinear
+import PDELibNextR23.Bubble.ProjectedCoefficientStrict
+import PDELibNextR23.Bubble.ProjectedInverse
+import PDELibNextR23.Bubble.ProjectedInverseAlgebra
+import PDELibNextR23.Bubble.ProjectedWeakCandidate
+import PDELibNextR23.Bubble.ProjectedWeakData
+import PDELibNextR23.Bubble.ProjectedWeakEstimates
+import PDELibNextR23.Bubble.WeakPotentialShift
+
+/-! Private R23 import-only entry. Inherited author credits retained. -/

@@ -1,0 +1,10 @@
+import PDELibNextR39.Bubble.ContractingDerivative
+import PDELibNextR39.Bubble.DetunedDerivative
+import PDELibNextR39.Bubble.DetunedDerivativeBounds
+import PDELibNextR39.Bubble.DetunedDerivativeFamily
+import PDELibNextR39.Bubble.DetunedDerivativePDE
+import PDELibNextR39.Bubble.DetunedDerivativeTools
+import PDELibNextR39.Bubble.DetunedSourceCalculus
+import PDELibNextR39.Bubble.FullDomainDerivative
+import PDELibNextR39.Bubble.NonlinearMultiplierPairing
+import PDELibNextR39.Bubble.NonlinearReducedFamily

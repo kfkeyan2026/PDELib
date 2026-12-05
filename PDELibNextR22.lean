@@ -1,0 +1,10 @@
+import PDELibNextR22.Bubble.NonlinearWeakEquation
+import PDELibNextR22.Bubble.NonlinearWeakEstimates
+import PDELibNextR22.Bubble.NonlinearWeakExistence
+import PDELibNextR22.Bubble.NonlinearWeakIdentification
+import PDELibNextR22.Bubble.NonlinearWeakWellPosed
+import PDELibNextR22.Bubble.SmoothNonlinearWeakEquation
+import PDELibNextR22.Bubble.SmoothWeakApproximation
+import PDELibNextR22.Bubble.SmoothWeakEquation
+import PDELibNextR22.Bubble.WeakCandidate
+import PDELibNextR22.Bubble.WeakCandidateSource

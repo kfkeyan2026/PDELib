@@ -1,0 +1,205 @@
+path	line	file_license	source_notice
+PDELib/Analysis/WeakCompactness.lean	8	Apache-2.0	SPDX-License-Identifier: Apache-2.0
+PDELib/Elliptic/Boundary/CartesianH2.lean	4	Apache-2.0	Copyright (c) 2026 PDELib contributors. SPDX-License-Identifier: Apache-2.0
+PDELib/Elliptic/Boundary/WeakH2Halfspace.lean	9	Apache-2.0	SPDX-License-Identifier: Apache-2.0
+PDELib/Elliptic/MaximumPrinciple.lean	4	Apache-2.0	Source: DifferentialGeometry/Analysis/Elliptic/Euclidean/MaximumPrinciple.lean. Apache-2.0; see licenses/. -/
+PDELib/Elliptic/Schauder.lean	5	Apache-2.0	the whole-space Laplacian estimate. Apache-2.0; see licenses/. -/
+PDELib/Elliptic/TraceCoercivity.lean	9	Apache-2.0	SPDX-License-Identifier: Apache-2.0
+PDELib/External/DifferentialGeometry/External/ClassificationOfSurfaces/Moise/Brouwer.lean	7	Apache-2.0	Released under Apache 2.0 license as described in the file LICENSE.
+PDELib/External/DifferentialGeometry/Topology/FixedPoint/Brouwer.lean	7	Apache-2.0	Released under Apache 2.0 license as described in the file LICENSE.
+PDELib/External/DifferentialGeometry/Topology/FixedPoint/NoRetraction.lean	7	Apache-2.0	Released under Apache 2.0 license as described in the file LICENSE.
+PDELib/External/OpenAI/Analysis/Fourier/BochnerRiesz/FourierCompatibility.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Fourier/BochnerRiesz/MultiplierCompatibility.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Fourier/Wave/Basic.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Fourier/Wave/Compatibility.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/CompactEmbedding.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/CoordinateDecay.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/FourierDecay.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/FourierRegularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/HalfspaceCutoff.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/HalfspaceEmbedding.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/HalfspaceRegularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/HalfspaceTest.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/HalfspaceTestGeometry.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/PiEmbedding.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/Reflection/Coefficients.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/Reflection/Derivative.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/Reflection/Extension.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/Reflection/Family.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/Reflection/Map.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/Reflection/Measure.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/Reflection/Support.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/Reflection/Test.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/WeakFourier.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/Normed/Function/Sobolev/WeakIterated.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Dirichlet/Boundary/Gradient.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Dirichlet/Boundary/Normal.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Dirichlet/Derivative.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Dirichlet/L2Coefficient.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Dirichlet/LevelSet.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Dirichlet/VariationalEnergy.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Elliptic/Boundary/Flattening.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Elliptic/Boundary/SmoothInverse.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Green/BoxGreen.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Green/Cutoff.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Green/CutoffIntegral.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Green/GreenReal.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Green/JacobianSmooth.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Green/LocalExtension.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Green/RegularBoundary.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Green/TangentialFlux.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/CellL2.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/Completion.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/CoordinateLattice.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/ExtensionMap.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/LaxMilgram.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/LocalEquation.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/LocalH1.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/LocalizedEquation.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/Periodization.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/PeriodizedTests.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/Poincare.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/Tests.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/WeakGradient.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/WeakSolution.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Variational/ZeroExtension.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Chart/AE.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Chart/Coefficient.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Chart/Ellipticity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Chart/Equation.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Chart/Linear.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Chart/LocalEllipticity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Chart/Measure.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Chart/Regularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/CoefficientBounds.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/CurvedRegularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/DerivativeFamily.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/DiagonalFormula.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/GradientPullback.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/H1BoundedChart.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/H1Chart.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/H1Pullback.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/H1Translation.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/H1WeakGradient.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Halfspace/Family.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Halfspace/H2.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Halfspace/LocalH2.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Halfspace/LocalNeighborhood.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Halfspace/LocalSmooth.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Halfspace/Regularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Halfspace/Smooth.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/L2Pullback.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/LocalFamily.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/LocalProduct.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/NormalCoordinates.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/NormalDiagonal.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/NormalFlux.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/NormalFormula.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/NormalRecovery.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/NormalRegularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/NormalVector.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/OperatorEntries.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/RegularityAlgebra.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/RegularityEntries.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/RegularityVector.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/SmoothBounded.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/SmoothChart.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/SupportedRegularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/TangentialEnergy.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/TangentialH1Cutoff.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/TangentialH2.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/TangentialLocalEnergy.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/TangentialLocalH1.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/TangentialLocalH2.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/TestDensity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/TestSmoothing.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/ValueRegularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/ChartTest.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/Coordinates.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/Division.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/Mixed.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/NormalComponents.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/Pullback.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/Scalar.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/Test.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/Uniqueness.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Boundary/Weak/Vector.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/CalculusWeakDifference.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Adjoint.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/BoundaryClassical.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/BoundaryTrace.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/BoundaryTraceBox.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/BoundaryTraceEnergy.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Classical/Divergence.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Classical/Equation.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Classical/Gradient.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Coefficient.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/CoefficientExtension.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Cutoff.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/CutoffExistence.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/CutoffTest.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Derivative.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Difference.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/DifferenceBound.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/DifferentiatedEquation.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Divergence.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Energy.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/H1.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/H1CutoffDerivative.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/H1Derivative.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/H1Neighborhood.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/H1Subspace.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/H2Neighborhood.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/InteriorEstimate.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/InteriorGeometry.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/InteriorH1Derivative.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/InteriorH2.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/InteriorRegularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/L2.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Linear.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/LocalDerivative.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/LocalH2.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Localization.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Multiplier.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Pairing.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Product.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/RegularDivergence.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/RegularSource.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/Regularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/RegularityProduct.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/SmoothBounded.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/SmoothExtension.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/SmoothGradient.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/SmoothInterior.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/SmoothRegularity.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/SubspaceCompactness.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/TestEnergy.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/TestLimit.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/TestSupport.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/VectorDifference.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/Elliptic/WeakCompactness.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/SobolevWeakCompactTest.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/SobolevWeakComplexTest.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/External/OpenAI/Analysis/PDE/Weak/SobolevWeakTransport.lean	4	Apache-2.0	Adapted from OpenAI math. SPDX-License-Identifier: Apache-2.0
+PDELib/FunctionSpaces/Holder/Basic.lean	5	Apache-2.0	Apache-2.0; see licenses/DifferentialGeometry-LICENSE and NOTICE.
+PDELib/FunctionSpaces/Holder/CompleteSpace.lean	4	Apache-2.0	Source: DifferentialGeometry/Analysis/Schauder/Holder/CompleteSpace.lean. Apache-2.0; see licenses/. -/
+PDELib/FunctionSpaces/Holder/NormedSpace.lean	4	Apache-2.0	Source: DifferentialGeometry/Analysis/Schauder/Holder/NormedSpace.lean. Apache-2.0; see licenses/. -/
+PDELib/FunctionSpaces/Holder/Space.lean	5	Apache-2.0	Apache-2.0; see licenses/DifferentialGeometry-LICENSE and NOTICE.
+PDELib/FunctionSpaces/Sobolev/CompactArzelaAscoli.lean	9	Apache-2.0	Copyright 2026 The DifferentialGeometry contributors. Apache-2.0.
+PDELib/FunctionSpaces/Sobolev/CompactConvolution.lean	7	Apache-2.0	Copyright 2026 The DifferentialGeometry contributors. Apache-2.0.
+PDELib/FunctionSpaces/Sobolev/CompactCriterion.lean	9	Apache-2.0	Copyright 2026 The DifferentialGeometry contributors. Apache-2.0.
+PDELib/FunctionSpaces/Sobolev/CompactDefinitions.lean	8	Apache-2.0	commit fd2f07fba4c6c102ba626c59153ad98da8f0d442. Apache-2.0; see the retained
+PDELib/FunctionSpaces/Sobolev/CompactEmbedding.lean	7	Apache-2.0	Copyright 2026 The DifferentialGeometry contributors. Apache-2.0.
+PDELib/FunctionSpaces/Sobolev/CompactKernel.lean	7	Apache-2.0	Copyright 2026 The DifferentialGeometry contributors. Apache-2.0.
+PDELib/FunctionSpaces/Sobolev/CompactTranslation.lean	14	Apache-2.0	Copyright 2026 The DifferentialGeometry contributors. Apache-2.0.
+PDELib/FunctionSpaces/Sobolev/Definitions.lean	14	Apache-2.0	Adapted from DeGiorgi's Sobolev witness layer via LE1010. Apache-2.0; see
+PDELib/FunctionSpaces/Sobolev/Embedding.lean	12	Apache-2.0	through the LE1010 source. Apache-2.0; see licenses/DeGiorgi-LICENSE.
+PDELib/FunctionSpaces/WeakDerivative/Algebra.lean	4	Apache-2.0	Apache-2.0: see licenses/DeGiorgi-LICENSE and DifferentialGeometry-NOTICE.
+PDELib/FunctionSpaces/WeakDerivative/CoordinatePullback.lean	4	Apache-2.0	Copyright (c) 2026 PDELib contributors. SPDX-License-Identifier: Apache-2.0
+PDELib/FunctionSpaces/WeakDerivative/CoordinatePullbackAlgebra.lean	4	Apache-2.0	Copyright (c) 2026 PDELib contributors. SPDX-License-Identifier: Apache-2.0
+PDELib/FunctionSpaces/WeakDerivative/CoordinatePullbackFrame.lean	7	Apache-2.0	/- Copyright (c) 2026 PDELib contributors. SPDX-License-Identifier: Apache-2.0 -/
+PDELib/FunctionSpaces/WeakDerivative/CoordinatePullbackVector.lean	3	Apache-2.0	/- Copyright (c) 2026 PDELib contributors. SPDX-License-Identifier: Apache-2.0 -/
+PDELib/FunctionSpaces/WeakDerivative/Identity.lean	4	Apache-2.0	Apache-2.0: see licenses/DeGiorgi-LICENSE and DifferentialGeometry-NOTICE.
+PDELib/Operators/Neumann.lean	4	Apache-2.0	Derived from openai/math, Apache-2.0. See licenses/openai-math-LICENSE.
+PDELibViscosity/External/DifferentialGeometry/Analysis/Calculus/SardRegularValue.lean	7	Apache-2.0	Released under Apache 2.0 license as described in the file LICENSE.
+PDELibViscosity/External/DifferentialGeometry/External/TauCeti/Analysis/Calculus/Sard/EqualDimension.lean	7	Apache-2.0	Released under Apache 2.0 license as described in the file LICENSE.

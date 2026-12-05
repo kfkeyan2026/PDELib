@@ -1,0 +1,11 @@
+import PDELibNextR17.Bubble.ComplementSolver
+import PDELibNextR17.Bubble.DirichletComplement
+import PDELibNextR17.Bubble.DirichletNormed
+import PDELibNextR17.Bubble.DirichletSpace
+import PDELibNextR17.Bubble.FullComplement
+import PDELibNextR17.Bubble.JacobiGram
+import PDELibNextR17.Bubble.JacobiSection
+import PDELibNextR17.Bubble.MomentFunctional
+import PDELibNextR17.Bubble.MomentFunctionalBasic
+import PDELibNextR17.Bubble.SplitComplement
+import PDELibNextR17.Bubble.WeightMass

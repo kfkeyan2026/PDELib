@@ -1,0 +1,17 @@
+import PDELibNextR36.Bubble.AugmentedEstimate
+import PDELibNextR36.Bubble.AugmentedTestIdentity
+import PDELibNextR36.Bubble.DomainJacobiBridge
+import PDELibNextR36.Bubble.LogDefectL1
+import PDELibNextR36.Bubble.LogDefectL1Radial
+import PDELibNextR36.Bubble.MixedGram
+import PDELibNextR36.Bubble.MixedInverse
+import PDELibNextR36.Bubble.MixedTests
+import PDELibNextR36.Bubble.MultiplierEstimate
+import PDELibNextR36.Bubble.MultiplierPairing
+import PDELibNextR36.Bubble.SourceNorm
+import PDELibNextR36.Bubble.SourceNormDual
+import PDELibNextR36.Bubble.SourceNormSynthesis
+import PDELibNextR36.Bubble.UnaugmentedCoercivity
+import PDELibNextR36.Bubble.UnaugmentedEstimate
+import PDELibNextR36.Bubble.UniformComplementFixed
+import PDELibNextR36.Bubble.UniformComplementSolver

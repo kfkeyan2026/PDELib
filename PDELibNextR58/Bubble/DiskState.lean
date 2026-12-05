@@ -4,7 +4,7 @@ import PDELibNextR54.Bubble.ReducedRemainder
 /-!
 # Exact centred disk state and its nonempty admissible physical-load path
 
-Original private PDELib R58 proofs by OpenAI Codex /root/state_r58.
+Original private PDELib R58 proofs by OpenAI Codex (contributor state_r58).
 The original Perron projection is used without replacing the PDE or its moments.
 The actual coefficient equals the original bubble potential at the exact radial
 load, so the correction and all three multipliers vanish. The open load band is

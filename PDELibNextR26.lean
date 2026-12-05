@@ -1,0 +1,12 @@
+import PDELibNextR26.Bubble.DomainBoundaryCorrection
+import PDELibNextR26.Bubble.DomainPoissonCompact
+import PDELibNextR26.Bubble.DomainPotentialFactorization
+import PDELibNextR26.Bubble.DomainUniformExtension
+import PDELibNextR26.Bubble.GreenPoissonRepresentation
+import PDELibNextR26.Bubble.GreenRepresentation
+import PDELibNextR26.Bubble.JacobiAlternative
+import PDELibNextR26.Bubble.JacobiOperator
+import PDELibNextR26.Bubble.L1Translation
+import PDELibNextR26.Bubble.PoissonPotentialBounds
+import PDELibNextR26.Bubble.PoissonPotentialCompact
+import PDELibNextR26.Bubble.PoissonPotentialMaps

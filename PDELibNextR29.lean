@@ -1,0 +1,13 @@
+import PDELibNextR29.Bubble.CompactEnergy
+import PDELibNextR29.Bubble.CompactEnergyBubble
+import PDELibNextR29.Bubble.CoupledSmoothAugmentation
+import PDELibNextR29.Bubble.SmoothAugmentedJacobi
+import PDELibNextR29.Bubble.SmoothBubbleBasis
+import PDELibNextR29.Bubble.SmoothBubbleDomain
+import PDELibNextR29.Bubble.SmoothBubbleParameterSmooth
+import PDELibNextR29.Bubble.SmoothBubbleParameters
+import PDELibNextR29.Bubble.SmoothBubbleScaling
+import PDELibNextR29.Bubble.SmoothBubbleSource
+import PDELibNextR29.Bubble.SmoothBubbleSourceBounds
+import PDELibNextR29.Bubble.SmoothBubbleSourceCenter
+import PDELibNextR29.Bubble.SmoothBubbleSourcePoisson

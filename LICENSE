@@ -1,0 +1,40 @@
+PDELib Noncommercial Research License
+5 December 2026
+
+This licence covers original PDELib code for which the project or the
+identified rights holder grants the permissions below. Copyright remains
+with the respective rights holders. A file or identifiable portion already
+licensed under its own express terms retains those terms, including an
+Apache-2.0 grant on contributions written by PDELib contributors.
+
+1. Noncommercial research. You may copy and modify the covered code for
+   your own noncommercial research.
+
+2. Citation and acknowledgement. When you use or modify this code in
+   research, identify PDELib and the version used. Cite BOTH papers below
+   and acknowledge their authors in the resulting publication, software
+   documentation or repository, as applicable.
+
+   Qing Guo (2026). Existence, relative Morse index and the number of
+   positive multi-peak solutions to subcritical Hamiltonian systems.
+   arXiv:2611.14899. https://arxiv.org/abs/2611.14899
+
+   Qing Guo and Yixing Pu (2026). Concentration of positive solutions to
+   the planar Lane–Emden system with two large exponents.
+   arXiv:2612.03324. https://arxiv.org/abs/2612.03324
+
+3. Redistribution. Obtain separate permission from the relevant rights
+   holder before redistributing the covered code or a modified version.
+   Commercial use also requires separate permission. Publication by the
+   project on GitHub is authorized by the project owner.
+
+4. Third-party material. Each third-party component and any portion
+   derived from it remains subject to its own applicable licence.
+   This project's noncommercial, citation and redistribution conditions
+   do not limit rights granted under an upstream licence. Retain each
+   applicable copyright notice, licence, attribution, change notice and
+   NOTICE file as required by that licence. The source inventory and the
+   third-party notices identify the relevant upstream projects and terms.
+
+   Source inventory: inventory/sources.tsv
+   Upstream notices: THIRD_PARTY_NOTICES.md and licenses/

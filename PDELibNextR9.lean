@@ -1,0 +1,9 @@
+import PDELibNextR9.Bubble.HarmonicCenterC1
+import PDELibNextR9.Bubble.HighModeBounds
+import PDELibNextR9.Bubble.HighModeSeries
+import PDELibNextR9.Bubble.LocalHighMode
+import PDELibNextR9.Bubble.OrthogonalInverse
+import PDELibNextR9.Bubble.OrthogonalKernel
+import PDELibNextR9.Coupled.CoupledDirichlet
+import PDELibNextR9.Coupled.IntervalGreen
+import PDELibNextR9.Coupled.WeightedDirichlet

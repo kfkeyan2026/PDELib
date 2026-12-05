@@ -1,0 +1,16 @@
+import PDELibNextR13.Bubble.AngularChart
+import PDELibNextR13.Bubble.AngularGlobal
+import PDELibNextR13.Bubble.AngularPhysical
+import PDELibNextR13.Bubble.AngularWeak
+import PDELibNextR13.Bubble.PolarArea
+import PDELibNextR13.Bubble.PolarDifferential
+import PDELibNextR13.Bubble.PolarSupport
+import PDELibNextR13.Bubble.ProjectionScale
+import PDELibNextR13.Bubble.ProjectionScaleC1
+import PDELibNextR13.Bubble.ProjectionScaleDerivative
+import PDELibNextR13.Bubble.ScaleCartesian
+import PDELibNextR13.Bubble.ScaleDomain
+import PDELibNextR13.Bubble.ScaleGrowth
+import PDELibNextR13.Bubble.ScaleOrthogonal
+import PDELibNextR13.Bubble.ScaleResolvent
+import PDELibNextR13.Bubble.ScaleUniform

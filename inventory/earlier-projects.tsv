@@ -1,0 +1,15 @@
+path	earlier_project	source_project
+PDELib/Analysis/DenseStrongLimit.lean	LE1010	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Elliptic/Regularity/HsL2.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Elliptic/Regularity/MassiveInverse.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Elliptic/Regularity/SobolevGain.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Elliptic/Regularity/WeakDerivatives.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Operators/CompactConvergence.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Operators/Fredholm.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Operators/InverseSelfAdjoint.lean	LE1010	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Operators/PositiveResolvent.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Operators/Schur.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Perturbation/FixedPointContinuity.lean	MultiPeak	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Perturbation/NonlinearContraction.lean	Planar1011	https://github.com/kfkeyan2026/planar-lane-emden-lean
+PDELib/Variational/ClosedForm.lean	LE1010	https://github.com/kfkeyan2026/LE-multipeaks-Lean
+PDELib/Variational/EnergySpace.lean	LE1010	https://github.com/kfkeyan2026/LE-multipeaks-Lean

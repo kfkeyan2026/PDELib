@@ -1,0 +1,15 @@
+import PDELibNextR20.Bubble.AugmentedSourceFourier
+import PDELibNextR20.Bubble.AugmentedSourceFourierTrig
+import PDELibNextR20.Bubble.ContinuousDiskExtension
+import PDELibNextR20.Bubble.LocalAugmentedUniqueness
+import PDELibNextR20.Bubble.LocalDiskCompleteness
+import PDELibNextR20.Bubble.LocalDiskUniqueness
+import PDELibNextR20.Bubble.LocalFourierCalculus
+import PDELibNextR20.Bubble.LocalFourierExtension
+import PDELibNextR20.Bubble.LocalPhysicalMoments
+import PDELibNextR20.Bubble.ModalInterior
+import PDELibNextR20.Bubble.ModalInteriorHigh
+import PDELibNextR20.Bubble.ModalInteriorScale
+import PDELibNextR20.Bubble.ModalInteriorTranslation
+import PDELibNextR20.Bubble.PhysicalMomentBase
+import PDELibNextR20.Bubble.PhysicalMomentTransport

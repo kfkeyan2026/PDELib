@@ -1,0 +1,193 @@
+name = "PDELibNextR58"
+version = "0.7.0"
+defaultTargets = ["PDELibNextR58"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "1d2d28f3e26701df896ceae6d5f96e5fb8be4519"
+
+[[lean_lib]]
+name = "PDELib"
+
+[[lean_lib]]
+name = "PDELibNext"
+
+[[lean_lib]]
+name = "PDELibNextR2"
+
+[[lean_lib]]
+name = "PDELibViscosity"
+
+[[lean_lib]]
+name = "PDELibNextR3"
+
+[[lean_lib]]
+name = "PDELibNextR4"
+
+[[lean_lib]]
+name = "PDELibBubble"
+
+[[lean_lib]]
+name = "PDELibNextR6"
+
+[[lean_lib]]
+name = "PDELibNextR7"
+
+[[lean_lib]]
+name = "PDELibNextR8"
+
+[[lean_lib]]
+name = "PDELibNextR9"
+
+[[lean_lib]]
+name = "PDELibNextR10"
+
+[[lean_lib]]
+name = "PDELibNextR11"
+
+[[lean_lib]]
+name = "PDELibNextR12"
+
+[[lean_lib]]
+name = "PDELibNextR13"
+
+[[lean_lib]]
+name = "PDELibNextR14"
+
+[[lean_lib]]
+name = "PDELibNextR15"
+
+[[lean_lib]]
+name = "PDELibNextR16"
+
+[[lean_lib]]
+name = "PDELibNextR17"
+
+[[lean_lib]]
+name = "PDELibNextR18"
+
+[[lean_lib]]
+name = "PDELibNextR19"
+
+[[lean_lib]]
+name = "PDELibNextR20"
+
+[[lean_lib]]
+name = "PDELibNextR21"
+
+[[lean_lib]]
+name = "PDELibNextR22"
+
+[[lean_lib]]
+name = "PDELibNextR23"
+
+[[lean_lib]]
+name = "PDELibNextR24"
+
+[[lean_lib]]
+name = "PDELibNextR25"
+
+[[lean_lib]]
+name = "PDELibNextR26"
+
+[[lean_lib]]
+name = "PDELibNextR27"
+
+[[lean_lib]]
+name = "PDELibNextR28"
+
+[[lean_lib]]
+name = "PDELibNextR29"
+
+[[lean_lib]]
+name = "PDELibNextR30"
+
+[[lean_lib]]
+name = "PDELibNextR31"
+
+[[lean_lib]]
+name = "PDELibNextR32"
+
+[[lean_lib]]
+name = "PDELibNextR33"
+
+[[lean_lib]]
+name = "PDELibNextR34"
+
+[[lean_lib]]
+name = "PDELibNextR39"
+
+[[lean_lib]]
+name = "PDELibNextR35"
+
+[[lean_lib]]
+name = "PDELibNextR36"
+
+[[lean_lib]]
+name = "PDELibNextR37"
+
+[[lean_lib]]
+name = "PDELibNextR38"
+
+[[lean_lib]]
+name = "PDELibNextR40R"
+
+[[lean_lib]]
+name = "PDELibNextR41"
+
+[[lean_lib]]
+name = "PDELibNextR42"
+
+[[lean_lib]]
+name = "PDELibNextR43"
+
+[[lean_lib]]
+name = "PDELibNextR44"
+
+[[lean_lib]]
+name = "PDELibNextR45"
+
+[[lean_lib]]
+name = "PDELibNextR46"
+
+[[lean_lib]]
+name = "PDELibNextR47"
+
+[[lean_lib]]
+name = "PDELibNextR48"
+
+[[lean_lib]]
+name = "PDELibNextR49"
+
+[[lean_lib]]
+name = "PDELibNextR50"
+
+[[lean_lib]]
+name = "PDELibNextR51"
+
+[[lean_lib]]
+name = "PDELibNextR52"
+
+[[lean_lib]]
+name = "PDELibNextR53"
+
+[[lean_lib]]
+name = "PDELibNextR54"
+
+[[lean_lib]]
+name = "PDELibNextR55"
+
+[[lean_lib]]
+name = "PDELibNextR56"
+
+[[lean_lib]]
+name = "PDELibNextR57"
+
+[[lean_lib]]
+name = "PDELibNextR58"

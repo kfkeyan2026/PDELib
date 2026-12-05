@@ -1,16 +1,22 @@
-# PDELib R58 source publication statement
+# PDELib source publication statement
 
-English · [简体中文](PUBLICATION.md)
+English · [简体中文](PUBLICATION.md) · [Project overview](README.en.md)
 
-PDELib provides Lean infrastructure for perturbation methods and nonlinear elliptic analysis. The project owner has authorized publication of the project's own R58 Lean source code in `kfkeyan2026/PDELib`. Some project-authored files retain the labels “private research” or “no external release” from the research phase. This statement records the owner's authorization for this edition.
+The project owner has authorized publication of the project's own Lean sources on `kfkeyan2026/PDELib` and inclusion of third-party code whose redistribution terms have been checked file by file. Within its stated scope, the root LICENSE permits copying and modification of original material for one’s own noncommercial research. Redistribution and commercial use require separate permission. Express licenses on individual files or identifiable portions remain in force, including Apache-2.0 grants by PDELib contributors. Some original source headers record the project's earlier private research phase. The present distribution follows this statement and the project license. Third-party code and adaptations retain the applicable upstream licenses, copyright notices and NOTICE files. [Project license](LICENSE) · [Third-party terms and credits](THIRD_PARTY_NOTICES.md) · [File-level provenance, public source hashes and licenses](inventory/sources.tsv)
 
-For 14 files originating in the earlier LE1010, Planar1011 and MultiPeak paper projects, the project owner has confirmed ownership of the publication rights or authorization from all rights holders and approved publication in this repository. That confirmation covers those project files. Code adapted directly from other projects remains subject to its upstream licence and attribution requirements.
+The public distribution contains 1,352 production Lean files, using the cumulative R58 archive as its baseline. For 14 files drawn from the earlier LE1010, Planar1011 and MultiPeak paper projects, the project owner confirmed ownership of the publication rights or authorization from all rights holders. This edition supplies upstream references for 52 direct HolomorphicAnosov ports and three private ports from the Alpöge–Buckmaster Navier–Stokes work. Nine further historical files await confirmation of authorship or distribution rights. [Earlier project sources](inventory/earlier-projects.tsv) · [Upstream references for the 55 omitted ports](inventory/upstream-references.tsv)
 
-The historical archive contains 52 direct ports from HolomorphicAnosov and three private ports from Alpöge and Buckmaster's Navier–Stokes project. This edition cites their sources and omits the ported code. Material with unresolved authorship or distribution rights remains outside the public edition.
+## Research origins and citation
 
-**If you reuse PDELib Lean code, please cite both papers, acknowledge their authors and identify the version as PDELib R58.**
+When reusing project-owned PDELib Lean code, please cite both papers below, acknowledge their authors and state the version you used. Their work motivated the research questions and the design of this library for perturbation methods and nonlinear elliptic analysis.
 
-- Qing Guo, *Existence, relative Morse index and the number of positive multi-peak solutions to subcritical Hamiltonian systems*, 2026. [arXiv:2611.14899](https://arxiv.org/abs/2611.14899)
-- Qing Guo and Yixing Pu, *Concentration of positive solutions to the planar Lane–Emden system with two large exponents*, 2026. [arXiv:2612.03324](https://arxiv.org/abs/2612.03324)
+1. Qing Guo, *Existence, relative Morse index and the number of positive multi-peak solutions to subcritical Hamiltonian systems*, 2026. [arXiv:2611.14899](https://arxiv.org/abs/2611.14899)
+2. Qing Guo and Yixing Pu, *Concentration of positive solutions to the planar Lane–Emden system with two large exponents*, 2026. [arXiv:2612.03324](https://arxiv.org/abs/2612.03324)
 
-[English certificate (PDF)](docs/PDELib-R58-Certificate.en.pdf) · [Certificate text and third-party acknowledgements](docs/PDELib-R58-Certificate.en.md) · [BibTeX for both papers](references.bib)
+A suggested acknowledgement is “We used the Lean infrastructure of PDELib R58 and acknowledge the research of Qing Guo (arXiv:2611.14899) and of Qing Guo and Yixing Pu (arXiv:2612.03324).” Please also list both papers in your bibliography. [BibTeX](references.bib)
+
+## Certificates and verification scope
+
+[Project-wide publication certificate (English PDF)](docs/PDELib-Publication-Certificate.en.pdf) · [全库公开证书（中文版 PDF）](docs/PDELib-Publication-Certificate.zh-CN.pdf)
+
+The certificates document the scope of this production source edition, its research origins and the contributions of upstream authors. The [build guide](BUILD.en.md) distinguishes verification of the archived fixed-center disk benchmark from a clean build of the public configuration. [English certificate text](docs/PDELib-Publication-Certificate.en.md) · [中文证书文本](docs/PDELib-Publication-Certificate.zh-CN.md)
