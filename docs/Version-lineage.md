@@ -1,8 +1,8 @@
 # R56 to R59 · R56 至 R59 的版本关系
 
-The complete historical R58 archive retained every file of the historical R56 source archive at the same path and with the same contents. The R58 public edition selected 1,352 production Lean files from that cumulative library. Of these, 1,343 paths were already present in R56. R57 added response analysis and its entry point; R58 added four disk-branch modules and its entry point. Its default import reached 468 local modules.
+The complete historical R58 archive retained every file of the historical R56 source archive at the same path and with the same contents. The R58 public edition selected 1,352 production Lean files from that cumulative library. Its default import reached 468 local modules.
 
-完整历史 R58 归档保留了历史 R56 源码包的全部路径和原始文件内容。R58 公开版从累积库筛选出 1,352 个生产 Lean 文件，其中 1,343 个路径在 R56 已存在。R57 增加响应分析及入口；R58 增加四个圆盘分支模块及入口。其默认导入涉及 468 个本地模块。
+完整历史 R58 归档保留了历史 R56 源码包的全部路径和原始文件内容。R58 公开版从累积库筛选出 1,352 个生产 Lean 文件，默认导入涉及 468 个本地模块。
 
 R59 preserves all 1,352 public R58 Lean files byte-for-byte. It adds 48 source modules from the verified R59 archive, also without changing their bytes, and a new `PDELibNextR59.Public` import-only entry. The 48 comprise 24 production modules, six restored December research modules, one full umbrella, 14 clients, two axiom-check entries and one independent-client module. Build and publication documents are revised for the new public selection.
 
@@ -12,7 +12,7 @@ R59 按原字节保留公开 R58 的全部 1,352 个 Lean 文件，按原字节�
 | --- | ---: | --- |
 | R56 paths retained in public R58 / 公开 R58 延续的 R56 路径 | 1,343 | [PDELibNextR56](../PDELibNextR56.lean) |
 | R57 response / 响应分析 | 4 | [PDELibNextR57](../PDELibNextR57.lean) |
-| R58 disk branch / 圆盘分支 | 5 | [PDELibNextR58](../PDELibNextR58.lean) |
+| R58 disk branch (four modules and their entry) / 圆盘分支（四个模块及其入口） | 5 | [PDELibNextR58](../PDELibNextR58.lean) |
 | R59 verified mathematics and checks / 已核验数学与检查 | 48 | [Complete historical entry / 完整历史入口](../PDELibNextR59.lean) |
 | R59 public import selection / 公开导入选择 | 1 | [Public entry / 公开入口](../PDELibNextR59/Public.lean) |
 

@@ -1,6 +1,6 @@
 # PDELib R59
 
-简体中文 · [English](README.en.md) · [R59 更新记录](docs/CHANGELOG-R59.zh-CN.md) · [R56 → R59 版本沿革](docs/Version-lineage.md)
+简体中文 · [English](README.en.md) · [L1–L6 设施与基准](#r59-分层设施与基准) · [R59 更新记录](docs/CHANGELOG-R59.zh-CN.md) · [R56 → R59 版本沿革](docs/Version-lineage.md)
 
 PDELib 是面向扰动方法与非线性椭圆方程的 Lean 4 基础设施库。R59 在已公开 R58 的 1,352 个生产 Lean 文件之上，加入 48 个具有编译和独立内核记录的 R59 源模块，以及一个面向公开依赖的汇总入口，共 1,401 个 Lean 文件。48 个模块包括 24 个数学实现、6 个恢复并核验的研究模块、1 个原汇总入口和 17 个应用或检查模块。R58 的公开 Lean 文件保持原字节；本版更新说明、构建配置、来源清单和核验证据。
 
@@ -19,6 +19,54 @@ PDELib 是面向扰动方法与非线性椭圆方程的 Lean 4 基础设施库�
 | 双分量集中态 | [同步集中分支与双解对](PDELibNextR59/Coupled/DiskBranch.lean)、[两行源质量](PDELibNextR59/Measure/CoupledMass.lean)、[横向比较估计](PDELibNextR59/Coupled/TransverseBarrier.lean) | 单位圆盘的双向耦合指数系统已有实际同步集中解；不同中心的非同步分支、次线性和强不定结构仍须分别证明。 |
 | 命题 2.8 的证明构件 | [原子幂源](research/atomic/AtomicPowerSource.lean)、[圆盘能量通量](research/flux/DiskEnergyFlux.lean)、[质量关系](PDELibNextR59/Planar/PohozaevMass.lean)、[位置平衡](PDELibNextR59/Planar/RobinDerivative.lean) | 12 月 2 日增量现已编译并通过内核核验。完整论文仍须从原解列证明共同子列的 Green 极限、能量与边界迹输入，并识别同一组真实质量。 |
 | 三个端到端基准的扩展 | [三维三次弱解的零迹伸缩](PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean)、[空间变势的全阶展开](PDELibNextR59/Benchmark/SpatialResolvent.lean)、[非仿射加权区间谱](PDELibNextR59/Benchmark/WeightedInterval.lean) | 新模型扩展旧基准，不替代 R58 已有的更广指数或反应范围。前两项的公开构建仍受缺失历史依赖影响。 |
+
+## R59 分层设施与基准
+
+L1–L5 列出第 4 节的 38 项设施，L6 列出用这些设施检验的 3 个端到端基准。链接固定到 R59 发布时的文件。† 表示该文件的构建依赖中有未公开的源码。[逐项验收范围](docsR59/SECTION4-R59.tsv) · [缺少依赖的模块](inventory/optional-modules.txt)
+
+| 层级 | 设施或基准 | 示例结果 | R59 GitHub 链接 |
+| --- | --- | --- | --- |
+| L1 | 磨光核 | 用单位质量的光滑核逼近分布。 | [DistributionMollification](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/FunctionSpaces/DistributionMollification.lean#L97)† |
+| L1 | 分布 | 通过测试函数刻画分布导数，并研究源项的原子极限。 | [Distributions](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Analysis/Distributions.lean#L19) · [AtomicPowerSource](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/research/atomic/AtomicPowerSource.lean) |
+| L1 | 弱导数 | 一维弱导数给出绝对连续代表和端点差公式。 | [WeakApplications](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNext/PrivateNS/WeakApplications.lean#L32)† · [CubicEnergyTests](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/CubicEnergyTests.lean)† |
+| L1 | 截断函数 | 在坐标球上构造支集和梯度受控的光滑截断函数。 | [BallCutoff](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Elliptic/BallCutoff.lean#L29) |
+| L1 | Hölder 空间 | 有界 Hölder 空间及其高阶版本的完备性。 | [CompleteSpace](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/FunctionSpaces/Holder/CompleteSpace.lean) |
+| L2 | Sobolev 空间基础 | 由一阶 Sobolev 函数及其弱偏导的 Lᵖ 条件推出局部可积性。 | [Basic](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/FunctionSpaces/Sobolev/Basic.lean)† · [CubicZeroTraceDilation](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean)† |
+| L2 | Sobolev 嵌入 | 用函数及梯度的紧支光滑逼近得到整空间 Sobolev 不等式。 | [Embedding](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/FunctionSpaces/Sobolev/Embedding.lean) |
+| L2 | Sobolev 插值 | 欧氏开集上零边值函数的一阶 Gagliardo–Nirenberg 插值。 | [GagliardoNirenberg](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/FunctionSpaces/Sobolev/GagliardoNirenberg.lean)† |
+| L2 | 分数阶 Sobolev 空间 | Dirichlet 尺度上的 Hˢ 空间及其与弱导数的联系。 | [FractionalDirichlet](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNext/Elliptic/FractionalDirichlet.lean#L145)† |
+| L3 | Lax–Milgram 定理 | 强制双线性型与对偶载荷确定唯一弱解，并给出范数估计。 | [DualEquation](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Variational/DualEquation.lean) · [SpatialResolvent](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/SpatialResolvent.lean)† |
+| L3 | 弱 Laplace 算子 | 在维数至少为三的有界开集上构造弱 Poisson 反算子。 | [SemilinearBarriers](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Elliptic/SemilinearBarriers.lean#L51)† · [CubicEnergyTests](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/CubicEnergyTests.lean)† |
+| L3 | Caccioppoli 局部能量估计 | 用球上的截断函数估计含源项弱方程的局部能量。 | [BallCaccioppoli](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Elliptic/BallCaccioppoli.lean) |
+| L3 | 最大值原理 | 非线性椭圆方程的 ABP 估计，以及耦合方程的分量比较。 | [FullyNonlinearABP](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR2/Elliptic/FullyNonlinearABP.lean) · [TransverseBarrier](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Coupled/TransverseBarrier.lean) |
+| L3 | 经典 Dirichlet 问题 | 在具有边界势垒的平面域上求解连续边值的 Perron 问题。 | [PerronRegular](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR4/Elliptic/PerronRegular.lean#L76) |
+| L3 | Green 函数 | 圆盘 Green 核的边界估计，以及由互易性导出的 Robin 位置条件。 | [DiskGreenBoundary](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR2/Elliptic/DiskGreenBoundary.lean#L71) · [RobinReciprocity](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Bubble/RobinReciprocity.lean) |
+| L3 | 内部正则性 | 由散度型方程的系数和源项正则性推出解的高阶局部弱导数。 | [LocalCoefficientRegularity](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR2/Elliptic/LocalCoefficientRegularity.lean)† |
+| L3 | Schauder 估计 | 在同心内球上估计变系数非散度型方程解的二阶 Hölder 范数。 | [VariableSchauder](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Elliptic/VariableSchauder.lean#L28) |
+| L3 | De Giorgi–Nash 理论 | 覆盖表记录 Armstrong–Kempe 在维数至少为三时的局部有界性、Hölder 与 Harnack 估计。 | [覆盖记录](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/docsR59/SECTION4-R59.tsv?plain=1#L19) · [上游出处](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/licenses/DeGiorgi-CITATION.cff) |
+| L3 | 弱上下解与比较 | 从分布不等式推导弱比较原理。 | [DistributionalComparison](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR2/Elliptic/DistributionalComparison.lean#L47)† |
+| L3 | 椭圆算子的谱 | Dirichlet 特征模及其在加权区间模型中的变化。 | [DirichletSpectrum](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Elliptic/DirichletSpectrum.lean)† · [WeightedInterval](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/WeightedInterval.lean) |
+| L3 | 黏性解（可选） | 在有序载荷和适当边界迹条件下比较 Poisson 黏性上下解。 | [Comparison](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibViscosity/Comparison.lean#L52)† |
+| L4 | 不动点定理 | 在实 Hilbert 空间闭凸集上，用紧像条件得到不动点。 | [ConvexFixedPoint](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Variational/ConvexFixedPoint.lean) |
+| L4 | 连续性方法 | 从局部延拓与共同的紧先验界得到连通参数集上的可解性。 | [ContinuityMethod](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Variational/ContinuityMethod.lean) |
+| L4 | 单调算子 | Browder–Minty 满射性，以及严格单调时的解唯一性。 | [ReflexiveMinty](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNext/Variational/ReflexiveMinty.lean) |
+| L4 | 变分法 | 在自反空间中，由弱下半连续性和有界次水平集得到极小元。 | [ReflexiveDirectMethod](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNext/Variational/ReflexiveDirectMethod.lean) · [CubicDilation](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/CubicDilation.lean)† |
+| L4 | Ekeland 变分原理 | 从近似极小点得到具有距离和斜率控制的变分点。 | [Ekeland](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Variational/Ekeland.lean) |
+| L4 | 山路定理 | 从山路能垒构造 Palais–Smale 序列，在紧性条件下取得临界点。 | [MountainPassCritical](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR2/Variational/MountainPassCritical.lean#L36) |
+| L4 | 集中紧性 | 在三维临界 Dirichlet 问题中，用 Sobolev 阈值控制质量损失。 | [CriticalDirichletPS](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR2/Variational/CriticalDirichletPS.lean#L33)† · [SelectedMeasure](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Measure/SelectedMeasure.lean) |
+| L4 | 上下解方法 | 对单调 Lipschitz 反应，在有序上下解间构造最小弱解。 | [SemilinearBarriers](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Elliptic/SemilinearBarriers.lean#L66)† |
+| L5 | 隐函数定理 | 解析分支模块调用隐函数定理构造局部解。定理定义所在的历史模块未公开。 | [调用示例](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Perturbation/AnalyticBranch.lean#L25)† |
+| L5 | Newton–Kantorovich 方法 | 由导数的 Lipschitz 界和球心处的逆证明 Newton 迭代二次收敛。 | [NewtonKantorovich](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Perturbation/NewtonKantorovich.lean) |
+| L5 | 解析映射 | 非奇异解析方程的局部解分支具有收敛幂级数。 | [AnalyticBranch](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Perturbation/AnalyticBranch.lean)† · [WeightedInterval](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/WeightedInterval.lean) |
+| L5 | 正则摄动展开 | 用残差检验候选多项式，并在空间变势模型中给出全阶展开。 | [RegularExpansion](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Perturbation/RegularExpansion.lean) · [SpatialResolvent](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/SpatialResolvent.lean)† |
+| L5 | Poincaré–Lindstedt 方法 | Duffing 振子的最小正周期、首项频率修正及余项界。 | [DuffingFrequency](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Examples/DuffingFrequency.lean) |
+| L5 | Kato–Rellich 扰动理论 | 孤立单特征值及其秩一谱投影对有界自伴算子扰动的解析依赖。 | [SimpleSpectralProjection](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR3/Perturbation/SimpleSpectralProjection.lean)† · [WeightedInterval](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/WeightedInterval.lean) |
+| L5 | Lyapunov–Schmidt 约化 | 把 Fredholm 方程的邻近零点化为有限维障碍方程。 | [FredholmClassification](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR2/Perturbation/FredholmClassification.lean)† · [PhysicalRobinRows](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Bubble/PhysicalRobinRows.lean) |
+| L5 | Crandall–Rabinowitz 分岔 | 在单核和横截条件下构造非平凡局部分支并分类邻近零点。 | [SimpleFredholmBranch](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR2/Perturbation/SimpleFredholmBranch.lean)† |
+| L5 | 奇异摄动 | 给出常微分方程边界层的复合误差，以及圆盘上同步集中分支的实例。 | [SingularBoundaryLayer](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELib/Examples/SingularBoundaryLayer.lean) · [DiskBranch](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Coupled/DiskBranch.lean) |
+| L6 | 基准 1 · 亚临界 Emden–Fowler 弱解 | R59 给出三维三次零迹解伸缩后的梯度能量和四次质量。 | [CubicZeroTraceDilation](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean)† |
+| L6 | 基准 2 · 小参数解与展开 | 有界开集上的空间变线性势具有全阶弱 Poisson 递推与能量余项。 | [SpatialResolvent](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/SpatialResolvent.lean)† |
+| L6 | 基准 3 · 主特征值随域和系数的解析变化 | 在非仿射变形的加权区间上，主特征值对长度和系数联合解析。 | [WeightedInterval](https://github.com/kfkeyan2026/PDELib/blob/214a698580094c824d3ae2578601f2be56f70e71/PDELibNextR59/Benchmark/WeightedInterval.lean) |
 
 ## 使用与验证
 
