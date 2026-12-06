@@ -501,6 +501,7 @@ PDELib.External.OpenAI.Analysis.PDE.Weak.Elliptic.WeakCompactness	PDELib/Externa
 PDELib.External.OpenAI.Analysis.PDE.Weak.SobolevWeakCompactTest	PDELib/External/OpenAI/Analysis/PDE/Weak/SobolevWeakCompactTest.lean
 PDELib.External.OpenAI.Analysis.PDE.Weak.SobolevWeakComplexTest	PDELib/External/OpenAI/Analysis/PDE/Weak/SobolevWeakComplexTest.lean
 PDELib.External.OpenAI.Analysis.PDE.Weak.SobolevWeakTransport	PDELib/External/OpenAI/Analysis/PDE/Weak/SobolevWeakTransport.lean
+PDELib.External.TauCeti.WeakLineDeriv	PDELib/External/TauCeti/WeakLineDeriv.lean
 PDELib.FunctionSpaces.BesselScale	PDELib/FunctionSpaces/BesselScale.lean
 PDELib.FunctionSpaces.DistributionMollification	PDELib/FunctionSpaces/DistributionMollification.lean
 PDELib.FunctionSpaces.Holder.Basic	PDELib/FunctionSpaces/Holder/Basic.lean
@@ -543,6 +544,7 @@ PDELib.FunctionSpaces.Sobolev.SubcriticalCompactness	PDELib/FunctionSpaces/Sobol
 PDELib.FunctionSpaces.Sobolev.ZeroTrace	PDELib/FunctionSpaces/Sobolev/ZeroTrace.lean
 PDELib.FunctionSpaces.Sobolev.ZeroTraceLp	PDELib/FunctionSpaces/Sobolev/ZeroTraceLp.lean
 PDELib.FunctionSpaces.WeakDerivative.Algebra	PDELib/FunctionSpaces/WeakDerivative/Algebra.lean
+PDELib.FunctionSpaces.WeakDerivative.Basic	PDELib/FunctionSpaces/WeakDerivative/Basic.lean
 PDELib.FunctionSpaces.WeakDerivative.CoordinateL2	PDELib/FunctionSpaces/WeakDerivative/CoordinateL2.lean
 PDELib.FunctionSpaces.WeakDerivative.CoordinatePiola	PDELib/FunctionSpaces/WeakDerivative/CoordinatePiola.lean
 PDELib.FunctionSpaces.WeakDerivative.CoordinatePullback	PDELib/FunctionSpaces/WeakDerivative/CoordinatePullback.lean
@@ -552,6 +554,7 @@ PDELib.FunctionSpaces.WeakDerivative.CoordinatePullbackVector	PDELib/FunctionSpa
 PDELib.FunctionSpaces.WeakDerivative.Identity	PDELib/FunctionSpaces/WeakDerivative/Identity.lean
 PDELib.FunctionSpaces.WeakDerivative.LocalOperator	PDELib/FunctionSpaces/WeakDerivative/LocalOperator.lean
 PDELib.FunctionSpaces.WeakDerivative.SecondOrderChain	PDELib/FunctionSpaces/WeakDerivative/SecondOrderChain.lean
+PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge	PDELib/FunctionSpaces/WeakDerivative/TauCetiBridge.lean
 PDELib.Operators.CompactConvergence	PDELib/Operators/CompactConvergence.lean
 PDELib.Operators.CompactEnergySpectrum	PDELib/Operators/CompactEnergySpectrum.lean
 PDELib.Operators.CompactPerturbation	PDELib/Operators/CompactPerturbation.lean

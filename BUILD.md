@@ -15,9 +15,20 @@ bash scripts/verify-r59.sh
 
 公开入口在保留 `PDELibNextR58` 的基础上，汇集 26 个 R59 数学模块（20 个新实现及 6 个恢复模块），其本地源码依赖闭包包含 503 个模块。它包含实际圆盘源质量、平移缩放后的圆盘解、同步耦合集中态、横向估计、命题 2.8 的原子源与通量构件，以及加权区间主特征值族。
 
-完整历史入口 `PDELibNextR59` 也随库保留，但它还导入受缺失历史依赖 `PDELib.FunctionSpaces.WeakDerivative.Basic` 影响的三次弱解伸缩和空间变势展开。相关证明源码公开不等于其全部依赖已分发。受影响模块共 141 个（历史 133 个，本次 8 个）；完整范围见[影响清单](inventory/optional-modules.txt)与[R59 模块状态](inventory/r59-module-status.tsv)。请按清单选择具体目标。原 R58 入口及 `scripts/verify-r58.sh` 仍可使用。
+完整历史入口 `PDELibNextR59` 还导入三次弱解伸缩与空间变势基准。原先缺少弱导数依赖的 8 个 R59 归档模块现已补齐，因此全部 48 个归档模块的本地源码依赖均已齐全，下列编译证据覆盖空间变势基准及其客户端。全库仍有 36 个模块缺少源码依赖。[影响清单](inventory/optional-modules.txt) · [R59 模块状态](inventory/r59-module-status.tsv)
 
 `research/atomic` 和 `research/flux` 由 Lake 注册为独立源根，保留 `AtomicPowerSource`、`DiskEnergyFlux` 等原模块名。客户端和公理检查也有各自的目标；无需手工改写 import。[R59 源映射](audit/r59/source-map.tsv) · [公开源码校验清单](inventory/sources.tsv)
+
+## 弱导数接入试点
+
+在仓库根目录使用 Git、elan 和 Python 3。脚本通过 Lake 构建五个试点模块，然后输出 JSON 报告。首次检出时，第一条命令获取锁定的依赖及其 Mathlib 缓存。
+
+```sh
+lake exe cache get
+python3 tools/audit_spatial_pilot.py
+```
+
+桥接定理证明，在开集上，Tau Ceti 的坐标方向弱导数等价于坐标分部积分恒等式加上函数及其导数在该开集上的局部可积性。PDELib 的原接口要求二者相对于限制测度在环境空间中局部可积，包括边界点附近，由此可推出桥接定理所需条件。弱偏导的唯一性调用移植的上游定理。原有客户端检验了圆盘上带不连续有界势的非零弱解。公理检查仅允许 `propext`、`Classical.choice` 和 `Quot.sound`。[坐标接口](PDELib/FunctionSpaces/WeakDerivative/TauCetiBridge.lean) · [上游来源与致谢](THIRD_PARTY_NOTICES.zh-CN.md) · [编译和公理记录](audit/spatial-pilot/verification.json)
 
 ## 检查一个实际 PDE 声明
 

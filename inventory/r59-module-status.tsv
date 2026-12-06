@@ -1,8 +1,8 @@
 module	role	path	status	public_entry	missing_modules
-PDELibNextR59.Benchmark.CubicDilation	production	PDELibNextR59/Benchmark/CubicDilation.lean	requires omitted sources	no	PDELib.FunctionSpaces.WeakDerivative.Basic
-PDELibNextR59.Benchmark.CubicEnergyTests	production	PDELibNextR59/Benchmark/CubicEnergyTests.lean	requires omitted sources	no	PDELib.FunctionSpaces.WeakDerivative.Basic
-PDELibNextR59.Benchmark.CubicZeroTraceDilation	production	PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean	requires omitted sources	no	PDELib.FunctionSpaces.WeakDerivative.Basic
-PDELibNextR59.Benchmark.SpatialResolvent	production	PDELibNextR59/Benchmark/SpatialResolvent.lean	requires omitted sources	no	PDELib.FunctionSpaces.WeakDerivative.Basic
+PDELibNextR59.Benchmark.CubicDilation	production	PDELibNextR59/Benchmark/CubicDilation.lean	public source closure present	no	""
+PDELibNextR59.Benchmark.CubicEnergyTests	production	PDELibNextR59/Benchmark/CubicEnergyTests.lean	public source closure present	no	""
+PDELibNextR59.Benchmark.CubicZeroTraceDilation	production	PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean	public source closure present	no	""
+PDELibNextR59.Benchmark.SpatialResolvent	production	PDELibNextR59/Benchmark/SpatialResolvent.lean	public source closure present	no	""
 PDELibNextR59.Benchmark.WeightedInterval	production	PDELibNextR59/Benchmark/WeightedInterval.lean	public source closure present	yes	
 PDELibNextR59.Bubble.RobinReciprocity	production	PDELibNextR59/Bubble/RobinReciprocity.lean	public source closure present	yes	
 PDELibNextR59.Bubble.DiskRobinSelection	production	PDELibNextR59/Bubble/DiskRobinSelection.lean	public source closure present	yes	
@@ -29,17 +29,17 @@ PDELibNextR59.Planar.RobinDerivative	production	PDELibNextR59/Planar/RobinDeriva
 PDELibNextR59.Planar.CartesianJet	production	PDELibNextR59/Planar/CartesianJet.lean	public source closure present	yes	
 Prop28SourceLocalization	restored	research/atomic/Prop28SourceLocalization.lean	public source closure present	yes	
 AtomicPowerSource	restored	research/atomic/AtomicPowerSource.lean	public source closure present	yes	
-PDELibNextR59	umbrella	PDELibNextR59.lean	requires omitted sources	no	PDELib.FunctionSpaces.WeakDerivative.Basic
+PDELibNextR59	umbrella	PDELibNextR59.lean	public source closure present	no	""
 AtomicTwoSite	client	research/atomic/AtomicTwoSite.lean	public source closure present	no	
-Benchmark.SpatialResolventClient	client	Benchmark/SpatialResolventClient.lean	requires omitted sources	no	PDELib.FunctionSpaces.WeakDerivative.Basic
+Benchmark.SpatialResolventClient	client	Benchmark/SpatialResolventClient.lean	public source closure present	no	""
 FluxClients	client	research/flux/FluxClients.lean	public source closure present	no	
 LogPoleClients	client	research/clients/LogPoleClients.lean	public source closure present	no	
 R59Checks.MeasureExample	client	R59Checks/MeasureExample.lean	public source closure present	no	
 R59Independent.SharpExamples	independent-client	R59Independent/SharpExamples.lean	public source closure present	no	
 TranslationClients	client	research/clients/TranslationClients.lean	public source closure present	no	
 VerifyAtomicPowerSource	client	research/atomic/VerifyAtomicPowerSource.lean	public source closure present	no	
-reviewR59.Benchmark.CubicDilation	client	reviewR59/Benchmark/CubicDilation.lean	requires omitted sources	no	PDELib.FunctionSpaces.WeakDerivative.Basic
-reviewR59.Benchmark.CubicZeroTraceDilation	client	reviewR59/Benchmark/CubicZeroTraceDilation.lean	requires omitted sources	no	PDELib.FunctionSpaces.WeakDerivative.Basic
+reviewR59.Benchmark.CubicDilation	client	reviewR59/Benchmark/CubicDilation.lean	public source closure present	no	""
+reviewR59.Benchmark.CubicZeroTraceDilation	client	reviewR59/Benchmark/CubicZeroTraceDilation.lean	public source closure present	no	""
 reviewR59.Benchmark.WeightedAxioms	axiom-check	reviewR59/Benchmark/WeightedAxioms.lean	public source closure present	no	
 reviewR59.Benchmark.WeightedInterval	client	reviewR59/Benchmark/WeightedInterval.lean	public source closure present	no	
 reviewR59.Bubble.DiskRobinClient	client	reviewR59/Bubble/DiskRobinClient.lean	public source closure present	no	

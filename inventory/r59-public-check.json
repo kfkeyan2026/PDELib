@@ -4,17 +4,32 @@
   "historical_source_count": 1352,
   "r59_archived_modules": 48,
   "new_public_integration_modules": 1,
-  "published_lean_files": 1401,
+  "post_release_pilot": {
+    "date": "2026-12-06",
+    "verification_record": "audit/spatial-pilot/verification.json",
+    "base_commit": "8e5004b37a4637d3201bec06c191108f4b0dc69f",
+    "added_modules": [
+      "PDELib.External.TauCeti.WeakLineDeriv",
+      "PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge",
+      "PDELib.FunctionSpaces.WeakDerivative.Basic"
+    ],
+    "entry_modules": [
+      "PDELibNextR59.Benchmark.SpatialResolvent",
+      "Benchmark.SpatialResolventClient"
+    ]
+  },
+  "published_lean_files": 1404,
   "historical_production_files": 1352,
   "r59_production_modules": 24,
   "r59_restored_modules": 6,
   "r59_clients_and_axiom_modules": 17,
   "r59_safe_production_and_restored_modules": 26,
-  "r59_missing_dependency_modules": 8,
+  "r59_production_and_restored_with_local_source_closure": 30,
+  "r59_missing_dependency_modules": 0,
   "default_entry": "PDELibNextR59.Public",
   "default_lake_target": "PDELibR59Public",
   "default_local_source_closure": 503,
-  "optional_modules": 141,
+  "optional_modules": 36,
   "reference_only_modules": 55,
   "historical_sources_byte_identical": true,
   "archived_r59_sources_byte_identical": true,

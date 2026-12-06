@@ -1,0 +1,393 @@
+[
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.Embedding",
+    "source_sha256": "e45ce4120cba5f375f83b5812a9fc6f9cdc03cb00723c416a042059a1cc66284",
+    "olean_sha256": "6b41a88a51f5cc5d3efc7c65e62d35e0a31959e6af31526cf3035ace28cf8e0f",
+    "exit_code": 0,
+    "direct_local_imports": {},
+    "olean_private_sha256": "554762256a5d7545805543c67eeb772b5268ecaa279e8c52e6f8397202693175"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.WeakDerivative.Identity",
+    "source_sha256": "5851674416305f7c352ae27cc66248bda4db26611402441969a05d6886017710",
+    "olean_sha256": "1b2abf9c8e124c3342cdee220b6c0756410c4045969465dded60883f7052cacd",
+    "exit_code": 0,
+    "direct_local_imports": {},
+    "olean_private_sha256": "3eb05d1a9e3f2eebfadb6dc172141197ed0705abf4ee70c4f62a909c167d9d73"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.WeakDerivative.Algebra",
+    "source_sha256": "9cb3bc64937c8ef8d26c27255dc5cdcf72fa1a6ebd0b1d2547c721116b274895",
+    "olean_sha256": "6ab29d5af06c11a953dd44dc3b4edea88a3164461206c540ca09dcd07ec1dce8",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.WeakDerivative.Identity": "1b2abf9c8e124c3342cdee220b6c0756410c4045969465dded60883f7052cacd"
+    },
+    "olean_private_sha256": "2bfb0266d2deb3191b7e08db39f643e495930bb436a34c3b55b25f602d8a1c23"
+  },
+  {
+    "module": "PDELib.External.TauCeti.WeakLineDeriv",
+    "source_sha256": "155eda6bbc915af2f5cf58aa60fe25d549e69bcecded43af0c57fe0363d9870a",
+    "olean_sha256": "107c6822b3f7cb1e1838abfd54fcf780c48b818bcba35d4269d22626739c9cfa",
+    "exit_code": 0,
+    "direct_local_imports": {},
+    "olean_private_sha256": "41844cba3d7e65c728cf771d30a63f91dd52698ad01e8946a95b6d2b9016e517"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge",
+    "source_sha256": "58836c856ba28129a6507bfd8ec51457dd7e07c701f3d715022d7a71e06fc9bb",
+    "olean_sha256": "f8aa2f84f836ec83d87bba605a1b00faa71a3620df86e3fea087dc06d3f3752e",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.WeakDerivative.Identity": "1b2abf9c8e124c3342cdee220b6c0756410c4045969465dded60883f7052cacd",
+      "PDELib.External.TauCeti.WeakLineDeriv": "107c6822b3f7cb1e1838abfd54fcf780c48b818bcba35d4269d22626739c9cfa"
+    },
+    "olean_private_sha256": "9824c560a87c2e6c7eeebc719a32b8efc8374b600267a0e23d7837c281384d34"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.WeakDerivative.Basic",
+    "source_sha256": "bbae6d4f958059120c0516fb4405bc96eb8f0806e652b4a2b667cc3dcc246562",
+    "olean_sha256": "8d433ba9e5b73eb5036afadb77ab7953f6c04bf019ff7e004ac590f88b49ba55",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.WeakDerivative.Algebra": "6ab29d5af06c11a953dd44dc3b4edea88a3164461206c540ca09dcd07ec1dce8",
+      "PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge": "f8aa2f84f836ec83d87bba605a1b00faa71a3620df86e3fea087dc06d3f3752e"
+    },
+    "olean_private_sha256": "8790e725293dd6c66f6760da54edcafaa7ba744b1c2184c41bf86d41708cff3d"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.Definitions",
+    "source_sha256": "d55a5e37f31706b87c55f12362a2d03e3f019d5a3406fc03205d6b9668fae992",
+    "olean_sha256": "c51efadd72656a8726481d09f9028c498db2cf69e27f493b0cab11bc972f49af",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.WeakDerivative.Basic": "8d433ba9e5b73eb5036afadb77ab7953f6c04bf019ff7e004ac590f88b49ba55"
+    },
+    "olean_private_sha256": "4b3354c2e9964f939b5bfb9b6409a3d5b1eb90fe01d5bc93aa930654790724c9"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.Basic",
+    "source_sha256": "a338ec073b4ff5008a69324969d8c6b7c4da9cf26e903e90a6cc2a3440f5d872",
+    "olean_sha256": "34cc48eb75f8f79e5049bb4c74204cb4fac86f7d93f7db2da79b1857a127a917",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.Definitions": "c51efadd72656a8726481d09f9028c498db2cf69e27f493b0cab11bc972f49af"
+    },
+    "olean_private_sha256": "ecbbe2e5f05b0ac7efe460f3d686e4800082d8b4a6ffa0576af577a685e6d449"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.Algebra",
+    "source_sha256": "d8a0d8367178a3d0e1d46f06048a2b17afc18a7b96061291f9638ef6100798c8",
+    "olean_sha256": "9ae104ea5da181d4841b70601084cd592362f553c544afdc3b1d5974919d7f3d",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.Basic": "34cc48eb75f8f79e5049bb4c74204cb4fac86f7d93f7db2da79b1857a127a917"
+    },
+    "olean_private_sha256": "4cdd5ab46e3042f14cb1912e7157b6ae852bcdf38799ddebe9958c12eb6b3758"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.Complete",
+    "source_sha256": "2cdd0102b08f56790b90843cbc9f39a5a362e4f78301196d1437693eda19015e",
+    "olean_sha256": "46d8a673229059242ec8d6b824c4511cb9d2cd6712eee858912008a04eaa6919",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.Algebra": "9ae104ea5da181d4841b70601084cd592362f553c544afdc3b1d5974919d7f3d"
+    },
+    "olean_private_sha256": "cec4209b07bc4826cccb761c9106a418e1fd6cebe52382a26f11a7638dce922f"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompleteLp",
+    "source_sha256": "e030d76ce4258b4ba6aff8b8434d995b6a532bd566c29cea98ee0c48b5d7891a",
+    "olean_sha256": "3e01611683479d190f47e3deb0f5a6d3f6595c2ffe15f33c386f97662591ee06",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.Complete": "46d8a673229059242ec8d6b824c4511cb9d2cd6712eee858912008a04eaa6919"
+    },
+    "olean_private_sha256": "96eb5fa6c3703159c4a5802093a16ac39defdb3128d05c40e15eaa29fad10121"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.Smooth",
+    "source_sha256": "c0e552979b02345d106117f68cff407e40871baeb87a30d28aa7dd9f6191ca1f",
+    "olean_sha256": "87ec0e3b3172c0e67c3ab3cbe4697ffb50022acaaff1840b78a151f4c8b62e2f",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.Algebra": "9ae104ea5da181d4841b70601084cd592362f553c544afdc3b1d5974919d7f3d"
+    },
+    "olean_private_sha256": "3585df630c698468a6c8e64bdd61c559a5a98d42c7d3df6a152bfc20ca1c596f"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompactDefinitions",
+    "source_sha256": "78381fe5da3a166b15b3fc391abec9240fe8296a1653897a4036585a73caaf41",
+    "olean_sha256": "9f77a75615c81edfb73175d072a99b659a426ec8aeb56de5bc0b9bb137b009c8",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.Smooth": "87ec0e3b3172c0e67c3ab3cbe4697ffb50022acaaff1840b78a151f4c8b62e2f"
+    },
+    "olean_private_sha256": "0121c1a3b73c13b97aa8b73b7b7bf0c7f7b0e79e9e0de0f8f6631bc8fc1bda3c"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.ZeroTrace",
+    "source_sha256": "420cc549eb4bdc4a5f0066bb30f033b0f943df75c7598aadbe8cbf0f68eba119",
+    "olean_sha256": "4e723ddbfe1efa0fd2fbeb098e87e13f544458318c12ba4e13a62158ac7d59e7",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.Complete": "46d8a673229059242ec8d6b824c4511cb9d2cd6712eee858912008a04eaa6919",
+      "PDELib.FunctionSpaces.Sobolev.CompactDefinitions": "9f77a75615c81edfb73175d072a99b659a426ec8aeb56de5bc0b9bb137b009c8"
+    },
+    "olean_private_sha256": "21aa8463df010cf62045628e323feae2301d7d55b10048030c2da2113d473d48"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.ZeroTraceLp",
+    "source_sha256": "a90797e54941603d18fdc540d0a417d84144e17dc5d760ab33535fca801b0c7c",
+    "olean_sha256": "6f55f59b919bdf303ad20e280349e933bd2d1edf6b27aa34061bfc872ea83833",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CompleteLp": "3e01611683479d190f47e3deb0f5a6d3f6595c2ffe15f33c386f97662591ee06",
+      "PDELib.FunctionSpaces.Sobolev.ZeroTrace": "4e723ddbfe1efa0fd2fbeb098e87e13f544458318c12ba4e13a62158ac7d59e7"
+    },
+    "olean_private_sha256": "b33635b0138312af743102d1fc94fdb028deb34c27793556dd4ab07ec4b9c3d0"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CriticalEmbedding",
+    "source_sha256": "313add7e13ff833584bff237c3a90fb33e9770572cd69143ced88095af2859bb",
+    "olean_sha256": "159f1c79695d5e6c61ce21a7943b8dc9e1b04eae0f7759240be5db369e5b55e3",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.Embedding": "6b41a88a51f5cc5d3efc7c65e62d35e0a31959e6af31526cf3035ace28cf8e0f",
+      "PDELib.FunctionSpaces.Sobolev.ZeroTraceLp": "6f55f59b919bdf303ad20e280349e933bd2d1edf6b27aa34061bfc872ea83833"
+    },
+    "olean_private_sha256": "91f0c8158e8e6acfe2c71526385405754ea030e897467902d40b7efd070feff8"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.DirichletGradient",
+    "source_sha256": "ec9e81b907b6b41bed32ea5d5ebe8c885894895c24ec9dd3a7a936db95bb7331",
+    "olean_sha256": "287acc17825d1c94770b5f527af7b2c69995837684734b90e62f7d353e24249c",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CriticalEmbedding": "159f1c79695d5e6c61ce21a7943b8dc9e1b04eae0f7759240be5db369e5b55e3"
+    },
+    "olean_private_sha256": "019bd3d9e3c3bc1a6a7f33eeec4aec8688040a265a3beca97f936869c35d6246"
+  },
+  {
+    "module": "PDELib.Elliptic.WeakComparison",
+    "source_sha256": "eadef5aa6d4fb8c43ebb5fb2eb2b695eaa3a52211a1b32fb3b489072f11cb46b",
+    "olean_sha256": "ed9b8523247d652071be8f5d0577084827310af4361422e98c0becb98c975ab8",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.DirichletGradient": "287acc17825d1c94770b5f527af7b2c69995837684734b90e62f7d353e24249c"
+    },
+    "olean_private_sha256": "a6fa90e4eaf0963e1099999e3df2575f513d9eb65aff3cfe83c1543d285f0f80"
+  },
+  {
+    "module": "PDELib.Variational.CompactMonotoneIteration",
+    "source_sha256": "19fe77517a2d6c7e17a84bfec97105380b7443087bba742063d5a5395b0e4a3f",
+    "olean_sha256": "81b5d510822d879fae17d3c0b187ad9574c832b69ed1556fe91ea74a73d92d04",
+    "exit_code": 0,
+    "direct_local_imports": {},
+    "olean_private_sha256": "3e93b3ce7a219a2fc67b2c7bf8de1fc41ce9d6390d65b432601ffe09bd5e9079"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompactTranslation",
+    "source_sha256": "3cb4d9867eae4e771ecc5ea7200f53035a25fd54f1d04d9038e13b3a1a40170f",
+    "olean_sha256": "8516fbb8d489581a46fe7e8b107581abb9ba004a60b570856586b09c6e6cac99",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CompactDefinitions": "9f77a75615c81edfb73175d072a99b659a426ec8aeb56de5bc0b9bb137b009c8"
+    },
+    "olean_private_sha256": "d34f07b1ee354b5f447520160f137ffc930322f20228f298c1702809f0fb85dd"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompactKernel",
+    "source_sha256": "450038b11c3a6d019e247652e0707c13e395e6c4619ddc27f20ecb3dde713bae",
+    "olean_sha256": "dd9dfae8b95e06f882e1be0e4151ffd2af62d1004c8d8f4791e44d919c939028",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CompactTranslation": "8516fbb8d489581a46fe7e8b107581abb9ba004a60b570856586b09c6e6cac99"
+    },
+    "olean_private_sha256": "576c8e2e0034fb1a548909ecb042b82db28d1d8128bbf395b2e293b90d914263"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompactConvolution",
+    "source_sha256": "6477b66becdf14b721f4477cb974b36f35f4e75188a0934e89c0d327c7f20f51",
+    "olean_sha256": "9ea9d8af17d21f8e1d62c7f3e3e6b523885422421b77cda29702ab1875f0cdfb",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CompactKernel": "dd9dfae8b95e06f882e1be0e4151ffd2af62d1004c8d8f4791e44d919c939028"
+    },
+    "olean_private_sha256": "c1f32c7f5d848423dc287df8fa81e00f39e63c9722a5c4acf8a5f48d0e7a9948"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompactArzelaAscoli",
+    "source_sha256": "6b37af7c51b669da5aeb707d3d4ee5d2cbd21e1a3b7334cde0e2af1f37fe7f2b",
+    "olean_sha256": "0a6a3b621750f3d1f1a18e4718d062a61899732362414fa85b72bca6a1cc8b03",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CompactConvolution": "9ea9d8af17d21f8e1d62c7f3e3e6b523885422421b77cda29702ab1875f0cdfb"
+    },
+    "olean_private_sha256": "1c256427486506c38a305e6e43f07645cc911045d088497fcc52781d1f19fea3"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompactCriterion",
+    "source_sha256": "090576a6d1285fee693c9464862006957fb8a060de9cf1d4400f7b8e1a3c2f38",
+    "olean_sha256": "7d5ddd035b3a2875df5945e9a39c7abe19eaeb4209cf08b41f9d3b38e1f72c85",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CompactArzelaAscoli": "0a6a3b621750f3d1f1a18e4718d062a61899732362414fa85b72bca6a1cc8b03"
+    },
+    "olean_private_sha256": "d8ac74fdbd185403c587b2a4f882d9736d91d07c7c80a7277697faa729b9fc50"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompactEmbedding",
+    "source_sha256": "c9f67a4325fb18da4ee9b60e3eb5cd3c4a13d5652d257d7b84000d24ca4173ca",
+    "olean_sha256": "3384134d42b7f33a0cd7d576f2108309cba1d120c16d05ff04425cc3ea3dc120",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CompactCriterion": "7d5ddd035b3a2875df5945e9a39c7abe19eaeb4209cf08b41f9d3b38e1f72c85"
+    },
+    "olean_private_sha256": "10a6795807c78e694621522fdb3c6d8e4aa667413701540ee36f3eca4405df82"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CompactOperator",
+    "source_sha256": "1c1b5a7600cdefcb0296779be68d1163b58ef22b789064942693d91cc870cf0d",
+    "olean_sha256": "a552d71758cee08f7cff3afa6f59c099d7f99d411055176d6efd72207684e2a1",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.ZeroTrace": "4e723ddbfe1efa0fd2fbeb098e87e13f544458318c12ba4e13a62158ac7d59e7",
+      "PDELib.FunctionSpaces.Sobolev.CompactEmbedding": "3384134d42b7f33a0cd7d576f2108309cba1d120c16d05ff04425cc3ea3dc120"
+    },
+    "olean_private_sha256": "c0eeef04a914de5e9c378224b7d88ca83b9f626cf2e6e0096e0894cdd017b41f"
+  },
+  {
+    "module": "PDELib.Elliptic.SemilinearBarriers",
+    "source_sha256": "bf4e5a0dd119f1d5d705d724a0236b5357c06e2f9e61d5a79094556d07768f55",
+    "olean_sha256": "e73290e52300aced00d62d426ecaef12d64c88d22aad20e77764c703c5acda0e",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.Elliptic.WeakComparison": "ed9b8523247d652071be8f5d0577084827310af4361422e98c0becb98c975ab8",
+      "PDELib.Variational.CompactMonotoneIteration": "81b5d510822d879fae17d3c0b187ad9574c832b69ed1556fe91ea74a73d92d04",
+      "PDELib.FunctionSpaces.Sobolev.CompactOperator": "a552d71758cee08f7cff3afa6f59c099d7f99d411055176d6efd72207684e2a1"
+    },
+    "olean_private_sha256": "9925f5d3d469e5d65f476c6a4be3f67577358c44ff2199c92eb21892eeaaf902"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.CriticalInclusion",
+    "source_sha256": "3e9b477528db70278064cb6394d34269251e3a6f5c423d21dceb2c32fffcc781",
+    "olean_sha256": "3482f898d0037c814d0f45f3f1dccb23f7a1cae09b17ccba67105ed82c8d823d",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CriticalEmbedding": "159f1c79695d5e6c61ce21a7943b8dc9e1b04eae0f7759240be5db369e5b55e3"
+    },
+    "olean_private_sha256": "3259c0680d9f8df42683e8d3327c868e4c04893edbc758724a17cd1f4c621b51"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.SubcriticalCompactness",
+    "source_sha256": "d1f1c7f3942214add00084a92f93b70df8566ba00f325dc3da6cf5aeb70444ac",
+    "olean_sha256": "86afa8c5e1087a7a14d640bd453fbaa6c52557b429bb80b7f1519852b97f9f7d",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.CompactOperator": "a552d71758cee08f7cff3afa6f59c099d7f99d411055176d6efd72207684e2a1",
+      "PDELib.FunctionSpaces.Sobolev.CriticalInclusion": "3482f898d0037c814d0f45f3f1dccb23f7a1cae09b17ccba67105ed82c8d823d"
+    },
+    "olean_private_sha256": "ed91f28dcc14d87be5137a86ba834bcb1b5bcd7cff25a4fa29421e31d705034d"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.PlanarEmbedding",
+    "source_sha256": "efdac32af8d38cfbaa48d643aaa8fb5a87205e0b30b1abe3cb46433d8da18b2e",
+    "olean_sha256": "395e8421146520d2e67dc478b294cad21ce84a28acd7cb56d83db604c2ee48c6",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.SubcriticalCompactness": "86afa8c5e1087a7a14d640bd453fbaa6c52557b429bb80b7f1519852b97f9f7d"
+    },
+    "olean_private_sha256": "9b78d92d6ce4b27b0b1620f825cb0f9cfeecd90f061183ebcf927d49ec7cd691"
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.PlanarEnergy",
+    "source_sha256": "caa75e544e55e12660a34700e92e4edd91ca58657fd429a2d252ac1db6721b95",
+    "olean_sha256": "1c17ddb27c50a5420b0329ed44c79af02ffe646a4bf26becb5da589002106a5f",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.DirichletGradient": "287acc17825d1c94770b5f527af7b2c69995837684734b90e62f7d353e24249c",
+      "PDELib.FunctionSpaces.Sobolev.PlanarEmbedding": "395e8421146520d2e67dc478b294cad21ce84a28acd7cb56d83db604c2ee48c6"
+    },
+    "olean_private_sha256": "166f8cfbfbb1945134f9aaf5aa4603842250ceee09ea3d59d4620b4a4d2f4903"
+  },
+  {
+    "module": "PDELib.Operators.Neumann",
+    "source_sha256": "aacf036f0dab029eef795747e0a0fd57e8f17319e6a100b27d6919dc9bf5bf19",
+    "olean_sha256": "39d07141e31ba33a63e2395ca0fd946bc429f58901e76004082f7dc2a000a1ec",
+    "exit_code": 0,
+    "direct_local_imports": {},
+    "olean_private_sha256": "85f9e7a0f78f9c7e0ce4dbfd251cf7dada088502ac5c532d745ad014b8228fa4"
+  },
+  {
+    "module": "PDELib.Perturbation.ResidualCertificate",
+    "source_sha256": "c146499921edf4ee506996f52baa198bb54ecb2e5d10cad2c64f964473b5a50e",
+    "olean_sha256": "c519da70d17d3e1cce9cbe88aced2d577c25aadd38e632c46ca05c79d82be5d2",
+    "exit_code": 0,
+    "direct_local_imports": {},
+    "olean_private_sha256": "6eb5603933de1d5dc751372172b8b54182fa043af6fe2e4765a6e6d9e7580f67"
+  },
+  {
+    "module": "PDELib.Perturbation.RegularExpansion",
+    "source_sha256": "10b0711e87d856841dab4f177e8fc72f513c665f7f722acd7b768c1c56dbf042",
+    "olean_sha256": "3d4df6098bd04afd0bdcbe31992d570bf4309673aa9ebc2c9e756ea503e7397d",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.Operators.Neumann": "39d07141e31ba33a63e2395ca0fd946bc429f58901e76004082f7dc2a000a1ec",
+      "PDELib.Perturbation.ResidualCertificate": "c519da70d17d3e1cce9cbe88aced2d577c25aadd38e632c46ca05c79d82be5d2"
+    },
+    "olean_private_sha256": "1bba32523ac8335a52f0626496a3c5684cb4cbdb4f7aacbc62dc2d42ce7ff7ee"
+  },
+  {
+    "module": "PDELib.Perturbation.PicardExpansion",
+    "source_sha256": "4bd7c69babc22cd2b818782994869005c2ce21e447b422b70e1ad90a4109eaf6",
+    "olean_sha256": "086e322bc3c5a8fbef38a7a6c90332180513742c4baeb4d607b8f0d8c17f64d3",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.Perturbation.RegularExpansion": "3d4df6098bd04afd0bdcbe31992d570bf4309673aa9ebc2c9e756ea503e7397d"
+    },
+    "olean_private_sha256": "bd4cc807b00db06e05af58852f797893a092eb20892e316204f08445c9110353"
+  },
+  {
+    "module": "PDELib.Examples.SmallParameterDomain",
+    "source_sha256": "4d8ad58934bd0d0149279d1eeaa26844eeb98340769d26f7f70141b9128879fc",
+    "olean_sha256": "88208ef8b990d62231d4ddb7e4b1daa0a1997db429dcd7b6146a6726ac421985",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.Elliptic.SemilinearBarriers": "e73290e52300aced00d62d426ecaef12d64c88d22aad20e77764c703c5acda0e",
+      "PDELib.FunctionSpaces.Sobolev.PlanarEnergy": "1c17ddb27c50a5420b0329ed44c79af02ffe646a4bf26becb5da589002106a5f",
+      "PDELib.Perturbation.PicardExpansion": "086e322bc3c5a8fbef38a7a6c90332180513742c4baeb4d607b8f0d8c17f64d3"
+    },
+    "olean_private_sha256": "531f1c978ff022c5e8ee66c2f5cfe990ab670400722e9d541b7a1ae36e32d203"
+  },
+  {
+    "module": "PDELibNextR59.Benchmark.SpatialResolvent",
+    "source_sha256": "0576bf18dc711519650144ed2decc1d51aa288b8d9dbc8ef4333b820d7a273f6",
+    "olean_sha256": "c12cb1845146bf36b752fb79d50af5be7ed4bf9defc47fc9ee149134427c1534",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.Perturbation.RegularExpansion": "3d4df6098bd04afd0bdcbe31992d570bf4309673aa9ebc2c9e756ea503e7397d",
+      "PDELib.Examples.SmallParameterDomain": "88208ef8b990d62231d4ddb7e4b1daa0a1997db429dcd7b6146a6726ac421985"
+    }
+  },
+  {
+    "module": "PDELib.FunctionSpaces.Sobolev.NonzeroTest",
+    "source_sha256": "c7ddbe27854f5790bf988e30a53d548d385af86351b24d29fefe47283a2e5ad3",
+    "olean_sha256": "af8fb65930923cd18b8f9560037adcbb99bcbffe601cf784f45d3789bca36793",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELib.FunctionSpaces.Sobolev.ZeroTrace": "4e723ddbfe1efa0fd2fbeb098e87e13f544458318c12ba4e13a62158ac7d59e7"
+    },
+    "olean_private_sha256": "be56954d50f3d35d7d310663d0d49009d467dfba85e0a959de4d925f63dad043"
+  },
+  {
+    "module": "Benchmark.SpatialResolventClient",
+    "source_sha256": "795157af79ec785ae1fd9f60ae5a013ae8e4e5aef0e560a1b53b214398bac490",
+    "olean_sha256": "ac3df635ad63634e4474ecf470c19e5aa08c546c6c7f5a931b88c73dac23d507",
+    "exit_code": 0,
+    "direct_local_imports": {
+      "PDELibNextR59.Benchmark.SpatialResolvent": "c12cb1845146bf36b752fb79d50af5be7ed4bf9defc47fc9ee149134427c1534",
+      "PDELib.FunctionSpaces.Sobolev.NonzeroTest": "af8fb65930923cd18b8f9560037adcbb99bcbffe601cf784f45d3789bca36793"
+    }
+  }
+]

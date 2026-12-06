@@ -1,5 +1,11 @@
 # Verify the public R59 edition
 
-Use the current [English build instructions](../BUILD.en.md) or [中文构建说明](../BUILD.md). The default public entry is `PDELibNextR59.Public`; the original full `PDELibNextR59` entry retains optional dependencies which are not distributed.
+The default public entry is `PDELibNextR59.Public`. Run the check you need from the repository root. The build guides explain how to set up the pinned dependencies. [English](../BUILD.en.md) · [中文](../BUILD.md)
 
-The private archive's incremental verifier checks a different, complete historical source inventory. It is not installed here as a public quick-start command. Historical compiler, axiom and kernel evidence is retained under [audit/r59](../audit/r59/README.md). Run `python3 tools/verify_source.py` for this edition's source hashes and public dependency closure, and `bash scripts/verify-r59.sh` for the pinned public target.
+| Check | Command |
+| --- | --- |
+| Source hashes and local import closure | `python3 tools/verify_source.py` |
+| Source integrity and compilation of the default public entry | `bash scripts/verify-r59.sh` |
+| Compile the three weak-derivative modules, the spatial-potential benchmark and its client, then audit their declarations' axioms | `python3 tools/audit_spatial_pilot.py` |
+
+The module status table records local source availability. The original R59 archive has its own compiler, axiom and kernel records. [Current module status](../inventory/r59-module-status.tsv) · [Historical evidence](../audit/r59/README.md)

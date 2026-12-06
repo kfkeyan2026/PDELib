@@ -6,6 +6,8 @@
 
 R59 公开版保留原公开 R58 的全部 1,352 个生产 Lean 文件，加入 48 个已核验的 R59 源模块，并提供单独的公开汇总入口。新增模块包括数学实现、恢复的研究构件及其客户端和检查文件，其源码字节与已核验的 R59 归档一致。新汇总入口明确列出依据公开依赖所作的选择。来自 LE1010、Planar1011 和 MultiPeak 三个早期论文工程的 14 个文件，项目方已确认拥有公开权或已获全体权利人授权。HolomorphicAnosov 的 52 个直接移植及 Alpöge–Buckmaster Navier–Stokes 的 3 个私用移植仅列出处。另有 9 个历史文件仍待核实作者或分发依据。[早期工程来源](inventory/earlier-projects.tsv) · [55 项上游出处](inventory/upstream-references.tsv)
 
+发布后的弱导数试点新增三个模块，其中一个收录了按 Apache-2.0 许可从 Tau Ceti 选用的八个声明，另两个是项目原创的接入模块。历史源码与试点增量分别记录出处。[逐文件来源](inventory/sources.tsv) · [Tau Ceti 致谢](THIRD_PARTY_NOTICES.zh-CN.md)
+
 ## 研究来源与引用
 
 复用 PDELib 自有 Lean 代码时，请务必同时引用并致谢以下两篇论文及其作者，并注明所用版本。两篇论文为本库面向扰动方法和非线性椭圆分析的研究问题及设计提供了基础。

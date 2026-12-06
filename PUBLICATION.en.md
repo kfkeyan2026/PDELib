@@ -6,6 +6,8 @@ The project owner has authorized publication of the project's own Lean sources o
 
 The R59 public distribution preserves all 1,352 production Lean files of the public R58 edition, adds the 48 verified R59 source modules, and provides a separate public entry point. The new modules include mathematical implementations, restored research components and their clients and checks. Their source bytes match the verified R59 archive. The new public umbrella records the dependency-based selection explicitly. For 14 files drawn from the earlier LE1010, Planar1011 and MultiPeak paper projects, the project owner confirmed ownership of the publication rights or authorization from all rights holders. This edition supplies upstream references for 52 direct HolomorphicAnosov ports and three private ports from the Alpöge–Buckmaster Navier–Stokes work. Nine further historical files await confirmation of authorship or distribution rights. [Earlier project sources](inventory/earlier-projects.tsv) · [Upstream references for the 55 omitted ports](inventory/upstream-references.tsv)
 
+The post-release weak-derivative pilot adds a module containing eight declarations selected from Tau Ceti under Apache-2.0 and two project-authored integration modules. The historical source bytes are recorded separately from these additions. [File provenance](inventory/sources.tsv) · [Tau Ceti attribution](THIRD_PARTY_NOTICES.md)
+
 ## Research origins and citation
 
 When reusing project-owned PDELib Lean code, please cite both papers below, acknowledge their authors and state the version you used. Their work motivated the research questions and the design of this library for perturbation methods and nonlinear elliptic analysis.

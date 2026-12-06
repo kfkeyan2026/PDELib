@@ -15,9 +15,20 @@ The public entry module is `PDELibNextR59.Public`, and the default Lake library 
 
 The public entry retains `PDELibNextR58` and imports 26 R59 mathematical modules (20 new implementations and six restored modules), whose local source closure contains 503 modules. It contains actual disk source masses, translated and rescaled disk solutions, synchronized coupled concentration, transverse estimates, the atomic-source and flux components for Proposition 2.8, and the weighted interval principal-eigenvalue family.
 
-The complete historical entry `PDELibNextR59` is also preserved. It additionally imports the cubic weak-solution dilation and spatial-potential expansion, which depend on the omitted historical module `PDELib.FunctionSpaces.WeakDerivative.Basic`. Publishing a proof file does not supply all of its dependencies. There are 141 affected modules: 133 historical and eight from this increment. See the [affected-module list](inventory/optional-modules.txt) and [R59 module status](inventory/r59-module-status.tsv) before selecting a target. The original R58 entry and `scripts/verify-r58.sh` remain available.
+The complete historical umbrella `PDELibNextR59` also imports the cubic dilation and spatial-potential benchmarks. All 48 archived R59 modules now have complete local source dependencies. Eight of those previously depended on the omitted weak-derivative module. The build evidence below covers the spatial-potential benchmark and its client. Across the repository 36 modules still require omitted sources. [Affected modules](inventory/optional-modules.txt) · [R59 module status](inventory/r59-module-status.tsv)
 
 Lake registers `research/atomic` and `research/flux` as separate source roots, retaining the original module names such as `AtomicPowerSource` and `DiskEnergyFlux`. Clients and axiom checks have separate targets. Their imports need no manual rewriting. [R59 source map](audit/r59/source-map.tsv) · [Public source hashes](inventory/sources.tsv)
+
+## Weak-derivative pilot
+
+From the repository root, use Git, elan and Python 3. The script builds the five pilot modules with Lake and prints a JSON report. On a fresh checkout, the first command obtains the locked dependencies and their Mathlib cache.
+
+```sh
+lake exe cache get
+python3 tools/audit_spatial_pilot.py
+```
+
+The coordinate bridge identifies Tau Ceti’s weak directional derivative on an open set with the coordinate integration-by-parts identity plus local integrability of the function and its derivative on that set. PDELib’s existing interface supplies those hypotheses through its stronger local-integrability requirement for the restricted measure, including at boundary points. The uniqueness proof uses the adapted upstream theorem. The existing client checks a nonzero solution on the disk for a discontinuous bounded potential. The axiom audit accepts only `propext`, `Classical.choice` and `Quot.sound`. [Coordinate bridge](PDELib/FunctionSpaces/WeakDerivative/TauCetiBridge.lean) · [Upstream source and attribution](THIRD_PARTY_NOTICES.md) · [Build and audit record](audit/spatial-pilot/verification.json)
 
 ## Inspect an actual PDE statement
 

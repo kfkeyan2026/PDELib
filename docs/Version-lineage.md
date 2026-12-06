@@ -16,9 +16,9 @@ R59 按原字节保留公开 R58 的全部 1,352 个 Lean 文件，按原字节�
 | R59 verified mathematics and checks / 已核验数学与检查 | 48 | [Complete historical entry / 完整历史入口](../PDELibNextR59.lean) |
 | R59 public import selection / 公开导入选择 | 1 | [Public entry / 公开入口](../PDELibNextR59/Public.lean) |
 
-The complete historical R59 import includes dependencies omitted from the public edition. Its verification is not a claim that every public target builds without those dependencies. The public entry selects the modules whose local source closure is present. The excluded upstream ports and other unresolved historical files remain excluded; new original proofs are published even when they still require one of those dependencies.
+On 5 December 2026, the public edition lacked the weak-derivative module imported transitively by the full R59 entry. The subsequent spatial-potential pilot supplies that module. The [current inventory](../inventory/r59-module-status.tsv) lists local source availability for each archived R59 module. The [build guide](../BUILD.en.md) gives the commands for the default entry and the pilot client.
 
-完整历史 R59 入口包含公开版未分发的依赖；其核验不等于所有公开目标均可在缺少这些依赖时构建。公开入口选择本地源码依赖齐全的模块。先前排除的上游移植和其他待核实历史文件继续排除；新的原创证明即使仍依赖其中某一文件，也保留为公开源码并明确列入影响清单。
+2026 年 12 月 5 日的公开版缺少完整 R59 入口间接导入的弱导数模块。随后的空间变势试点补齐了这一模块。[当前清单](../inventory/r59-module-status.tsv)逐项列出归档 R59 模块的本地源码依赖状态。[构建说明](../BUILD.md)列出默认入口和试点客户端的构建命令。
 
 [R58 fixed commit / R58 固定提交](https://github.com/kfkeyan2026/PDELib/tree/3999c2ef209e0d1b65b341c83e4caca95f7f17e1) · [R59 version branch / R59 版本分支](https://github.com/kfkeyan2026/PDELib/tree/r59-2026.12.05) · [Source hashes / 源码校验值](../inventory/sources.tsv) · [Affected modules / 受影响模块](../inventory/optional-modules.txt)
 

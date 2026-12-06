@@ -67,7 +67,12 @@ def main():
                 path = Path(base) / name
                 require(not path.is_symlink(), "Unexpected Lean file link: " + name)
                 actual[path.relative_to(ROOT).as_posix()] = path
-    require(len(sources) == 1401 == release["published_lean_files"], "Unexpected public source count")
+    pilot = release["post_release_pilot"]
+    added = set(pilot["added_modules"])
+    require(added <= modules.keys() and len(added) == len(pilot["added_modules"]),
+            "Missing or duplicated pilot module")
+    require(len(sources) == 1401 + len(added) == release["published_lean_files"],
+            "Unexpected public source count")
     require(actual.keys() == sources.keys(), "Source inventory/tree mismatch")
     require(len(modules) == len(actual) and {r["path"] for r in modules.values()} == actual.keys(),
             "Module-to-path inventory mismatch")
@@ -86,6 +91,9 @@ def main():
     source_map = table("audit/r59/source-map.tsv", ["order", "role", "module", "scratch_source",
                          "package_path", "source_root", "imports", "sha256"])
     require(len(source_map) == 48, "R59 archived source-map count changed")
+    archived = {row["module"] for row in source_map.values()}
+    mathematical = {row["module"] for row in source_map.values() if row["role"] in {"production", "restored"}}
+    require(added.isdisjoint(archived), "Pilot module recorded as an archived R59 module")
     for row in source_map.values():
         module, path = row["module"], row["package_path"]
         require(modules[module]["path"] == path, "R59 module mapping differs: " + module)
@@ -102,6 +110,22 @@ def main():
     optional = (ROOT / "inventory/optional-modules.txt").read_text().splitlines()
     require(len(optional) == len(unavailable) == release["optional_modules"]
             and set(optional) == unavailable, "Optional-module list differs from actual import graph")
+    require(len(archived & unavailable) == release["r59_missing_dependency_modules"],
+            "Incorrect count of archived R59 modules requiring omitted sources")
+    require(len(mathematical - unavailable) == release["r59_production_and_restored_with_local_source_closure"],
+            "Incorrect count of archived mathematical modules with complete local source")
+    require(pilot["entry_modules"] and set(pilot["entry_modules"]) <= graph.keys() - unavailable,
+            "Missing local source in a pilot entry's import closure")
+    statuses = table("inventory/r59-module-status.tsv",
+                     ["module", "role", "path", "status", "public_entry", "missing_modules"])
+    require(statuses.keys() == archived, "R59 status table and archive cover different modules")
+    for module, row in statuses.items():
+        expected_status = ("requires omitted sources" if module in unavailable
+                           else "public source closure present")
+        in_public_entry = "yes" if module in all_imports[ENTRY] else "no"
+        require(row["path"] == modules[module]["path"] and row["status"] == expected_status
+                and bool(row["missing_modules"]) == (module in unavailable)
+                and row["public_entry"] == in_public_entry, "Incorrect R59 source status: " + module)
     pending, seen = [ENTRY], set()
     while pending:
         module = pending.pop()

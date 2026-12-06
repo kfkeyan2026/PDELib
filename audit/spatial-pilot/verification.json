@@ -1,0 +1,90 @@
+{
+  "scope": "R59 spatial resolvent and disk client",
+  "passed": true,
+  "baseline_checkout_commit": "8e5004b37a4637d3201bec06c191108f4b0dc69f",
+  "byte_identical_to_baseline": {
+    "lean-toolchain": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+    "lakefile.toml": "4b5623cfb4c6f9797c8808776b02ec4fbb4f0a9819d3c4cf9d21857b4be00ce4",
+    "lake-manifest.json": "9a764ed9b166ee08aefc7e1392e4a5a92e27cf37b6bda1c62cab5a17c8da7daa",
+    "PDELibNextR59/Benchmark/SpatialResolvent.lean": "0576bf18dc711519650144ed2decc1d51aa288b8d9dbc8ef4333b820d7a273f6",
+    "Benchmark/SpatialResolventClient.lean": "795157af79ec785ae1fd9f60ae5a013ae8e4e5aef0e560a1b53b214398bac490"
+  },
+  "lean_version": "Lean (version 4.36.0-rc2, x86_64-w64-windows-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+  "lean_commit": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+  "mathlib_commit": "1d2d28f3e26701df896ceae6d5f96e5fb8be4519",
+  "upstream_weak_derivative": {
+    "commit": "2fd255d997f47c0b5d834ee416c7015d55444ce5",
+    "source_url": "https://github.com/TauCetiProject/TauCeti/blob/2fd255d997f47c0b5d834ee416c7015d55444ce5/TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+    "local_path": "PDELib/External/TauCeti/WeakLineDeriv.lean"
+  },
+  "compilation": {
+    "local_modules_compiled": 39,
+    "order": "One Lean invocation per local source, dependencies before importers, in receipt order",
+    "command": "lean --trust=0 -DautoImplicit=false -DwarningAsError=true -o <olean> <source>",
+    "external_dependencies": "Pinned upstream compiled objects",
+    "receipts": "compilation.json",
+    "receipts_sha256": "144d249a472b06fb88eaf4fd89c3844bd3068f9f0cdc5124ed8fa1d234907c65"
+  },
+  "axiom_audit": {
+    "scope": "Kernel declarations owned by the five listed modules, including private and generated declarations",
+    "command": "lean --trust=0 --stdin",
+    "probe": "Lean.collectAxioms on each entry in the five modules' kernel declaration tables",
+    "module_declaration_counts": {
+      "PDELib.External.TauCeti.WeakLineDeriv": 9,
+      "PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge": 3,
+      "PDELib.FunctionSpaces.WeakDerivative.Basic": 14,
+      "PDELibNextR59.Benchmark.SpatialResolvent": 23,
+      "Benchmark.SpatialResolventClient": 12
+    },
+    "declaration_count": 61,
+    "axioms_used": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "required_declarations": [
+      "PDELib.External.TauCeti.HasWeakLineDerivOn.ae_eq",
+      "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.ae_eq",
+      "PDELib.FunctionSpaces.WeakDerivative.ae_eq_of_tauCeti_weakPartials",
+      "PDELib.FunctionSpaces.WeakDerivative.tauCeti_weakLineDeriv_iff",
+      "PDELibNextR59.Benchmark.SpatialResolvent.weak_expansion",
+      "PDELibNextR59.Checks.SpatialResolvent.disk_nonzero",
+      "PDELibNextR59.Checks.SpatialResolvent.stepPotential_ae"
+    ],
+    "report": "axioms.json",
+    "report_sha256": "79f03a0ff23579caabc1a858c50e3c4b1c78a1a67a2d5ccd83c9fe83c4d581a4"
+  },
+  "targets": [
+    {
+      "module": "PDELibNextR59.Benchmark.SpatialResolvent",
+      "source": "PDELibNextR59/Benchmark/SpatialResolvent.lean",
+      "source_sha256": "0576bf18dc711519650144ed2decc1d51aa288b8d9dbc8ef4333b820d7a273f6",
+      "olean_sha256": "c12cb1845146bf36b752fb79d50af5be7ed4bf9defc47fc9ee149134427c1534",
+      "kernel_declaration_count": 23,
+      "checked_statements": [
+        "PDELibNextR59.Benchmark.SpatialResolvent.weak_expansion"
+      ]
+    },
+    {
+      "module": "Benchmark.SpatialResolventClient",
+      "source": "Benchmark/SpatialResolventClient.lean",
+      "source_sha256": "795157af79ec785ae1fd9f60ae5a013ae8e4e5aef0e560a1b53b214398bac490",
+      "olean_sha256": "ac3df635ad63634e4474ecf470c19e5aa08c546c6c7f5a931b88c73dac23d507",
+      "kernel_declaration_count": 12,
+      "checked_statements": [
+        "PDELibNextR59.Checks.SpatialResolvent.disk_nonzero",
+        "PDELibNextR59.Checks.SpatialResolvent.stepPotential_ae"
+      ]
+    }
+  ],
+  "reproduce_from_checkout": [
+    "lake exe cache get",
+    "python3 tools/audit_spatial_pilot.py --output spatial-pilot-axioms.json"
+  ],
+  "audit_matching_local_objects": "lake env python3 tools/audit_spatial_pilot.py --compiled-receipts audit/spatial-pilot/compilation.json --output spatial-pilot-axioms.json"
+}

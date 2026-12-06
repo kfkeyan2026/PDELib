@@ -1,0 +1,588 @@
+{
+  "passed": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "lean_version": "Lean (version 4.36.0-rc2, x86_64-w64-windows-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+  "provenance": {
+    "mode": "compiled_receipts",
+    "receipt_file_sha256": "144d249a472b06fb88eaf4fd89c3844bd3068f9f0cdc5124ed8fa1d234907c65",
+    "verified_local_module_count": 39,
+    "local_modules": [
+      "Benchmark.SpatialResolventClient",
+      "PDELib.Elliptic.SemilinearBarriers",
+      "PDELib.Elliptic.WeakComparison",
+      "PDELib.Examples.SmallParameterDomain",
+      "PDELib.External.TauCeti.WeakLineDeriv",
+      "PDELib.FunctionSpaces.Sobolev.Algebra",
+      "PDELib.FunctionSpaces.Sobolev.Basic",
+      "PDELib.FunctionSpaces.Sobolev.CompactArzelaAscoli",
+      "PDELib.FunctionSpaces.Sobolev.CompactConvolution",
+      "PDELib.FunctionSpaces.Sobolev.CompactCriterion",
+      "PDELib.FunctionSpaces.Sobolev.CompactDefinitions",
+      "PDELib.FunctionSpaces.Sobolev.CompactEmbedding",
+      "PDELib.FunctionSpaces.Sobolev.CompactKernel",
+      "PDELib.FunctionSpaces.Sobolev.CompactOperator",
+      "PDELib.FunctionSpaces.Sobolev.CompactTranslation",
+      "PDELib.FunctionSpaces.Sobolev.Complete",
+      "PDELib.FunctionSpaces.Sobolev.CompleteLp",
+      "PDELib.FunctionSpaces.Sobolev.CriticalEmbedding",
+      "PDELib.FunctionSpaces.Sobolev.CriticalInclusion",
+      "PDELib.FunctionSpaces.Sobolev.Definitions",
+      "PDELib.FunctionSpaces.Sobolev.DirichletGradient",
+      "PDELib.FunctionSpaces.Sobolev.Embedding",
+      "PDELib.FunctionSpaces.Sobolev.NonzeroTest",
+      "PDELib.FunctionSpaces.Sobolev.PlanarEmbedding",
+      "PDELib.FunctionSpaces.Sobolev.PlanarEnergy",
+      "PDELib.FunctionSpaces.Sobolev.Smooth",
+      "PDELib.FunctionSpaces.Sobolev.SubcriticalCompactness",
+      "PDELib.FunctionSpaces.Sobolev.ZeroTrace",
+      "PDELib.FunctionSpaces.Sobolev.ZeroTraceLp",
+      "PDELib.FunctionSpaces.WeakDerivative.Algebra",
+      "PDELib.FunctionSpaces.WeakDerivative.Basic",
+      "PDELib.FunctionSpaces.WeakDerivative.Identity",
+      "PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge",
+      "PDELib.Operators.Neumann",
+      "PDELib.Perturbation.PicardExpansion",
+      "PDELib.Perturbation.RegularExpansion",
+      "PDELib.Perturbation.ResidualCertificate",
+      "PDELib.Variational.CompactMonotoneIteration",
+      "PDELibNextR59.Benchmark.SpatialResolvent"
+    ],
+    "checkout_head_at_audit": "8e5004b37a4637d3201bec06c191108f4b0dc69f",
+    "lake_manifest_sha256": "9a764ed9b166ee08aefc7e1392e4a5a92e27cf37b6bda1c62cab5a17c8da7daa",
+    "locked_dependency_revisions": {
+      "plausible": "129d1ba9a16bc0660f46c79e9fb041ef5d5d80de",
+      "LeanSearchClient": "c61286b7b63cbfd563b28e11e81d0a18233a044a",
+      "importGraph": "e5d5639bedc7feecfbcb98e30b3bf26463d9f722",
+      "proofwidgets": "16259c0d07d61ee37d999d05b5cf96338b8daa11",
+      "aesop": "7d11bfa88558f8d3d90afdf6bd877ed70001498d",
+      "Qq": "b0256621cb88178e9ad932a53633077b3029e621",
+      "batteries": "4af7237d146261353907b06a01b6f3fc06cfa067",
+      "Cli": "c09cb1e4f1e6e1c231a1175a12b681b075054a1b",
+      "mathlib": "1d2d28f3e26701df896ceae6d5f96e5fb8be4519"
+    },
+    "dependency_heads_checked": true
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "required_declarations": [
+    "PDELib.External.TauCeti.HasWeakLineDerivOn.ae_eq",
+    "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.ae_eq",
+    "PDELib.FunctionSpaces.WeakDerivative.ae_eq_of_tauCeti_weakPartials",
+    "PDELib.FunctionSpaces.WeakDerivative.tauCeti_weakLineDeriv_iff",
+    "PDELibNextR59.Benchmark.SpatialResolvent.weak_expansion",
+    "PDELibNextR59.Checks.SpatialResolvent.disk_nonzero",
+    "PDELibNextR59.Checks.SpatialResolvent.stepPotential_ae"
+  ],
+  "declaration_count": 61,
+  "modules": [
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.External.TauCeti.HasWeakLineDerivOn"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.External.TauCeti.HasWeakLineDerivOn.ae_eq"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.External.TauCeti.HasWeakLineDerivOn.completeSpace"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.External.TauCeti.HasWeakLineDerivOn.integral_lineDeriv_smul_eq_neg_integral_smul"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.External.TauCeti.HasWeakLineDerivOn.locallyIntegrableOn"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.External.TauCeti.HasWeakLineDerivOn.locallyIntegrableOn_deriv"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.External.TauCeti.hasWeakLineDerivOn_iff_testFunction"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.External.TauCeti.integrable_smul_of_locallyIntegrableOn"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "_private.PDELib.External.TauCeti.WeakLineDeriv.0.PDELib.External.TauCeti.HasWeakLineDerivOn.ae_eq._simp_1_1"
+        }
+      ],
+      "kernel_constant_count": 9,
+      "module": "PDELib.External.TauCeti.WeakLineDeriv",
+      "source_sha256": "155eda6bbc915af2f5cf58aa60fe25d549e69bcecded43af0c57fe0363d9870a"
+    },
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.ae_eq_of_tauCeti_weakPartials"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.tauCeti_weakLineDeriv_iff"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge.0.PDELib.FunctionSpaces.WeakDerivative.test_identity_iff"
+        }
+      ],
+      "kernel_constant_count": 3,
+      "module": "PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge",
+      "source_sha256": "58836c856ba28129a6507bfd8ec51457dd7e07c701f3d715022d7a71e06fc9bb"
+    },
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.add"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.ae_eq"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.casesOn"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.derivative_locallyIntegrable"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.function_locallyIntegrable"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.identity"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.mk"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.mk._flat_ctor"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.rec"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELib.FunctionSpaces.WeakDerivative.HasWeakPartial.recOn"
+        },
+        {
+          "axioms": [],
+          "name": "_private.PDELib.FunctionSpaces.WeakDerivative.Basic.0.PDELib.FunctionSpaces.WeakDerivative._aux_PDELib_FunctionSpaces_WeakDerivative_Basic___macroRules__private_PDELib_FunctionSpaces_WeakDerivative_Basic_0_PDELib_FunctionSpaces_WeakDerivative_termE_1"
+        },
+        {
+          "axioms": [],
+          "name": "_private.PDELib.FunctionSpaces.WeakDerivative.Basic.0.PDELib.FunctionSpaces.WeakDerivative._aux_PDELib_FunctionSpaces_WeakDerivative_Basic___unexpand_EuclideanSpace_1"
+        },
+        {
+          "axioms": [],
+          "name": "_private.PDELib.FunctionSpaces.WeakDerivative.Basic.0.PDELib.FunctionSpaces.WeakDerivative.termE"
+        }
+      ],
+      "kernel_constant_count": 14,
+      "module": "PDELib.FunctionSpaces.WeakDerivative.Basic",
+      "source_sha256": "bbae6d4f958059120c0516fb4405bc96eb8f0806e652b4a2b667cc3dcc246562"
+    },
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.HasExpansion"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.HasExpansion._proof_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.HasExpansion._proof_2"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.HasExpansion._proof_3"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.Potential"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.Potential._proof_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.Potential._proof_2"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_10"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_11"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_12"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_2"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_3"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_4"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_5"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_6"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_7"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_8"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply._proof_9"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.multiply_ae"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Benchmark.SpatialResolvent.weak_expansion"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.SpatialResolvent.0.PDELibNextR59.Benchmark.SpatialResolvent.operator_expansion"
+        }
+      ],
+      "kernel_constant_count": 23,
+      "module": "PDELibNextR59.Benchmark.SpatialResolvent",
+      "source_sha256": "0576bf18dc711519650144ed2decc1d51aa288b8d9dbc8ef4333b820d7a273f6"
+    },
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.Plane"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.core"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.core._proof_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.disk"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.disk_nonzero"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.opn"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.stepPotential"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.stepPotential._proof_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.stepPotential._proof_2"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.stepPotential._proof_3"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.SpatialResolvent.stepPotential_ae"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.Benchmark.SpatialResolventClient.0.PDELibNextR59.Checks.SpatialResolvent.positive_parameter"
+        }
+      ],
+      "kernel_constant_count": 12,
+      "module": "Benchmark.SpatialResolventClient",
+      "source_sha256": "795157af79ec785ae1fd9f60ae5a013ae8e4e5aef0e560a1b53b214398bac490"
+    }
+  ],
+  "failures": []
+}
