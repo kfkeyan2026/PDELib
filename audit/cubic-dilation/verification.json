@@ -1,0 +1,235 @@
+{
+  "scope": "R59 three-dimensional cubic Dirichlet dilation: three production modules and two existing clients",
+  "passed": true,
+  "baseline_checkout_commit": "96c0154365bc91778113319acd343c5628481832",
+  "mathematical_scope": {
+    "model": "-Delta u = u^3 on a nonempty bounded open subset of R^3, with zero Dirichlet data",
+    "domain_scaling": "For r > 0 the solution on r*Omega is r^(-1) u(x/r) almost everywhere. Its gradient scales by r^(-2), and its quartic mass and gradient energy scale by r^(-1).",
+    "weak_solution": "The selected nonnegative solution has positive quartic mass, belongs to H^1_0 after dilation and satisfies the weak equation against every H^1_0 test.",
+    "clients": "At r = 2 on the unit ball, doubled_ball gives positive quartic mass and gradient energy equal to half the original quartic mass. doubled_ball_all_energy_tests gives half the original quartic mass and verifies the weak equation for every H^1_0 test on the doubled ball.",
+    "limits": "Transport for other subcritical exponents and identification of the mountain-pass minimax level on the dilated domain require separate results."
+  },
+  "toolchain": {
+    "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
+    "lean_version": "Lean (version 4.36.0-rc2, x86_64-w64-windows-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+    "lean_commit": "b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a",
+    "mathlib_commit": "1d2d28f3e26701df896ceae6d5f96e5fb8be4519",
+    "baseline_file_sha256": {
+      "lean-toolchain": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+      "lakefile.toml": "4b5623cfb4c6f9797c8808776b02ec4fbb4f0a9819d3c4cf9d21857b4be00ce4",
+      "lake-manifest.json": "9a764ed9b166ee08aefc7e1392e4a5a92e27cf37b6bda1c62cab5a17c8da7daa"
+    },
+    "verified_dependency_heads": {
+      "plausible": "129d1ba9a16bc0660f46c79e9fb041ef5d5d80de",
+      "LeanSearchClient": "c61286b7b63cbfd563b28e11e81d0a18233a044a",
+      "importGraph": "e5d5639bedc7feecfbcb98e30b3bf26463d9f722",
+      "proofwidgets": "16259c0d07d61ee37d999d05b5cf96338b8daa11",
+      "aesop": "7d11bfa88558f8d3d90afdf6bd877ed70001498d",
+      "Qq": "b0256621cb88178e9ad932a53633077b3029e621",
+      "batteries": "4af7237d146261353907b06a01b6f3fc06cfa067",
+      "Cli": "c09cb1e4f1e6e1c231a1175a12b681b075054a1b",
+      "mathlib": "1d2d28f3e26701df896ceae6d5f96e5fb8be4519"
+    }
+  },
+  "compilation": {
+    "local_source_closure": 50,
+    "all_local_sources_match_baseline": true,
+    "freshly_compiled_count": 20,
+    "reused_verified_spatial_count": 30,
+    "freshly_compiled": [
+      "PDELib.Variational.QuarticVariation",
+      "PDELib.Variational.QuarticExtremal",
+      "PDELib.Variational.PowerVariation",
+      "PDELib.Variational.PowerExtremal",
+      "PDELib.Examples.SubcriticalPowerDomain",
+      "PDELib.Variational.PowerMountainPass",
+      "PDELib.Examples.DirichletMountainPass",
+      "PDELib.Analysis.WeakCompactness",
+      "PDELib.FunctionSpaces.Sobolev.DirichletMarkov",
+      "PDELib.Variational.NonnegativeMountainPass",
+      "PDELib.Examples.NonnegativeDirichlet",
+      "PDELib.Operators.CompactEnergySpectrum",
+      "PDELib.Operators.RayleighMinimum",
+      "PDELib.Elliptic.DirichletSpectrum",
+      "PDELibNext.Elliptic.DirichletDilation",
+      "PDELibNextR59.Benchmark.CubicDilation",
+      "PDELibNextR59.Benchmark.CubicEnergyTests",
+      "PDELibNextR59.Benchmark.CubicZeroTraceDilation",
+      "reviewR59.Benchmark.CubicDilation",
+      "reviewR59.Benchmark.CubicZeroTraceDilation"
+    ],
+    "reused_verified_spatial": [
+      "PDELib.FunctionSpaces.Sobolev.Embedding",
+      "PDELib.FunctionSpaces.WeakDerivative.Identity",
+      "PDELib.FunctionSpaces.WeakDerivative.Algebra",
+      "PDELib.External.TauCeti.WeakLineDeriv",
+      "PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge",
+      "PDELib.FunctionSpaces.WeakDerivative.Basic",
+      "PDELib.FunctionSpaces.Sobolev.Definitions",
+      "PDELib.FunctionSpaces.Sobolev.Basic",
+      "PDELib.FunctionSpaces.Sobolev.Algebra",
+      "PDELib.FunctionSpaces.Sobolev.Complete",
+      "PDELib.FunctionSpaces.Sobolev.CompleteLp",
+      "PDELib.FunctionSpaces.Sobolev.Smooth",
+      "PDELib.FunctionSpaces.Sobolev.CompactDefinitions",
+      "PDELib.FunctionSpaces.Sobolev.ZeroTrace",
+      "PDELib.FunctionSpaces.Sobolev.ZeroTraceLp",
+      "PDELib.FunctionSpaces.Sobolev.CriticalEmbedding",
+      "PDELib.FunctionSpaces.Sobolev.DirichletGradient",
+      "PDELib.FunctionSpaces.Sobolev.NonzeroTest",
+      "PDELib.FunctionSpaces.Sobolev.CriticalInclusion",
+      "PDELib.FunctionSpaces.Sobolev.CompactTranslation",
+      "PDELib.FunctionSpaces.Sobolev.CompactKernel",
+      "PDELib.FunctionSpaces.Sobolev.CompactConvolution",
+      "PDELib.FunctionSpaces.Sobolev.CompactArzelaAscoli",
+      "PDELib.FunctionSpaces.Sobolev.CompactCriterion",
+      "PDELib.FunctionSpaces.Sobolev.CompactEmbedding",
+      "PDELib.FunctionSpaces.Sobolev.CompactOperator",
+      "PDELib.FunctionSpaces.Sobolev.SubcriticalCompactness",
+      "PDELib.Elliptic.WeakComparison",
+      "PDELib.Variational.CompactMonotoneIteration",
+      "PDELib.Elliptic.SemilinearBarriers"
+    ],
+    "fresh_compile_command": "lean --trust=0 -DautoImplicit=false -DwarningAsError=true -o <olean> <source>",
+    "order": "Each direct project import was verified before its consumer against the recorded object hash.",
+    "external_dependencies": "Compiled objects from the locked upstream packages and Lean SDK",
+    "reused_from": "audit/spatial-pilot/compilation.json",
+    "reused_from_sha256": "144d249a472b06fb88eaf4fd89c3844bd3068f9f0cdc5124ed8fa1d234907c65",
+    "receipts": "compilation.json",
+    "receipts_sha256": "4dfc624af0b91a26b99034a139dfba545d33cd60562fec9c7b4650737506fb09"
+  },
+  "axiom_audit": {
+    "scope": "Every kernel declaration owned by the five target modules, including private and generated declarations",
+    "command": "lean --trust=0 --stdin",
+    "probe": "Lean.collectAxioms",
+    "declaration_count": 51,
+    "module_declaration_counts": {
+      "PDELibNextR59.Benchmark.CubicDilation": 36,
+      "PDELibNextR59.Benchmark.CubicEnergyTests": 2,
+      "PDELibNextR59.Benchmark.CubicZeroTraceDilation": 11,
+      "reviewR59.Benchmark.CubicDilation": 1,
+      "reviewR59.Benchmark.CubicZeroTraceDilation": 1
+    },
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "axioms_used": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "required_declarations": [
+      "PDELibNextR59.Checks.CubicDilation.doubled_ball",
+      "PDELibNextR59.Checks.CubicZeroTraceDilation.doubled_ball_all_energy_tests",
+      "PDELibNextR59.CubicDilation.exists_dilated_solution",
+      "PDELibNextR59.CubicDilation.integrals_rescale",
+      "PDELibNextR59.CubicDilation.memLp_rescale",
+      "PDELibNextR59.CubicDilation.weak_rescale",
+      "PDELibNextR59.CubicEnergyTests.all_tests",
+      "PDELibNextR59.CubicEnergyTests.cube_memLp",
+      "PDELibNextR59.CubicZeroTraceDilation.exists_dilated_zeroTrace_solution",
+      "PDELibNextR59.CubicZeroTraceDilation.exists_zeroTrace_rescale",
+      "PDELibNextR59.CubicZeroTraceDilation.weak_congr_ae"
+    ],
+    "report": "axioms.json",
+    "report_sha256": "a8d94f324b770520ea0a0f3b07c73091bfe5f7f7830e9ebf191bafb82a3937a0"
+  },
+  "historical_comparison": {
+    "evidence_files_sha256": {
+      "audit/r59/source-map.tsv": "30d78bddb2a3d67061d7ab6c7d8375e9fe522104cc835571cffe81c0220c685a",
+      "audit/r59/independent-summary.json": "e8c91d87d8760d5342fe7d737b8e3b7d7dfaf6fbeb7813a9bd0ef571ca7b2a40",
+      "audit/r59/all-declarations.jsonl": "3094f467a777516f3266bd6a2d440378edced3437c72973adeb3677c8d3e93d8"
+    },
+    "historical_owner_declarations_in_these_five_modules": 51
+  },
+  "targets": [
+    {
+      "module": "PDELibNextR59.Benchmark.CubicDilation",
+      "role": "production",
+      "source": "PDELibNextR59/Benchmark/CubicDilation.lean",
+      "source_sha256": "fb53f10e1caadd89aefc01bc9dd1c012828b600c050638371febdfc89b7ca101",
+      "olean_sha256": "a61870590a4b04680c3be81a6f892859f876c9ce160ab39ce453e7b2136c114c",
+      "source_identical_to_public_base_and_r59_archive": true,
+      "local_import_closure_including_self": 44,
+      "kernel_declaration_count": 36,
+      "required_declarations": [
+        "PDELibNextR59.CubicDilation.exists_dilated_solution",
+        "PDELibNextR59.CubicDilation.integrals_rescale",
+        "PDELibNextR59.CubicDilation.memLp_rescale",
+        "PDELibNextR59.CubicDilation.weak_rescale"
+      ],
+      "historical_owner_declaration_count": 36,
+      "same_declaration_names_and_transitive_axiom_sets_as_historical_census": true
+    },
+    {
+      "module": "PDELibNextR59.Benchmark.CubicEnergyTests",
+      "role": "production",
+      "source": "PDELibNextR59/Benchmark/CubicEnergyTests.lean",
+      "source_sha256": "8521a38357534f1c44530a4fd7ea80b75ca30590ca898058a1f5f1c99d1aa125",
+      "olean_sha256": "6edb4239d619c7fcf435bda420d6dcf787c1a9b7407b131b32f216388109c593",
+      "source_identical_to_public_base_and_r59_archive": true,
+      "local_import_closure_including_self": 47,
+      "kernel_declaration_count": 2,
+      "required_declarations": [
+        "PDELibNextR59.CubicEnergyTests.all_tests",
+        "PDELibNextR59.CubicEnergyTests.cube_memLp"
+      ],
+      "historical_owner_declaration_count": 2,
+      "same_declaration_names_and_transitive_axiom_sets_as_historical_census": true
+    },
+    {
+      "module": "PDELibNextR59.Benchmark.CubicZeroTraceDilation",
+      "role": "production",
+      "source": "PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean",
+      "source_sha256": "7d0724e742fc2e68d7944c3f21cd0965ef0070795aa06a1c9c4b8f1ece7f2979",
+      "olean_sha256": "1e3725f1a3506dccefe0964f05b863a1c2551af815da403e358315d43ef3eedc",
+      "source_identical_to_public_base_and_r59_archive": true,
+      "local_import_closure_including_self": 48,
+      "kernel_declaration_count": 11,
+      "required_declarations": [
+        "PDELibNextR59.CubicZeroTraceDilation.exists_dilated_zeroTrace_solution",
+        "PDELibNextR59.CubicZeroTraceDilation.exists_zeroTrace_rescale",
+        "PDELibNextR59.CubicZeroTraceDilation.weak_congr_ae"
+      ],
+      "historical_owner_declaration_count": 11,
+      "same_declaration_names_and_transitive_axiom_sets_as_historical_census": true
+    },
+    {
+      "module": "reviewR59.Benchmark.CubicDilation",
+      "role": "client",
+      "source": "reviewR59/Benchmark/CubicDilation.lean",
+      "source_sha256": "476d6b16fa0cf2e9a7cc6c39c29d731abb6bfe060600271777a7e81664330699",
+      "olean_sha256": "c0f174360a836d12b5f08da298e7114e6d591f41a7e61482a61da3e5d2047b2f",
+      "source_identical_to_public_base_and_r59_archive": true,
+      "local_import_closure_including_self": 45,
+      "kernel_declaration_count": 1,
+      "required_declarations": [
+        "PDELibNextR59.Checks.CubicDilation.doubled_ball"
+      ],
+      "historical_owner_declaration_count": 1,
+      "same_declaration_names_and_transitive_axiom_sets_as_historical_census": true
+    },
+    {
+      "module": "reviewR59.Benchmark.CubicZeroTraceDilation",
+      "role": "client",
+      "source": "reviewR59/Benchmark/CubicZeroTraceDilation.lean",
+      "source_sha256": "7db676c823cd5d20fbe74cdd7ea6511e74f1ce2d6ed96e7b79120ed0ef1811cd",
+      "olean_sha256": "ff07bfa53489ebbf0507f4d5e597542e77fd007e4db5de6883638fa84a614f9e",
+      "source_identical_to_public_base_and_r59_archive": true,
+      "local_import_closure_including_self": 49,
+      "kernel_declaration_count": 1,
+      "required_declarations": [
+        "PDELibNextR59.Checks.CubicZeroTraceDilation.doubled_ball_all_energy_tests"
+      ],
+      "historical_owner_declaration_count": 1,
+      "same_declaration_names_and_transitive_axiom_sets_as_historical_census": true
+    }
+  ],
+  "reproduce_from_checkout": [
+    "lake exe cache get",
+    "python3 tools/audit_spatial_pilot.py --suite cubic --output cubic-dilation-axioms.json"
+  ],
+  "audit_matching_local_objects": "lake env python3 tools/audit_spatial_pilot.py --suite cubic --compiled-receipts audit/cubic-dilation/compilation.json --output cubic-dilation-axioms.json"
+}

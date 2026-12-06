@@ -18,9 +18,11 @@ PDELib 是面向扰动方法与非线性椭圆方程的 Lean 4 基础设施库�
 | 单泡与 Robin 条件 | [物理约化行](PDELibNextR59/Bubble/PhysicalRobinRows.lean)、[互易性与 Robin 导数](PDELibNextR59/Bubble/RobinReciprocity.lean)、[任意中心和半径的圆盘](PDELibNextR59/Bubble/TranslatedDisk.lean) | 圆盘泡心等于该盘几何中心。一般域结论沿给定的可容许选解族给出必要位置条件，尚未构造一般域移动泡心的分支。 |
 | 双分量集中态 | [同步集中分支与双解对](PDELibNextR59/Coupled/DiskBranch.lean)、[两行源质量](PDELibNextR59/Measure/CoupledMass.lean)、[横向比较估计](PDELibNextR59/Coupled/TransverseBarrier.lean) | 单位圆盘的双向耦合指数系统已有实际同步集中解；不同中心的非同步分支、次线性和强不定结构仍须分别证明。 |
 | 命题 2.8 的证明构件 | [原子幂源](research/atomic/AtomicPowerSource.lean)、[圆盘能量通量](research/flux/DiskEnergyFlux.lean)、[质量关系](PDELibNextR59/Planar/PohozaevMass.lean)、[位置平衡](PDELibNextR59/Planar/RobinDerivative.lean) | 12 月 2 日增量现已编译并通过内核核验。完整论文仍须从原解列证明共同子列的 Green 极限、能量与边界迹输入，并识别同一组真实质量。 |
-| 三个端到端基准的扩展 | [三维三次弱解的零迹伸缩](PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean)、[空间变势的全阶展开](PDELibNextR59/Benchmark/SpatialResolvent.lean)、[非仿射加权区间谱](PDELibNextR59/Benchmark/WeightedInterval.lean) | 新模型扩展旧基准，不替代 R58 已有的更广指数或反应范围。空间变势模块及其原有的圆盘客户端已在公开试点中编译。 |
+| 三个端到端基准的扩展 | [三维三次弱解的零迹伸缩](PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean)、[空间变势的全阶展开](PDELibNextR59/Benchmark/SpatialResolvent.lean)、[非仿射加权区间谱](PDELibNextR59/Benchmark/WeightedInterval.lean) | 新模型扩展旧基准，不替代 R58 已有的更广指数或反应范围。三次伸缩和空间变势展开均已连同各自的原有客户端完成公开核验。 |
 
 **弱导数接入试点。** R59 的坐标弱偏导现通过 Tau Ceti 的方向弱导数证明几乎处处唯一性。在 R59 固定工具链上，空间变势的全阶展开、原有圆盘客户端及其依赖共 39 个本地模块全部从源码编译通过。对两个目标和三个接入模块的 61 个内核声明逐项追溯，仅检出 `propext`、`Classical.choice` 和 `Quot.sound`。[空间变势展开](PDELibNextR59/Benchmark/SpatialResolvent.lean) · [圆盘客户端](Benchmark/SpatialResolventClient.lean) · [验证记录](audit/spatial-pilot/verification.json) · [复现试点](BUILD.md#弱导数接入试点)
+
+**三维三次方程的伸缩。** 在 ℝ³ 的每个非空有界开集 Ω 上，方程 −Δu = u³ 都有非零、几乎处处非负的零迹弱解。对每个 r > 0，由同一个解得到 rΩ 上的解 uᵣ(x) = u(x/r)/r，其 Dirichlet 能量与四次幂积分都变为原来的 1/r。本次核验从源码编译了 20 个本地模块，其中包括三个基准模块和两个客户端。另有 30 个模块与空间变势试点的哈希核对后复用。五个目标中的 51 个内核声明，其名称与传递公理集合均与归档记录一致。[验证记录](audit/cubic-dilation/verification.json) · [零迹解](PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean) · [基准与客户端](BUILD.md#三维三次方程的伸缩)
 
 ## R59 分层设施与基准
 

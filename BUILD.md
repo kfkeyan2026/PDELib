@@ -15,7 +15,7 @@ bash scripts/verify-r59.sh
 
 公开入口在保留 `PDELibNextR58` 的基础上，汇集 26 个 R59 数学模块（20 个新实现及 6 个恢复模块），其本地源码依赖闭包包含 503 个模块。它包含实际圆盘源质量、平移缩放后的圆盘解、同步耦合集中态、横向估计、命题 2.8 的原子源与通量构件，以及加权区间主特征值族。
 
-完整历史入口 `PDELibNextR59` 还导入三次弱解伸缩与空间变势基准。原先缺少弱导数依赖的 8 个 R59 归档模块现已补齐，因此全部 48 个归档模块的本地源码依赖均已齐全，下列编译证据覆盖空间变势基准及其客户端。全库仍有 36 个模块缺少源码依赖。[影响清单](inventory/optional-modules.txt) · [R59 模块状态](inventory/r59-module-status.tsv)
+完整历史入口 `PDELibNextR59` 还导入三次弱解伸缩与空间变势基准。原先缺少弱导数依赖的 8 个 R59 归档模块现已补齐，因此全部 48 个归档模块的本地源码依赖均已齐全，下列记录涵盖空间变势、三次伸缩基准及其原有客户端。全库仍有 36 个模块缺少源码依赖。[影响清单](inventory/optional-modules.txt) · [R59 模块状态](inventory/r59-module-status.tsv)
 
 `research/atomic` 和 `research/flux` 由 Lake 注册为独立源根，保留 `AtomicPowerSource`、`DiskEnergyFlux` 等原模块名。客户端和公理检查也有各自的目标；无需手工改写 import。[R59 源映射](audit/r59/source-map.tsv) · [公开源码校验清单](inventory/sources.tsv)
 
@@ -29,6 +29,20 @@ python3 tools/audit_spatial_pilot.py
 ```
 
 桥接定理证明，在开集上，Tau Ceti 的坐标方向弱导数等价于坐标分部积分恒等式加上函数及其导数在该开集上的局部可积性。PDELib 的原接口要求二者相对于限制测度在环境空间中局部可积，包括边界点附近，由此可推出桥接定理所需条件。弱偏导的唯一性调用移植的上游定理。原有客户端检验了圆盘上带不连续有界势的非零弱解。公理检查仅允许 `propext`、`Classical.choice` 和 `Quot.sound`。[坐标接口](PDELib/FunctionSpaces/WeakDerivative/TauCetiBridge.lean) · [上游来源与致谢](THIRD_PARTY_NOTICES.zh-CN.md) · [编译和公理记录](audit/spatial-pilot/verification.json)
+
+## 三维三次方程的伸缩
+
+1. 在 ℝ³ 的非空有界开集 Ω 上，山路定理给出 −Δu = u³ 的一个非零、几乎处处非负的 H¹₀(Ω) 弱解。对每个 r > 0，伸缩解 uᵣ(x) = r⁻¹u(x/r) 的弱梯度为 r⁻²∇u(x/r)，其 Dirichlet 能量和四次幂积分各为原值的 1/r。山路值的刻画在原域上成立。[CubicDilation](PDELibNextR59/Benchmark/CubicDilation.lean)
+2. 在 ℝ³ 的任意开集上，设 u ∈ H¹₀，且三次弱方程对所有紧支光滑测试函数成立。临界嵌入给出 u ∈ L⁶，从而 u³ ∈ L²。利用紧支光滑测试函数在 H¹₀ 中的稠密性，可将方程推广到每个 H¹₀ 测试函数。所需逼近序列由零迹空间的定义给出。[CubicEnergyTests](PDELibNextR59/Benchmark/CubicEnergyTests.lean)
+3. 对光滑逼近序列作同一伸缩，得到 uᵣ ∈ H¹₀(rΩ)。两个原有客户端均取单位球和 r = 2。第一个检验紧支测试下的方程，以及伸缩后的梯度能量等于原四次幂积分的一半。第二个检验零迹、全部能量测试下的方程，以及伸缩后的四次幂积分为正且恰为原值的一半。[CubicZeroTraceDilation](PDELibNextR59/Benchmark/CubicZeroTraceDilation.lean) · [两倍球客户端](reviewR59/Benchmark/CubicDilation.lean) · [零迹客户端](reviewR59/Benchmark/CubicZeroTraceDilation.lean)
+
+公开构建覆盖 50 个本地模块。在 R59 固定工具链上，从源码编译了 20 个模块，其中包括全部五个目标。其余 30 个模块的源码和编译产物 SHA-256 均与此前的空间变势试点记录一致，因而复用。按上文顺序，三个基准模块分别核查了 36、2 和 11 个内核声明，两个客户端各核查了 1 个。全部 51 个声明的名称和传递公理集合均与归档记录一致，只检出 `propext`、`Classical.choice` 和 `Quot.sound`。[验证记录](audit/cubic-dilation/verification.json)
+
+准备好固定版本的依赖后，在仓库根目录运行三次伸缩基准的检查命令。
+
+```sh
+python3 tools/audit_spatial_pilot.py --suite cubic
+```
 
 ## 检查一个实际 PDE 声明
 

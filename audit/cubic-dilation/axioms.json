@@ -1,0 +1,576 @@
+{
+  "passed": true,
+  "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "lean_version": "Lean (version 4.36.0-rc2, x86_64-w64-windows-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+  "provenance": {
+    "mode": "compiled_receipts",
+    "receipt_file_sha256": "4dfc624af0b91a26b99034a139dfba545d33cd60562fec9c7b4650737506fb09",
+    "verified_local_module_count": 50,
+    "local_modules": [
+      "PDELib.Analysis.WeakCompactness",
+      "PDELib.Elliptic.DirichletSpectrum",
+      "PDELib.Elliptic.SemilinearBarriers",
+      "PDELib.Elliptic.WeakComparison",
+      "PDELib.Examples.DirichletMountainPass",
+      "PDELib.Examples.NonnegativeDirichlet",
+      "PDELib.Examples.SubcriticalPowerDomain",
+      "PDELib.External.TauCeti.WeakLineDeriv",
+      "PDELib.FunctionSpaces.Sobolev.Algebra",
+      "PDELib.FunctionSpaces.Sobolev.Basic",
+      "PDELib.FunctionSpaces.Sobolev.CompactArzelaAscoli",
+      "PDELib.FunctionSpaces.Sobolev.CompactConvolution",
+      "PDELib.FunctionSpaces.Sobolev.CompactCriterion",
+      "PDELib.FunctionSpaces.Sobolev.CompactDefinitions",
+      "PDELib.FunctionSpaces.Sobolev.CompactEmbedding",
+      "PDELib.FunctionSpaces.Sobolev.CompactKernel",
+      "PDELib.FunctionSpaces.Sobolev.CompactOperator",
+      "PDELib.FunctionSpaces.Sobolev.CompactTranslation",
+      "PDELib.FunctionSpaces.Sobolev.Complete",
+      "PDELib.FunctionSpaces.Sobolev.CompleteLp",
+      "PDELib.FunctionSpaces.Sobolev.CriticalEmbedding",
+      "PDELib.FunctionSpaces.Sobolev.CriticalInclusion",
+      "PDELib.FunctionSpaces.Sobolev.Definitions",
+      "PDELib.FunctionSpaces.Sobolev.DirichletGradient",
+      "PDELib.FunctionSpaces.Sobolev.DirichletMarkov",
+      "PDELib.FunctionSpaces.Sobolev.Embedding",
+      "PDELib.FunctionSpaces.Sobolev.NonzeroTest",
+      "PDELib.FunctionSpaces.Sobolev.Smooth",
+      "PDELib.FunctionSpaces.Sobolev.SubcriticalCompactness",
+      "PDELib.FunctionSpaces.Sobolev.ZeroTrace",
+      "PDELib.FunctionSpaces.Sobolev.ZeroTraceLp",
+      "PDELib.FunctionSpaces.WeakDerivative.Algebra",
+      "PDELib.FunctionSpaces.WeakDerivative.Basic",
+      "PDELib.FunctionSpaces.WeakDerivative.Identity",
+      "PDELib.FunctionSpaces.WeakDerivative.TauCetiBridge",
+      "PDELib.Operators.CompactEnergySpectrum",
+      "PDELib.Operators.RayleighMinimum",
+      "PDELib.Variational.CompactMonotoneIteration",
+      "PDELib.Variational.NonnegativeMountainPass",
+      "PDELib.Variational.PowerExtremal",
+      "PDELib.Variational.PowerMountainPass",
+      "PDELib.Variational.PowerVariation",
+      "PDELib.Variational.QuarticExtremal",
+      "PDELib.Variational.QuarticVariation",
+      "PDELibNext.Elliptic.DirichletDilation",
+      "PDELibNextR59.Benchmark.CubicDilation",
+      "PDELibNextR59.Benchmark.CubicEnergyTests",
+      "PDELibNextR59.Benchmark.CubicZeroTraceDilation",
+      "reviewR59.Benchmark.CubicDilation",
+      "reviewR59.Benchmark.CubicZeroTraceDilation"
+    ],
+    "checkout_head_at_audit": "96c0154365bc91778113319acd343c5628481832",
+    "lake_manifest_sha256": "9a764ed9b166ee08aefc7e1392e4a5a92e27cf37b6bda1c62cab5a17c8da7daa",
+    "locked_dependency_revisions": {
+      "plausible": "129d1ba9a16bc0660f46c79e9fb041ef5d5d80de",
+      "LeanSearchClient": "c61286b7b63cbfd563b28e11e81d0a18233a044a",
+      "importGraph": "e5d5639bedc7feecfbcb98e30b3bf26463d9f722",
+      "proofwidgets": "16259c0d07d61ee37d999d05b5cf96338b8daa11",
+      "aesop": "7d11bfa88558f8d3d90afdf6bd877ed70001498d",
+      "Qq": "b0256621cb88178e9ad932a53633077b3029e621",
+      "batteries": "4af7237d146261353907b06a01b6f3fc06cfa067",
+      "Cli": "c09cb1e4f1e6e1c231a1175a12b681b075054a1b",
+      "mathlib": "1d2d28f3e26701df896ceae6d5f96e5fb8be4519"
+    },
+    "dependency_heads_checked": true,
+    "direct_upstream_imports_by_checkout": {
+      "mathlib": [
+        "Mathlib.Analysis.Analytic.Constructions",
+        "Mathlib.Analysis.Calculus.BumpFunction.Convolution",
+        "Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension",
+        "Mathlib.Analysis.Calculus.BumpFunction.Normed",
+        "Mathlib.Analysis.Calculus.ContDiff.Convolution",
+        "Mathlib.Analysis.Calculus.Deriv.Add",
+        "Mathlib.Analysis.Calculus.Deriv.Comp",
+        "Mathlib.Analysis.Calculus.Deriv.Mul",
+        "Mathlib.Analysis.Calculus.Deriv.Pow",
+        "Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts",
+        "Mathlib.Analysis.Calculus.LocalExtr.Basic",
+        "Mathlib.Analysis.Calculus.ParametricIntegral",
+        "Mathlib.Analysis.Convex.Integral",
+        "Mathlib.Analysis.Convex.SpecificFunctions.Basic",
+        "Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff",
+        "Mathlib.Analysis.Distribution.TestFunction",
+        "Mathlib.Analysis.FunctionalSpaces.SobolevInequality",
+        "Mathlib.Analysis.InnerProductSpace.Adjoint",
+        "Mathlib.Analysis.InnerProductSpace.Calculus",
+        "Mathlib.Analysis.InnerProductSpace.Dual",
+        "Mathlib.Analysis.InnerProductSpace.NormPow",
+        "Mathlib.Analysis.InnerProductSpace.PiL2",
+        "Mathlib.Analysis.InnerProductSpace.Spectrum",
+        "Mathlib.Analysis.Normed.Lp.SmoothApprox",
+        "Mathlib.Analysis.Normed.Module.HahnBanach",
+        "Mathlib.Analysis.Normed.Module.WeakDual",
+        "Mathlib.Analysis.Normed.Operator.Banach",
+        "Mathlib.Analysis.Normed.Operator.Compact.Basic",
+        "Mathlib.Analysis.Normed.Order.Lattice",
+        "Mathlib.Analysis.SpecialFunctions.Pow.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+        "Mathlib.Analysis.SpecialFunctions.Sqrt",
+        "Mathlib.Basic.Real.ConjExponents",
+        "Mathlib.Dynamics.FixedPoints.Basic",
+        "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
+        "Mathlib.MeasureTheory.Function.Holder",
+        "Mathlib.MeasureTheory.Function.L2Space",
+        "Mathlib.MeasureTheory.Function.LpOrder",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.CompareExp",
+        "Mathlib.MeasureTheory.Function.LpSeminorm.LpNorm",
+        "Mathlib.MeasureTheory.Function.LpSpace.Basic",
+        "Mathlib.MeasureTheory.Function.LpSpace.Complete",
+        "Mathlib.MeasureTheory.Function.UniformIntegrable",
+        "Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap",
+        "Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus",
+        "Mathlib.MeasureTheory.Measure.Haar.NormedSpace",
+        "Mathlib.MeasureTheory.Measure.OpenPos",
+        "Mathlib.MeasureTheory.SpecificCodomains.WithLp",
+        "Mathlib.Tactic",
+        "Mathlib.Topology.ContinuousMap.Bounded.ArzelaAscoli",
+        "Mathlib.Topology.MetricSpace.Lipschitz",
+        "Mathlib.Topology.Sequences",
+        "Mathlib.Topology.UniformSpace.Equicontinuity",
+        "Mathlib.Topology.UnitInterval"
+      ]
+    }
+  },
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "required_declarations": [
+    "PDELibNextR59.Checks.CubicDilation.doubled_ball",
+    "PDELibNextR59.Checks.CubicZeroTraceDilation.doubled_ball_all_energy_tests",
+    "PDELibNextR59.CubicDilation.exists_dilated_solution",
+    "PDELibNextR59.CubicDilation.integrals_rescale",
+    "PDELibNextR59.CubicDilation.memLp_rescale",
+    "PDELibNextR59.CubicDilation.weak_rescale",
+    "PDELibNextR59.CubicEnergyTests.all_tests",
+    "PDELibNextR59.CubicEnergyTests.cube_memLp",
+    "PDELibNextR59.CubicZeroTraceDilation.exists_dilated_zeroTrace_solution",
+    "PDELibNextR59.CubicZeroTraceDilation.exists_zeroTrace_rescale",
+    "PDELibNextR59.CubicZeroTraceDilation.weak_congr_ae"
+  ],
+  "declaration_count": 51,
+  "modules": [
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.Space"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.Weak"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.coordinateDerivative"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.coordinateDerivative.eq_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.exists_dilated_solution"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.gradEnergy"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.gradEnergy.eq_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.integrals_rescale"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.mass"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.mass._proof_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.mass._proof_2"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.mass.eq_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.memLp_rescale"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.rescale"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.rescale.eq_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicDilation.weak_rescale"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.change_volume"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.cubic_power"
+        },
+        {
+          "axioms": [],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.exists_dilated_solution._simp_1_1"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.integrals_rescale._simp_1_2"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.integrals_rescale._simp_1_3"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.integrals_rescale._simp_1_4"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.integrals_rescale._simp_1_5"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.integrals_rescale._simp_1_6"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.integrals_rescale._simp_1_7"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.integrals_rescale._simp_1_8"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.integrals_rescale._simp_1_9"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.pairing"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.partial_pull"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.pullTest"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.pullTest._proof_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.pullTest._proof_2"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.pullTest._proof_3"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.pullTest.congr_simp"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.pull_pair"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicDilation.0.PDELibNextR59.CubicDilation.weak_rescale._simp_1_2"
+        }
+      ],
+      "kernel_constant_count": 36,
+      "module": "PDELibNextR59.Benchmark.CubicDilation",
+      "source_sha256": "fb53f10e1caadd89aefc01bc9dd1c012828b600c050638371febdfc89b7ca101"
+    },
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicEnergyTests.all_tests"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicEnergyTests.cube_memLp"
+        }
+      ],
+      "kernel_constant_count": 2,
+      "module": "PDELibNextR59.Benchmark.CubicEnergyTests",
+      "source_sha256": "8521a38357534f1c44530a4fd7ea80b75ca30590ca898058a1f5f1c99d1aa125"
+    },
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicZeroTraceDilation.exists_dilated_zeroTrace_solution"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicZeroTraceDilation.exists_zeroTrace_rescale"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.CubicZeroTraceDilation.weak_congr_ae"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicZeroTraceDilation.0.PDELibNextR59.CubicZeroTraceDilation.component_tendsto"
+        },
+        {
+          "axioms": [],
+          "name": "_private.PDELibNextR59.Benchmark.CubicZeroTraceDilation.0.PDELibNextR59.CubicZeroTraceDilation.exists_dilated_zeroTrace_solution._simp_1_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicZeroTraceDilation.0.PDELibNextR59.CubicZeroTraceDilation.jacobian"
+        },
+        {
+          "axioms": [
+            "propext"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicZeroTraceDilation.0.PDELibNextR59.CubicZeroTraceDilation.jacobian._proof_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicZeroTraceDilation.0.PDELibNextR59.CubicZeroTraceDilation.jacobian.eq_1"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicZeroTraceDilation.0.PDELibNextR59.CubicZeroTraceDilation.jacobian_ne_top"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicZeroTraceDilation.0.PDELibNextR59.CubicZeroTraceDilation.map_inverse"
+        },
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "_private.PDELibNextR59.Benchmark.CubicZeroTraceDilation.0.PDELibNextR59.CubicZeroTraceDilation.norm_scale"
+        }
+      ],
+      "kernel_constant_count": 11,
+      "module": "PDELibNextR59.Benchmark.CubicZeroTraceDilation",
+      "source_sha256": "7d0724e742fc2e68d7944c3f21cd0965ef0070795aa06a1c9c4b8f1ece7f2979"
+    },
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.CubicDilation.doubled_ball"
+        }
+      ],
+      "kernel_constant_count": 1,
+      "module": "reviewR59.Benchmark.CubicDilation",
+      "source_sha256": "476d6b16fa0cf2e9a7cc6c39c29d731abb6bfe060600271777a7e81664330699"
+    },
+    {
+      "declarations": [
+        {
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "name": "PDELibNextR59.Checks.CubicZeroTraceDilation.doubled_ball_all_energy_tests"
+        }
+      ],
+      "kernel_constant_count": 1,
+      "module": "reviewR59.Benchmark.CubicZeroTraceDilation",
+      "source_sha256": "7db676c823cd5d20fbe74cdd7ea6511e74f1ce2d6ed96e7b79120ed0ef1811cd"
+    }
+  ],
+  "failures": [],
+  "suite": "cubic"
+}
